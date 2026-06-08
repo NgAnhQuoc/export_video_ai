@@ -1,0 +1,20 @@
+{
+    "metadata": {
+        "title": "Giới thiệu ứng dụng quản lý thời gian bằng AI",
+        "target_audience": "Dân văn phòng, người bận rộn",
+        "duration_seconds": 60,
+        "aspect_ratio": "9:16",
+        "platform": "TikTok / Shorts",
+        "style_and_tone": "Năng động, hiện đại, giải quyết vấn đề trực diện",
+        "genre": "commercial"
+    },
+    "narration_script": "Lại trễ deadline? 24 giờ... thực sự không đủ. Họp hành, báo cáo, tin nhắn dồn dập, việc không tên cứ ập đến. Bạn đang mất 3 tiếng mỗi ngày, chỉ để sắp xếp công việc. Kiệt sức rồi! Dừng lại đi. Hãy để TimeMaster AI, trợ lý thông minh thế hệ mới, gánh vác thay bạn. Mở app lên, giao diện tối giản hiện ra. AI tự động quét toàn bộ lịch trình, phân tích, và sắp xếp mọi thứ chỉ trong 3 giây. Chỉ 1 chạm, AI phân loại việc gấp, việc quan trọng, và việc có thể hoãn lại. Lịch trình được tối ưu trực quan, dễ nhìn, dễ theo dõi. Nhắc nhở thông minh cho bạn biết khi nào cần nghỉ ngơi, khi nào cần tập trung cao độ. AI học thói quen của bạn, ngày càng chính xác hơn, lên đến 98 phần trăm. Tất cả hoàn toàn tự động! Làm ít hơn, mà hiệu quả cao hơn. Hơn 100 nghìn dân văn phòng đã lấy lại 2 giờ thảnh thơi mỗi ngày. 5 giờ chiều, gập máy tính, thảnh thơi đi về. Tải ngay TimeMaster AI! Link trong bio, trải nghiệm miễn phí hôm nay!",
+    "storyboard": [
+        { "timeframe": "00:00 - 00:03", "section": "Hook" },
+        { "timeframe": "00:03 - 00:12", "section": "Problem" },
+        { "timeframe": "00:12 - 00:25", "section": "Solution" },
+        { "timeframe": "00:25 - 00:45", "section": "Features" },
+        { "timeframe": "00:45 - 00:55", "section": "Proof / Benefit" },
+        { "timeframe": "00:55 - 01:00", "section": "CTA" }
+    ]
+}

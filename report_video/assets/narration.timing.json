@@ -1,0 +1,58 @@
+{
+  "total_duration": 60,
+  "sample_rate": 24000,
+  "voice_id": "tuan-duong",
+  "bgm_volume": 0.35,
+  "bgm_bpm": 110,
+  "bgm_key": "major",
+  "sections": [
+    {
+      "index": 1,
+      "start": 0.5,
+      "duration": 3.77,
+      "text": "Báo cáo tiến độ dự án ERP Agent tuần này từ dev Ngô Anh Quốc."
+    },
+    {
+      "index": 2,
+      "start": 4.5,
+      "duration": 2.44,
+      "text": "Năm mươi mốt tính năng đã được triển khai hoàn chỉnh."
+    },
+    {
+      "index": 3,
+      "start": 8.5,
+      "duration": 5.95,
+      "text": "Trong đó, nổi bật là tự động hóa toàn bộ luồng quản lý Domain: từ DNS, Nameservers đến gia hạn tự động."
+    },
+    {
+      "index": 4,
+      "start": 15.5,
+      "duration": 3.8,
+      "text": "Đồng thời tích hợp thành công Firewall thế hệ bảy để gắn PCI"
+    },
+    {
+      "index": 5,
+      "start": 21.0,
+      "duration": 3.06,
+      "text": "và hoàn thiện luồng mua, cấp phát chứng chỉ SSL."
+    },
+    {
+      "index": 6,
+      "start": 30.5,
+      "duration": 6.69,
+      "text": "Hiện tại, team đang tích cực xử lý tính năng Bật Tắt Firewall tự động, dự kiến hoàn thành và bàn giao ngay trong tuần này."
+    },
+    {
+      "index": 7,
+      "start": 45.5,
+      "duration": 3.95,
+      "text": "Các bước tiếp theo bao gồm: kết nối Terminal và giám sát IP Firewall."
+    },
+    {
+      "index": 8,
+      "start": 52.5,
+      "duration": 3.15,
+      "text": "ERP Agent vận hành thông minh, nâng tầm tự động hóa."
+    }
+  ]
+}

@@ -1,0 +1,549 @@
+/* Global Design Tokens & Setup */
+:root {
+  --bg-color: #0c081e;
+  --text-color: #ffffff;
+  --text-secondary: #94a3b8;
+  
+  --cyan: #38bdf8;
+  --cyan-glow: rgba(56, 189, 248, 0.35);
+  
+  --violet: #a855f7;
+  --violet-glow: rgba(168, 85, 247, 0.3);
+  
+  --amber: #f59e0b;
+  --amber-glow: rgba(245, 158, 11, 0.35);
+  
+  --green: #10b981;
+  --green-glow: rgba(16, 185, 129, 0.35);
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  font-family: 'Outfit', sans-serif;
+  overflow: hidden;
+  user-select: none;
+}
+
+/* Base Composition size constraints */
+[data-composition-id="report-video"] {
+  position: relative;
+  width: 1920px;
+  height: 1080px;
+  overflow: hidden;
+  box-sizing: border-box;
+}
+
+/* Shared Background Layout */
+.tech-bg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+  background: radial-gradient(circle at center, #150f38 0%, #080518 100%);
+}
+
+.grid-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-image: 
+    linear-gradient(rgba(255, 255, 255, 0.015) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.015) 1px, transparent 1px);
+  background-size: 60px 60px;
+}
+
+.glow-orb {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(120px);
+  opacity: 0.15;
+}
+
+.orb-1 {
+  top: -200px;
+  left: -200px;
+  width: 800px;
+  height: 800px;
+  background-color: var(--violet);
+}
+
+.orb-2 {
+  bottom: -200px;
+  right: -200px;
+  width: 900px;
+  height: 900px;
+  background-color: var(--cyan);
+}
+
+.orb-3 {
+  top: 350px;
+  left: 600px;
+  width: 700px;
+  height: 700px;
+  background-color: #3b0764;
+  opacity: 0.25;
+}
+
+/* Universal Scene Container */
+.scene {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 1920px;
+  height: 1080px;
+  z-index: 2;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+}
+
+.scene-content {
+  width: 100%;
+  height: 100%;
+  padding: 100px 140px;
+  box-sizing: border-box;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+}
+
+.flex-center {
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+/* Glassmorphism Panel base */
+.glass-panel {
+  background: rgba(14, 10, 30, 0.5);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.07);
+  border-radius: 24px;
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.45);
+}
+
+/* Typography elements */
+.project-tag {
+  font-family: 'Share Tech Mono', monospace;
+  font-size: 20px;
+  letter-spacing: 4px;
+  color: var(--cyan);
+  text-shadow: 0 0 12px var(--cyan-glow);
+  margin-bottom: 8px;
+}
+
+/* --- SCENE 1 ELEMENTS --- */
+.logo-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.logo-icon {
+  font-family: 'Share Tech Mono', monospace;
+  font-size: 48px;
+  font-weight: 800;
+  width: 90px;
+  height: 90px;
+  border-radius: 20px;
+  background: linear-gradient(135deg, var(--violet) 0%, var(--cyan) 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 0 25px rgba(168, 85, 247, 0.4);
+  color: #fff;
+  margin-bottom: 15px;
+}
+
+.counter-card {
+  width: 650px;
+  padding: 50px;
+  text-align: center;
+  box-sizing: border-box;
+  margin-bottom: 35px;
+  border: 1px solid rgba(168, 85, 247, 0.25);
+  box-shadow: 0 12px 50px rgba(168, 85, 247, 0.1);
+}
+
+.counter-value {
+  font-family: 'Share Tech Mono', monospace;
+  font-size: 160px;
+  font-weight: 800;
+  line-height: 1;
+  color: #ffffff;
+  background: linear-gradient(to right, #ffffff, var(--cyan));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  margin-bottom: 20px;
+  text-shadow: 0 0 40px var(--cyan-glow);
+}
+
+.counter-label {
+  font-size: 22px;
+  font-weight: 800;
+  letter-spacing: 3px;
+  color: var(--text-secondary);
+}
+
+.dev-tag {
+  font-family: 'Share Tech Mono', monospace;
+  font-size: 18px;
+  color: var(--text-secondary);
+  letter-spacing: 2px;
+  border: 1px solid rgba(255,255,255,0.1);
+  padding: 8px 20px;
+  border-radius: 50px;
+  background: rgba(255,255,255,0.02);
+}
+
+/* --- SCENE 2 ELEMENTS --- */
+.scene-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  margin-bottom: 40px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+  padding-bottom: 15px;
+}
+
+.scene-title-badge {
+  font-size: 16px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  background: rgba(56, 189, 248, 0.1);
+  color: var(--cyan);
+  padding: 6px 16px;
+  border-radius: 12px;
+  border: 1px solid rgba(56, 189, 248, 0.2);
+}
+
+.dashboard-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 35px;
+  width: 100%;
+  flex-grow: 1;
+  align-items: stretch;
+}
+
+.dashboard-col {
+  padding: 35px 30px;
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+}
+
+.col-header {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 30px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid rgba(255,255,255,0.06);
+}
+
+.col-icon {
+  font-size: 28px;
+}
+
+.col-title {
+  font-family: 'Share Tech Mono', monospace;
+  font-size: 22px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+#col-domain .col-title { color: var(--cyan); }
+#col-firewall .col-title { color: var(--violet); }
+#col-ssl .col-title { color: var(--green); }
+
+.task-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.task-item {
+  font-size: 18px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  color: var(--text-secondary);
+}
+
+.check-icon {
+  color: var(--green);
+  font-weight: 900;
+  text-shadow: 0 0 10px var(--green-glow);
+  font-family: Arial, sans-serif;
+  font-size: 20px;
+}
+
+/* --- SCENE 3 ELEMENTS --- */
+.doing-badge {
+  font-family: 'Share Tech Mono', monospace;
+  font-size: 18px;
+  color: var(--amber);
+  border: 1px solid rgba(245, 158, 11, 0.3);
+  background: rgba(245, 158, 11, 0.08);
+  padding: 8px 24px;
+  border-radius: 50px;
+  letter-spacing: 3px;
+  margin-bottom: 35px;
+  text-shadow: 0 0 8px var(--amber-glow);
+}
+
+.doing-card {
+  width: 750px;
+  padding: 60px;
+  box-sizing: border-box;
+  text-align: center;
+  border: 1px solid rgba(245, 158, 11, 0.2);
+  box-shadow: 0 12px 60px rgba(245, 158, 11, 0.08);
+}
+
+.doing-task-title {
+  font-size: 44px;
+  font-weight: 900;
+  letter-spacing: 2px;
+  margin-bottom: 15px;
+  color: #fff;
+}
+
+.doing-desc {
+  font-size: 20px;
+  color: var(--text-secondary);
+  margin-bottom: 50px;
+}
+
+.toggle-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+}
+
+.toggle-track {
+  width: 140px;
+  height: 64px;
+  background-color: #0f0b24;
+  border: 2px solid rgba(255,255,255,0.08);
+  border-radius: 50px;
+  padding: 4px;
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  position: relative;
+  box-shadow: inset 0 4px 10px rgba(0,0,0,0.6);
+}
+
+.toggle-handle {
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  background-color: #64748b;
+  position: absolute;
+  left: 6px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+}
+
+.toggle-status {
+  font-family: 'Share Tech Mono', monospace;
+  font-size: 18px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  color: var(--text-secondary);
+}
+
+.active-pulse {
+  animation: pulse-amber 1.5s infinite alternate;
+}
+
+@keyframes pulse-amber {
+  0% { opacity: 0.6; text-shadow: 0 0 2px var(--amber-glow); }
+  100% { opacity: 1; text-shadow: 0 0 12px var(--amber); }
+}
+
+/* --- SCENE 4 ELEMENTS --- */
+/* Roadmap Subscene (4A) */
+.roadmap-subscene {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 80px 100px;
+  box-sizing: border-box;
+}
+
+.roadmap-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  width: 1000px;
+  position: relative;
+  margin-top: 40px;
+}
+
+/* Connecting Roadmap line */
+.roadmap-container::before {
+  content: '';
+  position: absolute;
+  top: 15px;
+  left: 50px;
+  right: 50px;
+  height: 2px;
+  background: linear-gradient(90deg, var(--amber) 0%, var(--cyan) 100%);
+  z-index: 1;
+}
+
+.roadmap-node {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 250px;
+  position: relative;
+  z-index: 2;
+}
+
+.node-dot {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background-color: var(--bg-color);
+  border: 4px solid var(--amber);
+  box-shadow: 0 0 15px var(--amber-glow);
+  margin-bottom: 25px;
+}
+
+#node-2 .node-dot {
+  border-color: #8b5cf6;
+  box-shadow: 0 0 15px rgba(139, 92, 246, 0.4);
+}
+
+#node-3 .node-dot {
+  border-color: var(--cyan);
+  box-shadow: 0 0 15px var(--cyan-glow);
+}
+
+.node-content {
+  text-align: center;
+  background: rgba(14, 10, 30, 0.45);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255,255,255,0.06);
+  padding: 18px 22px;
+  border-radius: 16px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.node-title {
+  font-size: 20px;
+  font-weight: 800;
+  margin-bottom: 6px;
+  color: #fff;
+}
+
+.node-desc {
+  font-size: 15px;
+  color: var(--text-secondary);
+}
+
+/* Outro Subscene (4B) */
+.outro-subscene {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 3;
+}
+
+.outro-logo {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.large-icon {
+  width: 130px;
+  height: 130px;
+  font-size: 64px;
+  border-radius: 30px;
+  margin-bottom: 25px;
+}
+
+.outro-project-title {
+  font-family: 'Share Tech Mono', monospace;
+  font-size: 56px;
+  font-weight: 900;
+  letter-spacing: 8px;
+  color: #fff;
+  text-shadow: 0 0 30px rgba(168, 85, 247, 0.3);
+  margin-bottom: 12px;
+}
+
+.outro-slogan {
+  font-size: 22px;
+  font-weight: 800;
+  letter-spacing: 4px;
+  color: var(--cyan);
+  text-shadow: 0 0 12px var(--cyan-glow);
+}
+
+
+/* --- DYNAMIC CAPTIONS STYLE --- */
+.captions-wrapper {
+  position: absolute;
+  bottom: 85px;
+  left: 0;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  z-index: 10;
+  pointer-events: none;
+}
+
+.caption-box {
+  min-height: 80px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.caption-phrase {
+  font-size: 48px;
+  font-weight: 800;
+  text-shadow: 0 4px 12px rgba(0,0,0,0.8);
+  white-space: nowrap;
+  letter-spacing: 1px;
+}
+
+.caption-word {
+  display: inline-block;
+  color: rgba(255, 255, 255, 0.85);
+  transition: transform 0.1s ease, color 0.1s ease;
+  padding: 0 4px;
+}
+
+/* Custom highlight color for tech-words & numbers */
+.highlight-keyword {
+  color: #f59e0b; /* Bright amber */
+  text-shadow: 0 0 10px rgba(245, 158, 11, 0.4);
+}

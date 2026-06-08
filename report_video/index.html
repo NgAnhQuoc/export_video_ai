@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Báo cáo tiến độ ERP Agent — Ngô Anh Quốc</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Monoton&family=Outfit:wght@300;400;600;800;900&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="index.css">
+  <!-- GSAP Library -->
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+</head>
+<body>
+  <!-- Root Composition Container -->
+  <div data-composition-id="report-video" data-start="0" data-width="1920" data-height="1080">
+    
+    <!-- Cyber Tech Background (Shared across scenes) -->
+    <div class="tech-bg">
+      <div class="grid-overlay"></div>
+      <div class="glow-orb orb-1"></div>
+      <div class="glow-orb orb-2"></div>
+      <div class="glow-orb orb-3"></div>
+    </div>
+
+    <!-- AUDIO TRACKS -->
+    <audio id="voice" src="assets/narration-voice.wav" data-start="0" data-track-index="0" data-volume="1.0" crossorigin="anonymous"></audio>
+    <audio id="bgm" src="assets/bgm.wav" data-start="0" data-track-index="1" data-volume="0.35" crossorigin="anonymous"></audio>
+
+    <!-- SCENE 1: HOOK (00:00 - 00:08) -->
+    <div id="scene-s01" class="scene clip" data-start="0" data-duration="8" data-track-index="2">
+      <div class="scene-content flex-center">
+        <!-- Logo & Header -->
+        <div class="logo-container">
+          <div class="logo-icon">&lt;/&gt;</div>
+          <div class="project-tag">PROJECT ERP AGENT</div>
+        </div>
+
+        <!-- Glass Counter Card -->
+        <div class="counter-card glass-panel">
+          <div class="counter-value" id="s01-counter">0</div>
+          <div class="counter-label">TASKS COMPLETED THIS WEEK</div>
+        </div>
+
+        <div class="dev-tag">DEVELOPED BY: NGÔ ANH QUỐC</div>
+      </div>
+    </div>
+
+    <!-- SCENE 2: COMPLETED FEATURES (00:08 - 00:30) -->
+    <div id="scene-s02" class="scene clip" data-start="8" data-duration="22" data-track-index="2">
+      <div class="scene-content">
+        <!-- Top Small Header -->
+        <div class="scene-header">
+          <span class="project-tag">ERP AGENT</span>
+          <span class="scene-title-badge">WEEKLY DELIVERABLES</span>
+        </div>
+
+        <!-- 3-Column Glass Dashboard -->
+        <div class="dashboard-grid">
+          <!-- Column 1: Domain Automation -->
+          <div class="dashboard-col glass-panel" id="col-domain">
+            <div class="col-header">
+              <span class="col-icon">🌐</span>
+              <span class="col-title">DOMAIN</span>
+            </div>
+            <ul class="task-list">
+              <li class="task-item"><span class="check-icon">✓</span> DNS Management Toggles</li>
+              <li class="task-item"><span class="check-icon">✓</span> Nameservers auto update</li>
+              <li class="task-item"><span class="check-icon">✓</span> Auto Renew ON/OFF</li>
+              <li class="task-item"><span class="check-icon">✓</span> ID Protection & Forwarding</li>
+              <li class="task-item"><span class="check-icon">✓</span> Domain WHOIS & Document upload</li>
+            </ul>
+          </div>
+
+          <!-- Column 2: Firewall Gen 7 -->
+          <div class="dashboard-col glass-panel" id="col-firewall">
+            <div class="col-header">
+              <span class="col-icon">🛡️</span>
+              <span class="col-title">FIREWALL GEN 7</span>
+            </div>
+            <ul class="task-list">
+              <li class="task-item"><span class="check-icon">✓</span> Detail monitoring API</li>
+              <li class="task-item"><span class="check-icon">✓</span> Get Hostname & IPs info</li>
+              <li class="task-item"><span class="check-icon">✓</span> Attach PCI interface</li>
+              <li class="task-item"><span class="check-icon">✓</span> Detach PCI interface</li>
+              <li class="task-item"><span class="check-icon">✓</span> List active PCI devices</li>
+            </ul>
+          </div>
+
+          <!-- Column 3: SSL Store -->
+          <div class="dashboard-col glass-panel" id="col-ssl">
+            <div class="col-header">
+              <span class="col-icon">🔒</span>
+              <span class="col-title">SSL INTEGRATION</span>
+            </div>
+            <ul class="task-list">
+              <li class="task-item"><span class="check-icon">✓</span> Order purchase flow</li>
+              <li class="task-item"><span class="check-icon">✓</span> Re-issue SSL certificate</li>
+              <li class="task-item"><span class="check-icon">✓</span> Terminate service API</li>
+              <li class="task-item"><span class="check-icon">✓</span> Download cert file</li>
+              <li class="task-item"><span class="check-icon">✓</span> DCV Validation status check</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- SCENE 3: ACTIVE DEVELOPMENT (00:30 - 00:45) -->
+    <div id="scene-s03" class="scene clip" data-start="30" data-duration="15" data-track-index="2">
+      <div class="scene-content flex-center">
+        <!-- Doing Badge -->
+        <div class="doing-badge">ACTIVE DEVELOPMENT</div>
+
+        <!-- Big Doing Card -->
+        <div class="doing-card glass-panel">
+          <div class="doing-task-title">BẬT / TẮT FIREWALL GEN 7</div>
+          <div class="doing-desc">Tự động hóa luồng kích hoạt và đóng Firewall thông qua API</div>
+          
+          <!-- Interactive Toggle Switch -->
+          <div class="toggle-container">
+            <div class="toggle-track">
+              <div class="toggle-handle" id="s03-handle"></div>
+            </div>
+            <div class="toggle-status" id="s03-toggle-status">ACTIVE</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- SCENE 4: TODO & OUTRO (00:45 - 00:60) -->
+    <div id="scene-s04" class="scene clip" data-start="45" data-duration="15" data-track-index="2">
+      <div class="scene-content">
+        <!-- Sub-scene 4A: Roadmap (45s - 53s) -->
+        <div class="roadmap-subscene" id="subscene-roadmap">
+          <div class="doing-badge" style="border-color: var(--amber-glow); color: var(--amber);">ROADMAP - NEXT SPRINT</div>
+          <div class="roadmap-container">
+            <!-- Node 1 -->
+            <div class="roadmap-node" id="node-1">
+              <div class="node-dot"></div>
+              <div class="node-content">
+                <div class="node-title">IP Monitoring</div>
+                <div class="node-desc">Giám sát danh sách IP</div>
+              </div>
+            </div>
+            <!-- Node 2 -->
+            <div class="roadmap-node" id="node-2">
+              <div class="node-dot"></div>
+              <div class="node-content">
+                <div class="node-title">Connect Terminal</div>
+                <div class="node-desc">Mở kết nối console</div>
+              </div>
+            </div>
+            <!-- Node 3 -->
+            <div class="roadmap-node" id="node-3">
+              <div class="node-dot"></div>
+              <div class="node-content">
+                <div class="node-title">Security Key Sync</div>
+                <div class="node-desc">Đồng bộ SSH Key</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Sub-scene 4B: Outro Logo (53s - 60s) -->
+        <div class="outro-subscene flex-center" id="subscene-outro">
+          <div class="outro-logo">
+            <div class="logo-icon large-icon">&lt;/&gt;</div>
+            <div class="outro-project-title">ERP AGENT</div>
+            <div class="outro-slogan">VẬN HÀNH THÔNG MINH — NÂNG TẦM TỰ ĐỘNG HÓA</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- DYNAMIC CAPTIONS CONTAINER -->
+    <div id="captions-container" class="captions-wrapper">
+      <div id="caption-text-box" class="caption-box"></div>
+    </div>
+
+  </div>
+
+  <!-- TIMELINE AND ANIMATION CONTROLLER -->
+  <script>
+    // Register root timeline for HyperFrames
+    window.__timelines = window.__timelines || {};
+    const tl = gsap.timeline({ paused: true });
+    window.__timelines["report-video"] = tl;
+
+    // --- SCENE 1: HOOK (0s - 8s) ---
+    // Counter Animation
+    const counterObj = { value: 0 };
+    tl.to(counterObj, {
+      value: 51,
+      duration: 3.5,
+      ease: "power2.out",
+      onUpdate: function() {
+        document.getElementById("s01-counter").textContent = Math.floor(counterObj.value);
+      }
+    }, 1.0);
+
+    // Visual Elements Entrances
+    tl.from("#scene-s01 .logo-container", { y: -50, opacity: 0, duration: 1.0, ease: "back.out(1.5)" }, 0.2);
+    tl.from("#scene-s01 .counter-card", { scale: 0.8, opacity: 0, duration: 1.2, ease: "elastic.out(1.0, 0.75)" }, 0.5);
+    tl.from("#scene-s01 .dev-tag", { y: 30, opacity: 0, duration: 0.8, ease: "power2.out" }, 1.5);
+    
+    // --- SCENE 2: COMPLETED FEATURES (8s - 30s) ---
+    // Dashboard Entrance (starts at 8.0s)
+    tl.from("#scene-s02 .scene-header", { y: -30, opacity: 0, duration: 0.8, ease: "power3.out" }, 8.2);
+    
+    // Column 1: Domain
+    tl.from("#col-domain", { x: -100, opacity: 0, duration: 0.8, ease: "power3.out" }, 8.5);
+    tl.from("#col-domain .task-item", {
+      x: -20, opacity: 0, duration: 0.5, stagger: 0.12, ease: "power2.out"
+    }, 9.0);
+
+    // Column 2: Firewall
+    tl.from("#col-firewall", { y: 100, opacity: 0, duration: 0.8, ease: "power3.out" }, 13.5);
+    tl.from("#col-firewall .task-item", {
+      x: -20, opacity: 0, duration: 0.5, stagger: 0.12, ease: "power2.out"
+    }, 14.0);
+
+    // Column 3: SSL
+    tl.from("#col-ssl", { x: 100, opacity: 0, duration: 0.8, ease: "power3.out" }, 19.5);
+    tl.from("#col-ssl .task-item", {
+      x: -20, opacity: 0, duration: 0.5, stagger: 0.12, ease: "power2.out"
+    }, 20.0);
+
+    // --- SCENE 3: ACTIVE DEVELOPMENT (30s - 45s) ---
+    // Doing elements entrance
+    tl.from("#scene-s03 .doing-badge", { y: -30, opacity: 0, duration: 0.7, ease: "back.out(1.2)" }, 30.3);
+    tl.from("#scene-s03 .doing-card", { scale: 0.8, opacity: 0, duration: 1.0, ease: "power4.out" }, 30.6);
+    
+    // Interactive Toggle switch animation
+    // Initial state: Off (left)
+    tl.set("#s03-handle", { x: 0, backgroundColor: "#64748b" }, 30.0);
+    // Switch to ON (right)
+    tl.to("#s03-handle", {
+      x: 76, 
+      backgroundColor: "#f59e0b", // Amber glow
+      duration: 0.8, 
+      ease: "bounce.out"
+    }, 32.5);
+    tl.to("#s03-toggle-status", {
+      textContent: "ON / RUNNING",
+      color: "#f59e0b",
+      duration: 0.2,
+      onStart: function() {
+        document.getElementById("s03-toggle-status").classList.add("active-pulse");
+      }
+    }, 32.7);
+
+    // --- SCENE 4: TODO & OUTRO (45s - 60s) ---
+    // 4A: Roadmap Elements (45s - 53s)
+    tl.from("#subscene-roadmap", { opacity: 0, duration: 0.5 }, 45.0);
+    tl.from("#node-1", { x: -50, opacity: 0, duration: 0.6, ease: "power2.out" }, 45.5);
+    tl.from("#node-2", { x: -50, opacity: 0, duration: 0.6, ease: "power2.out" }, 47.0);
+    tl.from("#node-3", { x: -50, opacity: 0, duration: 0.6, ease: "power2.out" }, 48.5);
+
+    // Transition from Roadmap to Outro (starts at 52s)
+    tl.to("#subscene-roadmap", { opacity: 0, y: -50, duration: 0.6, ease: "power2.in" }, 52.0);
+    tl.set("#subscene-roadmap", { display: "none" }, 52.6);
+
+    // 4B: Outro Brand elements (53s - 60s)
+    tl.from("#subscene-outro", { opacity: 0, scale: 0.9, duration: 0.8, ease: "power3.out" }, 52.8);
+    tl.from(".outro-logo .logo-icon", { rotation: -180, scale: 0, duration: 1.0, ease: "back.out(1.5)" }, 53.2);
+    tl.from(".outro-logo .outro-project-title", { y: 30, opacity: 0, duration: 0.7, ease: "power2.out" }, 53.8);
+    tl.from(".outro-logo .outro-slogan", { y: 20, opacity: 0, duration: 0.7, ease: "power2.out" }, 54.2);
+
+    // Mute or fade out at the very end
+    tl.to("#scene-s04 .scene-content", { opacity: 0, duration: 0.8, ease: "power2.in" }, 58.5);
+
+    // --- DYNAMIC SUBTITLES GENERATION ---
+    // Fetch and load captions synced to the voiceover audio track
+    fetch("assets/transcript.json")
+      .then(response => response.json())
+      .then(words => {
+        // Clean words based on transcript-guide.md rules
+        const cleanWords = words.filter(w => {
+          if (!w.text || w.text.trim().length === 0) return false;
+          if (/^[♪\u266a\u266b\u266c\u266d\u266e\u266f]+$/.test(w.text)) return false;
+          return true;
+        });
+
+        // Group words into phrases based on timestamps and max words
+        const phrases = [];
+        let currentPhrase = [];
+        const maxWords = 5;
+        const maxPause = 0.8; // seconds
+
+        cleanWords.forEach((word, index) => {
+          const prevWord = cleanWords[index - 1];
+          const isPause = prevWord ? (word.start - prevWord.end > maxPause) : false;
+
+          if (currentPhrase.length >= maxWords || isPause) {
+            phrases.push(currentPhrase);
+            currentPhrase = [];
+          }
+          currentPhrase.push(word);
+        });
+        if (currentPhrase.length > 0) {
+          phrases.push(currentPhrase);
+        }
+
+        // Render each phrase container and animate word-by-word highlight
+        const captionsContainer = document.getElementById("caption-text-box");
+        
+        phrases.forEach((phrase, phraseIdx) => {
+          const phraseId = `phrase-${phraseIdx}`;
+          
+          // Create container for the phrase
+          const phraseDiv = document.createElement("div");
+          phraseDiv.id = phraseId;
+          phraseDiv.className = "caption-phrase";
+          phraseDiv.style.opacity = "0";
+          phraseDiv.style.visibility = "hidden";
+          
+          // Build word spans inside
+          phrase.forEach((w, wIdx) => {
+            const span = document.createElement("span");
+            span.id = `w-${phraseIdx}-${wIdx}`;
+            span.className = "caption-word";
+            span.textContent = w.text + " ";
+            
+            // Per-word highlight style if numeric or tech term
+            const cleanText = w.text.toUpperCase().replace(/[.,\/#!$%\^&\*;:{}=\-_`~()]/g,"");
+            if (!isNaN(cleanText) || ["DOMAIN", "FIREWALL", "SSL", "PCI", "API", "AGENT", "DNS", "IP"].includes(cleanText)) {
+              span.classList.add("highlight-keyword");
+            }
+            
+            phraseDiv.appendChild(span);
+          });
+          
+          captionsContainer.appendChild(phraseDiv);
+
+          // Animate phrase container visibility
+          const phraseStart = phrase[0].start;
+          const phraseEnd = phrase[phrase.length - 1].end;
+
+          tl.set(`#${phraseId}`, { display: "block", visibility: "visible", opacity: 0 }, phraseStart);
+          tl.to(`#${phraseId}`, { opacity: 1, duration: 0.15, ease: "power2.out" }, phraseStart);
+          
+          // Word highlighting sequence
+          phrase.forEach((w, wIdx) => {
+            const wordSelector = `#w-${phraseIdx}-${wIdx}`;
+            // When word is active, scale it up and change color
+            tl.to(wordSelector, {
+              color: "#38bdf8", // Cyan active highlight
+              scale: 1.15,
+              fontWeight: "900",
+              duration: 0.1,
+              ease: "back.out(1.5)"
+            }, w.start);
+            
+            // Revert back when word finishes
+            tl.to(wordSelector, {
+              color: "#ffffff",
+              scale: 1.0,
+              fontWeight: "600",
+              duration: 0.1,
+              ease: "power2.in"
+            }, w.end);
+          });
+
+          // Phrase Exit & Guarantee Kill
+          tl.to(`#${phraseId}`, { opacity: 0, scale: 0.95, duration: 0.15, ease: "power2.in" }, phraseEnd - 0.15);
+          tl.set(`#${phraseId}`, { opacity: 0, visibility: "hidden", display: "none" }, phraseEnd);
+        });
+
+        console.log(`[+] Captions initialized: ${phrases.length} phrases rendered.`);
+      })
+      .catch(err => {
+        console.warn("[!] Failed to load transcript.json, falling back to static presentation mode:", err);
+      });
+  </script>
+</body>
+</html>

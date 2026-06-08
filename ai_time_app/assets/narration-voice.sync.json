@@ -1,0 +1,76 @@
+{
+  "total_duration": 60,
+  "sample_rate": 24000,
+  "voice_id": "tuan-duong",
+  "voice_name": "Tuấn Dương",
+  "quality": "high",
+  "offset": 0.15,
+  "segments": [
+    {
+      "index": 1,
+      "scene": "Hook",
+      "scene_start": 0.0,
+      "scene_end": 3.0,
+      "voice_start": 0.15,
+      "voice_duration": 2.75,
+      "voice_end": 2.9,
+      "speed": 1.047,
+      "text": "Lại trễ đét-lai? 24 giờ, thực sự không đủ!"
+    },
+    {
+      "index": 2,
+      "scene": "Problem",
+      "scene_start": 3.0,
+      "scene_end": 12.0,
+      "voice_start": 3.15,
+      "voice_duration": 8.22,
+      "voice_end": 11.37,
+      "speed": 1.0,
+      "text": "Họp hành, báo cáo, tin nhắn dồn dập, việc không tên cứ liên tục ập đến. Bạn mất đến 3 tiếng mỗi ngày chỉ để sắp xếp công việc. Kiệt sức rồi!"
+    },
+    {
+      "index": 3,
+      "scene": "Solution",
+      "scene_start": 12.0,
+      "scene_end": 25.0,
+      "voice_start": 12.15,
+      "voice_duration": 12.75,
+      "voice_end": 24.9,
+      "speed": 1.15,
+      "text": "Dừng lại đi! Hãy để thai-mát-tơ ây-ai, trợ lý thông minh thế hệ mới, gánh vác thay bạn. Mở ép lên, giao diện tối giản hiện ra ngay. ây-ai tự động quét toàn bộ lịch trình, phân tích độ ưu tiên, và sắp xếp mọi thứ chỉ trong 3 giây. Không cần thao tác gì thêm, mọi thứ đã sẵn sàng cho ngày mới!"
+    },
+    {
+      "index": 4,
+      "scene": "Features",
+      "scene_start": 25.0,
+      "scene_end": 45.0,
+      "voice_start": 25.15,
+      "voice_duration": 19.75,
+      "voice_end": 44.9,
+      "speed": 1.15,
+      "text": "Chỉ 1 chạm, ây-ai phân loại việc gấp, việc quan trọng, và việc có thể hoãn lại. Lịch trình được tối ưu trực quan, hiển thị rõ ràng từng khung giờ, dễ nhìn, dễ theo dõi. Hệ thống nhắc nhở thông minh sẽ báo cho bạn khi nào cần nghỉ ngơi, khi nào cần tập trung cao độ, để bạn luôn ở trạng thái tốt nhất. Và đặc biệt, ây-ai học được thói quen làm việc của bạn, ngày càng chính xác hơn, lên đến 98 phần trăm. Tất cả chạy hoàn toàn tự động, không cần cài đặt phức tạp!"
+    },
+    {
+      "index": 5,
+      "scene": "Proof / Benefit",
+      "scene_start": 45.0,
+      "scene_end": 55.0,
+      "voice_start": 45.15,
+      "voice_duration": 9.75,
+      "voice_end": 54.9,
+      "speed": 1.09,
+      "text": "Làm ít hơn mà hiệu quả cao hơn! Hơn 100 nghìn dân văn phòng đã tin dùng và lấy lại được 2 giờ thảnh thơi mỗi ngày. 5 giờ chiều, gập máy tính, thảnh thơi đi về, tận hưởng cuộc sống!"
+    },
+    {
+      "index": 6,
+      "scene": "CTA",
+      "scene_start": 55.0,
+      "scene_end": 60.0,
+      "voice_start": 55.15,
+      "voice_duration": 3.14,
+      "voice_end": 58.29,
+      "speed": 1.0,
+      "text": "Tải ngay thai-mát-tơ ây-ai! Link trong bio, miễn phí!"
+    }
+  ]
+}

@@ -1,0 +1,172 @@
+{
+  "metadata": {
+    "title": "Báo cáo tiến độ ERP Agent — Ngô Anh Quốc",
+    "logline": "ERP Agent hoàn thành 51 task trong tuần, mở rộng khả năng tự động hóa hạ tầng từ Domain, SSL đến Firewall thế hệ 7.",
+    "target_audience": "Ban lãnh đạo, Đội ngũ dự án",
+    "duration_seconds": 60,
+    "aspect_ratio": "16:9",
+    "platform": "Internal / Slack / Slack",
+    "style_and_tone": "Năng động, công nghệ, hiện đại, sắc nét",
+    "genre": "report",
+    "language": "vi",
+    "emotional_arc": "Impact → Achievement → Focus → Momentum"
+  },
+  "production_notes": {
+    "director_vision": "Video báo cáo tiến độ tuần này phải mang đậm phong cách công nghệ cao. Sử dụng các gam màu tối (tím, xanh neon) kết hợp hiệu ứng kính (glassmorphism) để làm nổi bật dữ liệu và các thành tựu nổi bật của dev Ngô Anh Quốc trong dự án ERP Agent. Pacing nhanh, dứt khoát, âm nhạc hiện đại tạo đà phát triển mạnh mẽ.",
+    "background_music": {
+      "00:00-00:08": "Deep bass drop, introducing dynamic synth beat. 110 BPM.",
+      "00:08-00:30": "Rhythmic tech pulse. Energetic and clean. Driving motion forward.",
+      "00:30-00:45": "Tempo sustained, high-frequency elements added for rising focus.",
+      "00:45-00:60": "Full electronic progression building crescendo to a clean finish."
+    },
+    "color_grading": {
+      "00:00-00:08": "Deep tech violet background, high contrast white text.",
+      "00:08-00:30": "Electric blue accents showing stability (Domain & SSL charts).",
+      "00:30-00:45": "Warm orange/amber highlights for active task (Firewall Gen 7 Bật/Tắt).",
+      "00:45-00:60": "Cyberpunk green highlights representing future velocity."
+    },
+    "sound_design": {
+      "ambient": "Subtle server room hum, low frequency synth pads.",
+      "foley_notes": "Data sweep whoosh, interface clicks, digital counter ticks.",
+      "music_arc": "Deep intro → Driving rhythmic progress → Intense focus → Triumphant resolution."
+    },
+    "visual_style": "Minimalist digital dashboards, smooth card transitions, glowing charts and numbers. Large monospace fonts for key statistics (51 completed, 1 in-progress, 55 todo)."
+  },
+  "storyboard": [
+    {
+      "scene_id": "S01",
+      "timeframe": "00:00 - 00:08",
+      "section": "Hook",
+      "dramatic_purpose": "Gây ấn tượng lập tức với số lượng 51 task đã hoàn thành trong tuần bởi dev Ngô Anh Quốc.",
+      "emotional_beat": "impact",
+      "visual": {
+        "camera_shot": "Graphic: Animated counter showing 0 to 51 tasks",
+        "shot_motivation": "Số lượng task hoàn thành ấn tượng được hiển thị nổi bật trên nền tối giúp người xem lập tức thấy được năng suất vượt bậc.",
+        "description": "Nền tím tối huyền ảo. Logo ERP Agent hiển thị phía trên. Ở giữa là số 51 dạng neon phát sáng chạy từ 0 đến 51. Bên dưới là tiêu đề: 'Task đã hoàn thành trong tuần'.",
+        "composition": "Centered layout, generous negative space, glassmorphism border around the counter.",
+        "lighting": "Glow from neon violet and cyan lights",
+        "motion_graphics": "Counter animates rapidly. Glowing wave sweeps across text when counter stops at 51.",
+        "color_temperature": "Cool (6500K) with glowing neon elements"
+      },
+      "audio": {
+        "voiceover": "Báo cáo tiến độ dự án ERP Agent tuần này từ dev Ngô Anh Quốc. [pause 1s] Năm mươi mốt tính năng đã được triển khai hoàn chỉnh.",
+        "voiceover_tone": "Năng động, tự tin, sắc nét và chuyên nghiệp.",
+        "sfx": "Digital whoosh, rapid counter ticking, solid lock chime at 51.",
+        "music_note": "Intro beat kicks in at 00:02. Drum pulse starts.",
+        "silence_beat": false
+      },
+      "on_screen_text": {
+        "content": "51 TASKS DONE",
+        "style": "Extra bold, cyan-to-violet gradient, sans-serif, letter-spacing 2px",
+        "animation": "Zoom in with slight bounce, glows when fixed",
+        "timing": "Appears at 00:04, holds to end of scene"
+      },
+      "transition_to_next": {
+        "type": "match_cut",
+        "motivation": "Số 51 thu nhỏ góc trên bên phải để nhường chỗ cho danh sách các task chi tiết ở phân cảnh sau."
+      }
+    },
+    {
+      "scene_id": "S02",
+      "timeframe": "00:08 - 00:30",
+      "section": "Features Done",
+      "dramatic_purpose": "Chứng minh khối lượng công việc khổng lồ đã được giải quyết qua các module cốt lõi: Domain, Firewall và SSL Store.",
+      "emotional_beat": "achievement",
+      "visual": {
+        "camera_shot": "Medium Shot: Dashboard layout displaying 3 main modules",
+        "shot_motivation": "Cho thấy cấu trúc hệ thống rõ ràng với 3 cột module, mô phỏng trực quan tiến độ thực tế.",
+        "description": "Dashboard gồm 3 khối kính mờ hiển thị thông tin: 1. Cột 'Domain' (hiển thị tích hợp DNS, Nameservers, Auto Renew). 2. Cột 'Firewall Gen 7' (hiển thị cấu hình PCI, Get Info). 3. Cột 'SSL Store' (hiển thị order, download cert, DCV validation).",
+        "composition": "Three-column layout, rule of thirds, with glowing green checkmarks next to each task group.",
+        "lighting": "Balanced key lighting with electric blue highlights on active columns",
+        "motion_graphics": "Each column slides up sequentially (00:09, 00:15, 00:22). Checkmarks draw themselves dynamically with a quick sweep effect.",
+        "color_temperature": "Neutral cool (5800K)"
+      },
+      "audio": {
+        "voiceover": "Trong đó [beat] nổi bật là tự động hóa toàn bộ luồng quản lý Domain: từ DNS, Nameservers đến gia hạn tự động. [pause 1s] Đồng thời tích hợp thành công Firewall thế hệ bảy để gắn PCI [beat] và hoàn thiện luồng mua, cấp phát chứng chỉ SSL.",
+        "voiceover_tone": "Giọng đọc chuyên nghiệp, lưu loát, nhấn mạnh vào các từ khóa hành động: 'tự động hóa', 'tích hợp', 'hoàn thiện'.",
+        "sfx": "Subtle swoop sound for column reveals, satisfying digital chime for checkmarks.",
+        "music_note": "Continuous electronic beat with synthesizer arpeggio.",
+        "silence_beat": false
+      },
+      "on_screen_text": {
+        "content": "DOMAIN | FIREWALL | SSL",
+        "style": "Medium weight, white, monospace typography, uppercase",
+        "animation": "Typewriter effect per column title",
+        "timing": "Synced with column slide-ins"
+      },
+      "transition_to_next": {
+        "type": "crossfade",
+        "motivation": "Màn hình mờ dần chuyển sang phân cảnh tiếp theo tập trung vào task đang thực hiện."
+      }
+    },
+    {
+      "scene_id": "S03",
+      "timeframe": "00:30 - 00:45",
+      "section": "Active Development",
+      "dramatic_purpose": "Nêu rõ trọng tâm công việc hiện tại (Bật/Tắt Firewall), tăng độ tin cậy và sự tập trung của đội ngũ.",
+      "emotional_beat": "focus",
+      "visual": {
+        "camera_shot": "Close-up: Card displaying 'Doing Task' with a pulsing switch",
+        "shot_motivation": "Thu hút sự chú ý vào trạng thái hoạt động tích cực của tính năng quan trọng nhất hiện tại.",
+        "description": "Một thẻ kính mờ lớn hiển thị ở giữa màn hình: 'Đang thực hiện'. Bên dưới là tên task: 'Bật/Tắt Firewall Gen 7'. Kế bên là một công tắc ON/OFF dạng toggle đang nhấp nháy ánh sáng vàng/cam ấm đại diện cho tác vụ đang được xử lý.",
+        "composition": "Centered focal card, background showing blur dashboard data.",
+        "lighting": "Warm orange accent glow on the switch and text",
+        "motion_graphics": "Toggle switch slides back and forth, pulsing light sweep around the card border.",
+        "color_temperature": "Warm-neutral (4500K) to create focus and active energy"
+      },
+      "audio": {
+        "voiceover": "Hiện tại [beat] team đang tích cực xử lý tính năng Bật Tắt Firewall tự động, [pause] dự kiến hoàn thành và bàn giao ngay trong tuần này.",
+        "voiceover_tone": "Quyết đoán, tin cậy, đầy năng lượng và tập trung.",
+        "sfx": "Relay switch click sound (simulating toggle), radar-like sweep pulse sound.",
+        "music_note": "Beat slows down slightly, adding deep synthesizer pad for tension.",
+        "silence_beat": false
+      },
+      "on_screen_text": {
+        "content": "1 TASK IN DOING",
+        "style": "Monospace, amber neon color, bold",
+        "animation": "Flicker on (neon light turn-on style)",
+        "timing": "Appears at 00:32, holds to end of scene"
+      },
+      "transition_to_next": {
+        "type": "smash_cut",
+        "motivation": "Cắt dứt khoát sang màn hình tiến độ tương lai để tạo sự đối lập mạnh mẽ."
+      }
+    },
+    {
+      "scene_id": "S04",
+      "timeframe": "00:45 - 00:60",
+      "section": "Todo & Outro",
+      "dramatic_purpose": "Giới thiệu roadmap tiếp theo và khép lại báo cáo với thông điệp mạnh mẽ, hướng tới tương lai.",
+      "emotional_beat": "momentum",
+      "visual": {
+        "camera_shot": "Wide Shot: Roadmap pathway drawing to a close logo",
+        "shot_motivation": "Minh họa con đường phát triển tiếp theo của dự án và kết thúc bằng thông điệp định vị thương hiệu.",
+        "description": "Một con đường lộ trình kỹ thuật số vẽ từ trái sang phải. Các cột mốc tiếp theo hiện lên: 'Xem IP Firewall', 'Connect Terminal'. Kết thúc bằng card chứa logo ERP Agent tỏa sáng rực rỡ và câu slogan bên dưới.",
+        "composition": "Roadmap pathway drawing dynamically leading back to center logo, brand details below.",
+        "lighting": "Electric green and white lighting on roadmap path, golden hour style glow at the final logo",
+        "motion_graphics": "Milestones pop up with ripple effects. Main logo glows and scales up slightly at 00:54.",
+        "color_temperature": "Warm gold (3500K) - representing optimistic future and premium resolution"
+      },
+      "audio": {
+        "voiceover": "Các bước tiếp theo bao gồm: kết nối Terminal và giám sát IP Firewall. [pause 1s] ERP Agent [beat] vận hành thông minh, nâng tầm tự động hóa.",
+        "voiceover_tone": "Đầy cảm hứng, tự hào và dứt khoát ở câu kết.",
+        "sfx": "Milestone pop sounds, bright sound effect (shimmer) when logo scales up, natural decaying chord.",
+        "music_note": "Strings section kicks in with piano arpeggios, resolving in a warm major chord at 00:58.",
+        "silence_beat": true
+      },
+      "on_screen_text": {
+        "content": "ERP AGENT | VẬN HÀNH THÔNG MINH",
+        "style": "Bold sans-serif, gold and white colors, elegant layout",
+        "animation": "Roadmap path drawing, then slogan slides up with 0.5s ease-out",
+        "timing": "Roadmap draws 00:46-00:52. Logo & Slogan appear 00:53-00:60."
+      }
+    }
+  ],
+  "narration_script": "Báo cáo tiến độ dự án ERP Agent tuần này từ dev Ngô Anh Quốc. [pause 1s] Năm mươi mốt tính năng đã được triển khai hoàn chỉnh. Trong đó [beat] nổi bật là tự động hóa toàn bộ luồng quản lý Domain: từ DNS, Nameservers đến gia hạn tự động. [pause 1s] Đồng thời tích hợp thành công Firewall thế hệ bảy để gắn PCI [beat] và hoàn thiện luồng mua, cấp phát chứng chỉ SSL. Hiện tại [beat] team đang tích cực xử lý tính năng Bật Tắt Firewall tự động, [pause] dự kiến hoàn thành và bàn giao ngay trong tuần này. Các bước tiếp theo bao gồm: kết nối Terminal và giám sát IP Firewall. [pause 1s] ERP Agent [beat] vận hành thông minh, nâng tầm tự động hóa.",
+  "directors_notes": [
+    "Sử dụng giọng nam Tuấn Dương mang phong cách thời sự/tech-report để tạo độ uy tín, rõ ràng cho báo cáo.",
+    "BGM sử dụng nhịp điệu Techno 110 BPM mang tính thúc giục và tạo động lực phát triển (momentum).",
+    "Phần Todo và Outro chuyển từ màu xanh neon sang vàng ấm để tạo cảm giác tươi sáng, triển vọng cho giai đoạn tiếp theo của dự án.",
+    "Các số liệu cụ thể (51 hoàn thành, 1 đang làm, 55 chưa làm) được hiển thị rõ ràng bằng đồ họa Monospace."
+  ]
+}

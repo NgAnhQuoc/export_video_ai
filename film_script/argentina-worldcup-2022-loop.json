@@ -1,0 +1,255 @@
+{
+  "metadata": {
+    "title": "Vòng Lặp Vô Cực: Đêm Lusail Của Messi",
+    "logline": "Hành trình từ nỗi đau tiêm hormone mỗi đêm của cậu bé Rosario đến chiếc cúp vàng vĩ đại nhất lịch sử bóng đá tại Lusail.",
+    "target_audience": "Fan bóng đá, người yêu thể thao, Gen Z & Millennials thích câu chuyện truyền cảm hứng",
+    "duration_seconds": 30,
+    "aspect_ratio": "9:16",
+    "platform": "TikTok / Shorts / Reels",
+    "style_and_tone": "Cinematic, truyền cảm hứng, nhịp độ nhanh dồn dập, kết nối vô hạn",
+    "genre": "documentary",
+    "language": "vi",
+    "emotional_arc": "Admiration → Pain → Perseverance → Glory → Loop"
+  },
+  "production_notes": {
+    "director_vision": "Sử dụng nhịp dựng nhanh, chuyển cảnh khớp nhạc dồn dập. Câu thoại cuối cùng kết nối liền mạch với câu mở đầu để tạo hiệu ứng vòng lặp vô tận (Infinite Loop). Giọng đọc BTV đanh thép, rõ ràng, truyền cảm hứng mạnh mẽ.",
+    "background_music": {
+      "00:00-00:43": "Epic cinematic minor orchestral, 130 BPM, dark tension building to triumphant crescendo"
+    },
+    "color_grading": {
+      "00:00-00:30": "Màu sắc tương phản cao, tông xanh dương lạnh chuyển dần sang ánh vàng gold rực rỡ ở climax"
+    },
+    "sound_design": {
+      "ambient": "Tiếng gió rít nhẹ, tiếng reo hò của hàng vạn khán giả trên sân vận động Lusail",
+      "foley_notes": "Tiếng kim tiêm đặt lên bàn, tiếng bước chân chạy trên thảm cỏ, tiếng còi trọng tài mãn cuộc",
+      "music_arc": "Nhạc nền tăng dần tempo ở giây thứ 20, đạt cực đại ở giây thứ 27 rồi ngắt nhịp nhẹ để chuyển tiếp vòng lặp mượt mà"
+    },
+    "mood_board": {
+      "color_palette": [
+        "#050b14",
+        "#1a2c4c",
+        "#c69320",
+        "#e5b842",
+        "#ffffff"
+      ],
+      "reference_style": "Nike 'Write the Future' commercial style",
+      "typography_style": "Montserrat Bold, viết hoa, màu vàng neon viền đen, xuất hiện giật theo nhịp thoại",
+      "image_style": "cinematic photorealistic, góc thấp (low-angle), chuyển động chậm đầy sức nặng",
+      "visual_density": "moderate"
+    }
+  },
+  "storyboard": [
+    {
+      "scene_id": "S01",
+      "timeframe": "00:00 - 00:04",
+      "section": "Hook",
+      "dramatic_purpose": "Mở đầu bằng nghịch lý để kích thích sự tò mò của người xem.",
+      "emotional_beat": "ngưỡng mộ, tò mò",
+      "visual": {
+        "description": "Góc máy thấp quay từ phía sau Messi khoác áo Bisht đen viền vàng, nâng cao cúp vàng trước ánh sáng pháo hoa rực rỡ.",
+        "camera_shot": "Low angle tracking shot",
+        "lighting": "Spotlight vàng rực rỡ từ trên cao, pháo sáng lung linh"
+      },
+      "audio": {
+        "voiceover": "Mọi người nói Messi đã chạm đến đỉnh cao ở Lu-sai...",
+        "voiceover_tone": "Đĩnh đạc, rõ ràng, nhịp vừa phải",
+        "sfx": "Tiếng pháo nổ vang dội + tiếng hò reo vang dội của khán giả"
+      },
+      "on_screen_text": {
+        "content": "ĐỈNH CAO LUSAIL",
+        "style": "Chữ vàng neon viền đen"
+      },
+      "transition_to_next": {
+        "type": "smash_cut",
+        "motivation": "Cắt đột ngột về quá khứ đầy đau đớn để tạo sự tương phản cực hạn"
+      },
+      "pacing_note": {
+        "rhythm": "MODERATE",
+        "energy_level": 7
+      }
+    },
+    {
+      "scene_id": "S02",
+      "timeframe": "00:04 - 00:08",
+      "section": "The Reality Shift",
+      "dramatic_purpose": "Chỉ ra điểm xuất phát không hề dễ dàng.",
+      "emotional_beat": "hoài niệm, lắng đọng",
+      "visual": {
+        "description": "Cận cảnh một lọ thuốc nhỏ và chiếc kim tiêm y tế đặt trên chiếc bàn gỗ cũ kỹ ở Rosario. Ánh sáng vàng vọt.",
+        "camera_shot": "Macro close-up",
+        "lighting": "Ánh sáng ngọn nến hoặc đèn dầu tù mù"
+      },
+      "audio": {
+        "voiceover": "...nhưng hành trình vĩ đại ấy không bắt đầu bằng cúp vàng. [pause] Nó bắt đầu từ...",
+        "voiceover_tone": "Trầm xuống, tự sự, gần gũi",
+        "sfx": "Tiếng đặt lọ thủy tinh lên bàn gỗ cạch nhẹ"
+      },
+      "on_screen_text": {
+        "content": "BẮT ĐẦU TỪ...",
+        "style": "Chữ trắng viền đen"
+      },
+      "transition_to_next": {
+        "type": "dissolve",
+        "motivation": "Hòa ảnh mượt mà sang hình ảnh cậu bé Rosario"
+      },
+      "pacing_note": {
+        "rhythm": "SLOW",
+        "energy_level": 4
+      }
+    },
+    {
+      "scene_id": "S03",
+      "timeframe": "00:08 - 00:12",
+      "section": "The Struggle",
+      "dramatic_purpose": "Khắc họa nỗi đau thể chất và tinh thần lúc nhỏ.",
+      "emotional_beat": "đồng cảm, thương cảm",
+      "visual": {
+        "description": "Cậu bé nhỏ con gầy gò đứng trước bức tường gạch cũ ở Rosario, tự tiêm thuốc vào bắp chân. Bóng đổ dài cô đơn.",
+        "camera_shot": "Medium shot",
+        "lighting": "Ánh hoàng hôn đỏ rực chiếu xiên"
+      },
+      "audio": {
+        "voiceover": "...những đêm cậu bé mười một tuổi tự tiêm hoóc-môn tăng trưởng vào chân để được tiếp tục đá bóng.",
+        "voiceover_tone": "Trầm ấm, truyền cảm, có trọng lượng",
+        "sfx": "Tiếng gió lùa xào xạc qua khe cửa"
+      },
+      "on_screen_text": {
+        "content": "TỰ TIÊM HORMONE",
+        "style": "Chữ đỏ nhạt viền đen"
+      },
+      "transition_to_next": {
+        "type": "whip_pan",
+        "motivation": "Whip pan cực nhanh sang phải biểu thị thời gian trôi qua"
+      },
+      "pacing_note": {
+        "rhythm": "FAST",
+        "energy_level": 5
+      }
+    },
+    {
+      "scene_id": "S04",
+      "timeframe": "00:12 - 00:16",
+      "section": "The Pressure",
+      "dramatic_purpose": "Áp lực khủng khiếp của sự kỳ vọng và những lần thất bại.",
+      "emotional_beat": "nặng nề, căng thẳng",
+      "visual": {
+        "description": "Messi cúi đầu đi qua chiếc cúp vàng World Cup 2014, ánh mắt thất thần. Nền ảnh desaturated gần như đen trắng.",
+        "camera_shot": "Medium close-up tracking",
+        "lighting": "Ánh sáng xanh lạnh lẽo, tương phản cao"
+      },
+      "audio": {
+        "voiceover": "Mười lăm năm chịu đựng sự chỉ trích, gánh vác hy vọng của cả quốc gia, [beat] và bốn lần gục ngã.",
+        "voiceover_tone": "Đanh thép, dứt khoát, nhấn mạnh từ 'gục ngã'",
+        "sfx": "Tiếng còi mãn cuộc vang lên cô độc + tiếng khán giả thở dài"
+      },
+      "on_screen_text": {
+        "content": "4 LẦN GỤC NGÃ",
+        "style": "Chữ đỏ viền đen"
+      },
+      "transition_to_next": {
+        "type": "light_leak",
+        "motivation": "Ánh sáng đỏ chuyển dần sang vàng rực biểu thị bước ngoặt"
+      },
+      "pacing_note": {
+        "rhythm": "MODERATE",
+        "energy_level": 6
+      }
+    },
+    {
+      "scene_id": "S05",
+      "timeframe": "00:16 - 00:20",
+      "section": "The Climax",
+      "dramatic_purpose": "Trận chung kết nghẹt thở tại Qatar 2022.",
+      "emotional_beat": "nghẹt thở, hồi hộp",
+      "visual": {
+        "description": "Góc nhìn cận cảnh đôi mắt Messi khóa chặt vào quả bóng trên chấm penalty. Mồ hôi lăn trên má.",
+        "camera_shot": "Extreme close-up",
+        "lighting": "Ánh đèn sân vận động Lusail rực sáng chói mắt"
+      },
+      "audio": {
+        "voiceover": "Để rồi đến chương cuối cùng tại Ca-ta, [beat] khi mọi thứ tưởng chừng đã sụp đổ...",
+        "voiceover_tone": "Gấp gáp, kịch tính, đẩy cao giọng",
+        "sfx": "Tiếng đập thình thịch của nhịp tim rất lớn"
+      },
+      "on_screen_text": {
+        "content": "CHƯƠNG CUỐI CÙNG",
+        "style": "Chữ trắng viền đen"
+      },
+      "transition_to_next": {
+        "type": "flash_cut",
+        "motivation": "Flash trắng bừng sáng sang khoảnh khắc vinh quang"
+      },
+      "pacing_note": {
+        "rhythm": "STACCATO",
+        "energy_level": 9
+      }
+    },
+    {
+      "scene_id": "S06",
+      "timeframe": "00:20 - 00:24",
+      "section": "The Victory",
+      "dramatic_purpose": "Khoảnh khắc đăng quang thiêng liêng.",
+      "emotional_beat": "vỡ òa vinh quang",
+      "visual": {
+        "description": "Messi quỳ xuống sân cỏ ôm đầu khóc, các đồng nghiệp lao tới ôm chầm lấy anh trong làn pháo hoa vàng óng.",
+        "camera_shot": "Wide slow motion shot",
+        "lighting": "Màu vàng gold rực rỡ, ấm áp"
+      },
+      "audio": {
+        "voiceover": "...bản lĩnh của vị vua đã viết nên cái kết vĩ đại nhất lịch sử bóng đá...",
+        "voiceover_tone": "Năng lượng cực đại, tự hào, hào hùng",
+        "sfx": "Tiếng nổ pháo giấy + tiếng reo hò bùng nổ cực đại"
+      },
+      "on_screen_text": {
+        "content": "VỊ VUA VĨ ĐẠI",
+        "style": "Chữ vàng gold lấp lánh"
+      },
+      "transition_to_next": {
+        "type": "whip_pan",
+        "motivation": "Whip pan cực nhanh sang trái để nối lại scene đầu tiên tạo vòng lặp"
+      },
+      "pacing_note": {
+        "rhythm": "FAST",
+        "energy_level": 10
+      }
+    },
+    {
+      "scene_id": "S07",
+      "timeframe": "00:24 - 00:30",
+      "section": "Loop Setup",
+      "dramatic_purpose": "Thiết lập câu nói dở dang kết nối ngược lại Scene 01 tạo vòng lặp hoàn hảo.",
+      "emotional_beat": "huyền thoại, kéo dài",
+      "visual": {
+        "description": "Cận cảnh Messi nhìn thẳng vào camera mỉm cười, giơ ngón tay chỉ lên trời. Khung hình quay chậm lại và mờ nhẹ dần khớp với chuyển động scene 1.",
+        "camera_shot": "Close-up slow motion",
+        "lighting": "Rim light ấm áp bao quanh"
+      },
+      "audio": {
+        "voiceover": "...nơi mà mọi người sẽ mãi mãi nhớ về [pause] khoảnh khắc...",
+        "voiceover_tone": "Trầm ấm, lửng lơ ở từ cuối cùng 'khoảnh khắc'",
+        "sfx": "Tiếng nhạc nhỏ dần cực nhanh chuẩn bị cho vòng lặp tiếp theo"
+      },
+      "on_screen_text": {
+        "content": "MÃI MÃI NHỚ VỀ...",
+        "style": "Chữ trắng viền đen"
+      },
+      "transition_to_next": {
+        "type": "whip_pan",
+        "motivation": "Whip pan cực nhanh nối thẳng lại S01"
+      },
+      "pacing_note": {
+        "rhythm": "FAST",
+        "energy_level": 8
+      }
+    }
+  ],
+  "narration_script": "Mọi người nói Messi đã chạm đến đỉnh cao ở Lu-sa-il, rằng đó là khoảnh khắc vĩ đại nhất của bóng đá. Nhưng hành trình vĩ đại ấy không bắt đầu bằng cúp vàng hay ánh hào quang. Nó bắt đầu từ những đêm dài cậu bé mười một tuổi ở Rô-sa-ri-ô phải tự tiêm hoóc-môn tăng trưởng vào chân mình chỉ để có cơ hội được tiếp tục chơi bóng. [pause] Suốt mười lăm năm sau đó là chịu đựng sự chỉ trích không ngừng nghỉ, gánh vác hy vọng của cả một quốc gia trên đôi vai, để rồi bốn lần gục ngã ngay trước ngưỡng cửa vinh quang. Đến kỳ World Cup trên đất Ca-ta năm hai không hai hai, ở trận chung kết, khi Ki-li-an Êm-báp-pê, gỡ hòa ba đều! ở phút một trăm mười tám, mọi thứ tưởng chừng đã sụp đổ hoàn toàn, Mét-xi cùng các đồng đội đã thể hiện được bản lĩnh của mình trước người Pháp trên chấm luân lưu, viết nên cái kết vĩ đại nhất trong lịch sử bóng đá thế giới. [pause] Nhưng câu chuyện chưa dừng lại ở đó. Ở tuổi ba mươi tám vị vua một lần nữa bước ra sân khấu lớn nhất hành tinh trên đất Mỹ, tại kỳ world cup cuối cùng trong sự nghiệp vĩ đại của mình, không phải để chứng minh, không phải để chinh phục, mà để bảo vệ ngôi vương, để viết nốt chương cuối của một giấc mơ chưa bao giờ ngừng cháy. [pause] Giờ đây, cả thế giới đang nín thở chờ đợi vũ điệu Tan-gô cuối cùng của GOAT. Nhấn Follow ngay để không bỏ lỡ bất kỳ câu chuyện truyền cảm hứng nào trong bóng đá.",
+  "directors_notes": [
+    "Voice: huu-bang — Giọng BTV chảy liền mạch như đọc bản tin, KHÔNG ngắt quãng giữa câu",
+    "Speech rate: 1.1x để tạo nhịp dồn dập, chuyên nghiệp, cuốn hút Gen Z",
+    "Quality: broadcast — 32 inference steps, guidance 2.2, mượt mà không chói",
+    "Phần 1 (0-37s): Hành trình 2022 — từ Rosario đến Lusail, đau khổ đến vinh quang",
+    "Phần 2 (37s+): Giấc mơ 2026 — bảo vệ ngôi vương trên đất Mỹ, chương cuối cùng",
+    "Kết thúc bằng 'vũ điệu cuối cùng của GOAT' — cliffhanger, tạo loop tự nhiên về 'Mọi người nói Messi...'"
+  ]
+}

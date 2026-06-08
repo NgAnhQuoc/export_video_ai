@@ -1,0 +1,112 @@
+{
+  "total_duration": 61.65,
+  "sample_rate": 24000,
+  "voice_id": "huu-bang",
+  "voice_name": "Hữu Bằng",
+  "bgm_volume": 0.5,
+  "bgm_bpm": 130,
+  "bgm_key": "minor",
+  "quality": "broadcast",
+  "screenplay": "/Users/quoc01/VIdeo_AI/film_script/argentina-worldcup-2022-loop.json",
+  "files": {
+    "mixed": "/Users/quoc01/VIdeo_AI/assets/argentina-wc2022/narration-loop.wav",
+    "voice": "/Users/quoc01/VIdeo_AI/assets/argentina-wc2022/narration-loop-voice.wav",
+    "bgm": "/Users/quoc01/VIdeo_AI/assets/argentina-wc2022/bgm.wav"
+  },
+  "sections": [
+    {
+      "index": 1,
+      "start": 0.0,
+      "duration": 5.36,
+      "text": "Mọi người nói Messi đã chạm đến đỉnh cao ở Lu-sai, rằng đó là khoảnh khắc vĩ đại nhất của bóng đá,"
+    },
+    {
+      "index": 2,
+      "start": 5.81,
+      "duration": 3.82,
+      "text": "nhưng hành trình vĩ đại ấy không bắt đầu bằng cúp vàng hay ánh hào quang,"
+    },
+    {
+      "index": 3,
+      "start": 10.07,
+      "duration": 8.1,
+      "text": "Nó bắt đầu từ những đêm dài cậu bé mười một tuổi ở Rô-sa-ri-ô phải tự tiêm hoóc-môn tăng trưởng vào chân mình, chỉ để có cơ hội được tiếp tục chơi bóng,"
+    },
+    {
+      "index": 4,
+      "start": 18.63,
+      "duration": 6.32,
+      "text": "Suốt mười lăm năm sau đó là chịu đựng sự chỉ trích không ngừng nghỉ, gánh vác hy vọng của cả một quốc gia trên đôi vai,"
+    },
+    {
+      "index": 5,
+      "start": 25.14,
+      "duration": 2.72,
+      "text": "và bốn lần gục ngã ngay trước ngưỡng cửa vinh quang,"
+    },
+    {
+      "index": 6,
+      "start": 28.32,
+      "duration": 3.28,
+      "text": "Để rồi đến kỳ World Cup trên đất Ca-ta, năm hai không hai hai,"
+    },
+    {
+      "index": 7,
+      "start": 31.8,
+      "duration": 3.24,
+      "text": "khi tỷ số hòa ba ba và mọi thứ tưởng chừng đã sụp đổ hoàn toàn,"
+    },
+    {
+      "index": 8,
+      "start": 35.5,
+      "duration": 6.42,
+      "text": "Mét-xi cùng các đồng đội đã thể hiện được bản lĩnh của mình, viết nên cái kết vĩ đại nhất trong lịch sử bóng đá thế giới,"
+    },
+    {
+      "index": 9,
+      "start": 42.37,
+      "duration": 1.68,
+      "text": "Nhưng câu chuyện chưa dừng lại ở đó,"
+    },
+    {
+      "index": 10,
+      "start": 44.24,
+      "duration": 4.36,
+      "text": "bởi vì ở tuổi ba mươi tám, vị vua một lần nữa bước ra sân khấu lớn nhất hành tinh,"
+    },
+    {
+      "index": 11,
+      "start": 49.06,
+      "duration": 4.06,
+      "text": "trên đất Mỹ, tại kỳ World Cup cuối cùng trong sự nghiệp huyền thoại của mình,"
+    },
+    {
+      "index": 12,
+      "start": 53.32,
+      "duration": 2.32,
+      "text": "Không phải để chứng minh, không phải để chinh phục,"
+    },
+    {
+      "index": 13,
+      "start": 56.09,
+      "duration": 4.71,
+      "text": "mà để bảo vệ ngôi vương, để viết nốt chương cuối của một giấc mơ chưa bao giờ ngừng cháy,"
+    },
+    {
+      "index": 14,
+      "start": 61.24,
+      "duration": 3.18,
+      "text": "và cả thế giới đang nín thở, chờ đợi vũ điệu cuối cùng của GOAT,"
+    },
+    {
+      "index": 15,
+      "start": 64.87,
+      "duration": 2.94,
+      "text": "Nhấn theo dõi ngay, để không bỏ lỡ bất kỳ khoảnh khắc nào"
+    }
+  ],
+  "hyperframes_hint": {
+    "next_step": "npx hyperframes transcribe /Users/quoc01/VIdeo_AI/assets/argentina-wc2022/narration-loop-voice.wav --model small --language vi",
+    "audio_tag": "<audio id=\"narration\" src=\"/Users/quoc01/VIdeo_AI/assets/argentina-wc2022/narration-loop.wav\" data-start=\"0\" data-track-index=\"0\" data-volume=\"1\"></audio>"
+  }
+}

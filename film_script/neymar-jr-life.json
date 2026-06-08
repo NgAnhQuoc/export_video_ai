@@ -1,0 +1,575 @@
+{
+  "metadata": {
+    "title": "Neymar Jr — Thiên Tài Bị Số Phận Thử Thách",
+    "logline": "Từ cậu bé nghèo ở Mogi das Cruzes chơi bóng chân trần đến siêu sao tỷ đô, Neymar Jr đã vượt qua chấn thương, nước mắt và sự hoài nghi để trở thành biểu tượng bất tử của bóng đá đẹp.",
+    "target_audience": "Fan bóng đá, người yêu thể thao, Gen Z & Millennials thích câu chuyện truyền cảm hứng",
+    "duration_seconds": 60,
+    "aspect_ratio": "9:16",
+    "platform": "TikTok / Shorts / Reels",
+    "style_and_tone": "Ấm áp, truyền cảm hứng, cinematic, storytelling sâu lắng",
+    "genre": "documentary",
+    "language": "vi",
+    "emotional_arc": "Awe → Nostalgia → Empathy → Pain → Hope → Triumph → Heartbreak → Resilience → Inspiration"
+  },
+  "production_notes": {
+    "director_vision": "Video kể câu chuyện Neymar Jr như một bản tình ca buồn đẹp về thiên tài và số phận. Mở đầu bằng khoảnh khắc rực rỡ nhất, sau đó quay ngược về tuổi thơ nghèo khó, hành trình từ Santos đến Barcelona và PSG, những chấn thương nghiệt ngã, và tinh thần không bao giờ gục ngã. Người xem phải cảm thấy xúc động, trân trọng và được truyền cảm hứng khi video kết thúc.",
+    "background_music": {
+      "00:00-00:15": "Piano solo ấm áp, 100 BPM, giai điệu buồn nhẹ nhàng đầy hoài niệm",
+      "00:15-00:35": "Strings orchestral dần dần tăng cường, 115 BPM, từ melancholy chuyển sang epic",
+      "00:35-00:50": "Full orchestra + piano climax, 125 BPM, triumphant rồi chuyển sang bittersweet",
+      "00:50-00:60": "Fade dần, piano solo quay về, nhẹ nhàng tắt trước CTA"
+    },
+    "color_grading": {
+      "00:00-00:08": "Warm golden tones — ánh hoàng hôn Brazil, nostalgia",
+      "00:08-00:20": "Saturated xanh vàng Brazil, tươi sáng, năng lượng trẻ",
+      "00:20-00:35": "Cool blue shift — áp lực, chấn thương, đau đớn",
+      "00:35-00:50": "Warm gold trở lại — hy vọng, phục hồi, trở lại",
+      "00:50-00:60": "Dark overlay cho CTA"
+    },
+    "sound_design": {
+      "ambient": "Tiếng sóng biển Brazil nhẹ, tiếng trẻ con cười đùa chơi bóng, tiếng reo hò sân vận động",
+      "foley_notes": "Tiếng bóng đập trên sân đất, tiếng giày đinh trên cỏ, tiếng còi trọng tài, tiếng khóc nghẹn",
+      "music_arc": "Piano buồn mở đầu, strings dần tăng ở phần struggle, climax khi Neymar ghi bàn tại Olympics, bittersweet khi chấn thương, piano ấm áp quay về khi trở lại sân cỏ"
+    },
+    "visual_style": "Cinematic photorealistic, warm tones, ánh sáng tự nhiên Brazil, dramatic shadows",
+    "mood_board": {
+      "color_palette": [
+        "#0a0f1a",
+        "#1e3a5f",
+        "#f5c542",
+        "#27ae60",
+        "#e74c3c",
+        "#f0ece4"
+      ],
+      "reference_style": "ESPN 30 for 30 documentary + Nike Football 'The Switch' ad",
+      "typography_style": "Montserrat Bold, viết hoa, màu vàng gold viền đen, xuất hiện mượt mà",
+      "image_style": "photorealistic cinematic",
+      "visual_density": "minimal_with_punch"
+    }
+  },
+  "storyboard": [
+    {
+      "scene_id": "S01",
+      "timeframe": "00:00 - 00:04",
+      "section": "Hook",
+      "dramatic_purpose": "Mở đầu bằng hình ảnh đẹp nhất, rực rỡ nhất để hook viewer ngay lập tức, rồi đặt câu hỏi kích thích tò mò.",
+      "emotional_beat": "awe",
+      "visual": {
+        "camera_shot": "Low angle slow motion",
+        "shot_motivation": "Góc thấp tôn vinh Neymar như một vị vua, slow motion tạo cảm giác thiêng liêng",
+        "description": "Neymar trong áo vàng Brazil, hai tay giang rộng, mặt ngước lên trời, confetti vàng rơi xung quanh dưới ánh đèn sân vận động.",
+        "lighting": "Spotlight vàng rực rỡ từ trên cao, ánh đèn sân vận động",
+        "color_temperature": "Warm (3200K) — golden hour, vinh quang"
+      },
+      "visual_assets": {
+        "type": "ai_generated",
+        "prompt": "Cinematic low angle portrait of a Brazilian soccer player in yellow jersey number 10, arms spread wide looking up to the sky, golden confetti falling, dramatic stadium lights from above, warm golden lighting, photorealistic, 9:16 portrait composition, 4K",
+        "style": "photorealistic cinematic",
+        "aspect_ratio": "9:16",
+        "treatment": "ken_burns_slow_zoom"
+      },
+      "vfx_suggestions": ["golden_flash", "lens_flare", "confetti_burst"],
+      "pacing_note": {
+        "rhythm": "MODERATE",
+        "energy_level": 8,
+        "breathing_room_after": false
+      },
+      "audio": {
+        "voiceover": "Họ gọi anh là thiên tài, là nghệ sĩ của sân cỏ.",
+        "voiceover_tone": "Trầm ấm, đĩnh đạc, mở đầu đầy trọng lượng",
+        "sfx": "Tiếng reo hò sân vận động vang dội + tiếng pháo giấy",
+        "silence_beat": false
+      },
+      "on_screen_text": {
+        "content": "THIÊN TÀI SÂN CỎ",
+        "style": "Chữ vàng gold viền đen, bold",
+        "animation": "Fade up from bottom with 0.3s ease-out",
+        "timing": "Appears at 0.5s, holds 3s"
+      },
+      "transition_to_next": {
+        "type": "smash_cut",
+        "motivation": "Cắt đột ngột về tuổi thơ nghèo khó — tạo contrast cực mạnh giữa vinh quang và xuất phát điểm"
+      }
+    },
+    {
+      "scene_id": "S02",
+      "timeframe": "00:04 - 00:09",
+      "section": "Origin",
+      "dramatic_purpose": "Cho viewer thấy xuất phát điểm khiêm tốn, tạo đồng cảm và thiết lập hành trình từ số không.",
+      "emotional_beat": "nostalgia",
+      "visual": {
+        "camera_shot": "Wide shot + slow tilt down",
+        "shot_motivation": "Wide shot để thấy sự nhỏ bé của cậu bé giữa con ngõ nghèo, tilt down từ bầu trời xuống mặt đất tạo cảm giác thực tế",
+        "description": "Cậu bé nhỏ con chơi bóng chân trần trên con ngõ đất đỏ ở Brazil, bóng làm từ vớ cuộn tròn, nhà lụp xụp hai bên.",
+        "lighting": "Ánh hoàng hôn vàng cam ấm áp chiếu qua ngõ hẻm",
+        "color_temperature": "Warm (3000K) — nostalgia, tuổi thơ"
+      },
+      "visual_assets": {
+        "type": "ai_generated",
+        "prompt": "Cinematic wide shot of a small Brazilian boy playing soccer barefoot in a narrow red dirt alley in a poor neighborhood, makeshift ball from socks, humble houses with rusty roofs on both sides, warm golden sunset light streaming through, photorealistic, nostalgic atmosphere, 9:16 portrait, 4K",
+        "style": "photorealistic cinematic",
+        "aspect_ratio": "9:16",
+        "treatment": "ken_burns_pan"
+      },
+      "vfx_suggestions": ["bokeh_background", "film_grain"],
+      "pacing_note": {
+        "rhythm": "SLOW",
+        "energy_level": 4,
+        "breathing_room_after": false
+      },
+      "audio": {
+        "voiceover": "Nhưng trước ánh hào quang ấy, Nây-ma lớn lên trong một gia đình nghèo ở Mô-gi đát Cru-dét, chơi bóng chân trần trên con ngõ đất đỏ.",
+        "voiceover_tone": "Trầm ấm, tự sự, gần gũi như kể chuyện",
+        "sfx": "Tiếng bóng đá đập trên đất + tiếng trẻ con cười đùa xa xa",
+        "silence_beat": false
+      },
+      "on_screen_text": {
+        "content": null,
+        "style": null,
+        "animation": null,
+        "timing": null
+      },
+      "transition_to_next": {
+        "type": "dissolve",
+        "motivation": "Hòa ảnh mượt mà — thời gian trôi qua, cậu bé lớn lên"
+      }
+    },
+    {
+      "scene_id": "S03",
+      "timeframe": "00:09 - 00:13",
+      "section": "The Gift",
+      "dramatic_purpose": "Cho thấy tài năng thiên bẩm tỏa sáng ngay từ nhỏ — viewer bắt đầu tin vào câu chuyện này.",
+      "emotional_beat": "wonder",
+      "visual": {
+        "camera_shot": "Medium shot + tracking",
+        "shot_motivation": "Tracking theo cậu bé qua hàng rào thủ để thấy sự nhanh nhẹn, kỹ thuật thiên bẩm",
+        "description": "Cậu bé thiếu niên mặc áo Santos trắng, đang rê bóng qua hàng rào thủ trên sân tập nhỏ, nụ cười rạng rỡ.",
+        "lighting": "Ánh nắng buổi sáng tươi sáng, tràn đầy năng lượng",
+        "color_temperature": "Warm (4000K) — năng lượng tươi trẻ"
+      },
+      "visual_assets": {
+        "type": "ai_generated",
+        "prompt": "Cinematic medium shot of a teenage Brazilian soccer prodigy in white Santos FC jersey dribbling past defenders on a training ground, bright morning sunlight, joyful expression, dynamic action pose, photorealistic, vibrant green grass, 9:16 portrait, 4K",
+        "style": "photorealistic cinematic",
+        "aspect_ratio": "9:16",
+        "treatment": "ken_burns_slow_zoom"
+      },
+      "vfx_suggestions": ["lens_flare", "bokeh_background"],
+      "pacing_note": {
+        "rhythm": "MODERATE",
+        "energy_level": 6,
+        "breathing_room_after": false
+      },
+      "audio": {
+        "voiceover": "Cha anh, một cựu cầu thủ, đã nhìn thấy ánh sáng trong đôi chân ấy. Mười bảy tuổi, Nây-ma đã tỏa sáng rực rỡ tại San-tốt.",
+        "voiceover_tone": "Ấm áp, tự hào, giọng dần sáng lên",
+        "sfx": "Tiếng bóng lăn trên cỏ + tiếng vỗ tay tán thưởng",
+        "silence_beat": false
+      },
+      "on_screen_text": {
+        "content": "SANTOS FC",
+        "style": "Chữ trắng viền đen, nhỏ gọn",
+        "animation": "Slide in from left, 0.3s",
+        "timing": "Appears at 1s, holds 2.5s"
+      },
+      "transition_to_next": {
+        "type": "light_leak",
+        "motivation": "Light leak vàng — ánh sáng ngôi sao sắp bùng nổ"
+      }
+    },
+    {
+      "scene_id": "S04",
+      "timeframe": "00:13 - 00:17",
+      "section": "Rising Action",
+      "dramatic_purpose": "Bước nhảy vọt — từ Brazil sang châu Âu, từ Santos đến Barcelona — viewer cảm nhận sự vĩ đại đang hình thành.",
+      "emotional_beat": "excitement",
+      "visual": {
+        "camera_shot": "Close-up portrait",
+        "shot_motivation": "Close-up khuôn mặt tự tin, ánh mắt rực lửa — viewer nhìn thấy quyết tâm",
+        "description": "Neymar mặc áo Barcelona xanh đỏ, nụ cười tự tin, bước ra sân Camp Nou dưới ánh đèn rực rỡ, khán đài chật kín.",
+        "lighting": "Ánh đèn sân vận động hùng vĩ + spotlight",
+        "color_temperature": "Neutral — chuyên nghiệp, quyết đoán"
+      },
+      "visual_assets": {
+        "type": "ai_generated",
+        "prompt": "Cinematic close-up portrait of a confident young Brazilian soccer star in blue and red Barcelona jersey, stepping onto a massive stadium pitch under bright floodlights, packed crowd in background bokeh, determined expression, dramatic lighting, photorealistic, 9:16 portrait, 4K",
+        "style": "photorealistic cinematic",
+        "aspect_ratio": "9:16",
+        "treatment": "ken_burns_slow_zoom"
+      },
+      "vfx_suggestions": ["lens_flare", "golden_flash"],
+      "pacing_note": {
+        "rhythm": "FAST",
+        "energy_level": 7,
+        "breathing_room_after": false
+      },
+      "audio": {
+        "voiceover": "Năm hai không mười ba, cả thế giới nín thở khi anh đặt chân đến Bác-xê-lô-na, sát cánh cùng Mét-xi và Su-a-rét trong bộ ba huyền thoại.",
+        "voiceover_tone": "Hào hứng, năng lượng cao, đẩy nhanh nhịp",
+        "sfx": "Tiếng reo hò vang dội + tiếng nhạc hiệu Chem-pi-ơn Líc",
+        "silence_beat": false
+      },
+      "on_screen_text": {
+        "content": "MSN",
+        "style": "Chữ vàng gold bold, lớn",
+        "animation": "Slam in with bounce, 0.4s",
+        "timing": "Appears at 2s, holds 2s"
+      },
+      "transition_to_next": {
+        "type": "crossfade",
+        "motivation": "Crossfade mượt mà — từ vinh quang club sang vinh quang quốc gia"
+      }
+    },
+    {
+      "scene_id": "S05",
+      "timeframe": "00:17 - 00:21",
+      "section": "Peak",
+      "dramatic_purpose": "Đỉnh cao sự nghiệp — vô địch mọi thứ, MSN thống trị, nhưng cũng là lúc bắt đầu sóng gió.",
+      "emotional_beat": "triumph",
+      "visual": {
+        "camera_shot": "Wide shot celebration",
+        "shot_motivation": "Wide shot ôm trọn khoảnh khắc ăn mừng — viewer thấy tầm vóc của chiến thắng",
+        "description": "Ba cầu thủ ôm nhau ăn mừng trên sân cỏ xanh, confetti bay đầy trời, nền sân vận động rực sáng.",
+        "lighting": "Flood light rực rỡ, confetti phản chiếu ánh sáng vàng",
+        "color_temperature": "Warm (3500K) — vinh quang, hạnh phúc"
+      },
+      "visual_assets": {
+        "type": "ai_generated",
+        "prompt": "Cinematic wide shot of three soccer players celebrating on a green pitch, arms around each other, golden confetti falling from above, massive stadium with cheering crowd in background, dramatic floodlights, warm triumphant atmosphere, photorealistic, 9:16 portrait, 4K",
+        "style": "photorealistic cinematic",
+        "aspect_ratio": "9:16",
+        "treatment": "ken_burns_slow_zoom"
+      },
+      "vfx_suggestions": ["confetti_burst", "golden_flash", "god_rays"],
+      "pacing_note": {
+        "rhythm": "FAST",
+        "energy_level": 9,
+        "breathing_room_after": true
+      },
+      "audio": {
+        "voiceover": "Chem-pi-ơn Líc, La Li-ga, tất cả nằm trong tay. Nây-ma đã chạm đến đỉnh cao.",
+        "voiceover_tone": "Tự hào, mạnh mẽ, peak energy",
+        "sfx": "Tiếng pháo giấy bùng nổ + tiếng reo hò cực đại",
+        "silence_beat": false
+      },
+      "on_screen_text": {
+        "content": "ĐỈNH CAO",
+        "style": "Chữ vàng gold lấp lánh, cỡ lớn",
+        "animation": "Scale up from center with glow, 0.5s",
+        "timing": "Appears at 1s, holds 2.5s"
+      },
+      "transition_to_next": {
+        "type": "fade_to_black",
+        "motivation": "Fade to black — khoảnh khắc tĩnh lặng trước cơn bão"
+      }
+    },
+    {
+      "scene_id": "S06",
+      "timeframe": "00:21 - 00:25",
+      "section": "The Fall",
+      "dramatic_purpose": "Bước ngoặt đau đớn nhất — chấn thương tại World Cup 2014 trên sân nhà. Viewer phải cảm nhận được nỗi đau.",
+      "emotional_beat": "heartbreak",
+      "visual": {
+        "camera_shot": "Close-up + slow motion",
+        "shot_motivation": "Close-up khuôn mặt đau đớn trong slow motion — mỗi giây đều nặng nề, viewer cảm nhận từng giọt nước mắt",
+        "description": "Neymar nằm trên cáng, mặt nhăn nhó đau đớn, tay bám chặt tay người khiêng, nước mắt lăn dài. Nền desaturated.",
+        "lighting": "Ánh sáng lạnh, xanh, desaturated — cô đơn, đau khổ",
+        "color_temperature": "Cool (6500K) — đau đớn, mất mát"
+      },
+      "visual_assets": {
+        "type": "ai_generated",
+        "prompt": "Cinematic close-up of an injured soccer player lying on a medical stretcher, face grimacing in pain, tears streaming down, hands gripping the stretcher rail, desaturated cool blue lighting, stadium lights in distant bokeh background, emotional, photorealistic, 9:16 portrait, 4K",
+        "style": "photorealistic cinematic",
+        "aspect_ratio": "9:16",
+        "treatment": "ken_burns_slow_zoom"
+      },
+      "vfx_suggestions": ["desaturation", "scan_lines", "film_grain"],
+      "pacing_note": {
+        "rhythm": "VERY_SLOW",
+        "energy_level": 3,
+        "breathing_room_after": false
+      },
+      "audio": {
+        "voiceover": "Nhưng số phận đã thử thách anh. Guốc Cáp hai không mười bốn trên chính quê nhà, một cú va chạm gãy xương sống, giấc mơ vỡ tan trước mắt hàng triệu người.",
+        "voiceover_tone": "Trầm buồn, nghẹn ngào, chậm rãi — để viewer cảm nhận nỗi đau",
+        "sfx": "Tiếng im lặng kéo dài + tiếng khóc nghẹn + nhạc strings buồn",
+        "silence_beat": true
+      },
+      "on_screen_text": {
+        "content": "GÃY XƯƠNG SỐNG",
+        "style": "Chữ đỏ nhạt viền đen",
+        "animation": "Fade in slowly, 0.5s",
+        "timing": "Appears at 2s, holds 2s"
+      },
+      "transition_to_next": {
+        "type": "dissolve",
+        "motivation": "Dissolve chậm — thời gian chữa lành vết thương"
+      }
+    },
+    {
+      "scene_id": "S07",
+      "timeframe": "00:25 - 00:29",
+      "section": "The Price",
+      "dramatic_purpose": "Cái giá của sự vĩ đại — PSG, chấn thương liên miên, sự hoài nghi. Viewer thấy Neymar không chỉ là ngôi sao mà còn là con người.",
+      "emotional_beat": "melancholy",
+      "visual": {
+        "camera_shot": "Medium shot + slow dolly out",
+        "shot_motivation": "Dolly out từ từ tạo cảm giác cô đơn, xa cách — Neymar ngồi một mình",
+        "description": "Neymar ngồi một mình trên băng ghế phòng thay đồ, đầu cúi, hai tay ôm đầu gối bị quấn băng. Ánh sáng mờ ảo.",
+        "lighting": "Ánh sáng đơn từ một ngọn đèn — cô đơn, introspective",
+        "color_temperature": "Cool (5500K) — cô đơn, suy tư"
+      },
+      "visual_assets": {
+        "type": "ai_generated",
+        "prompt": "Cinematic medium shot of a lonely soccer player sitting alone on a bench in a dimly lit locker room, head down, hands on bandaged knee, single overhead light creating dramatic shadows, melancholic atmosphere, photorealistic, 9:16 portrait, 4K",
+        "style": "photorealistic cinematic",
+        "aspect_ratio": "9:16",
+        "treatment": "ken_burns_slow_zoom"
+      },
+      "vfx_suggestions": ["film_grain", "bokeh_background"],
+      "pacing_note": {
+        "rhythm": "SLOW",
+        "energy_level": 3,
+        "breathing_room_after": false
+      },
+      "audio": {
+        "voiceover": "Pa-ri, những năm tháng đỉnh cao nhưng cũng đầy cô đơn. Chấn thương chồng chấn thương, người ta bắt đầu hoài nghi, bắt đầu quên.",
+        "voiceover_tone": "Trầm buồn, tự sự, nhẹ nhàng nhưng có trọng lượng",
+        "sfx": "Tiếng đồng hồ tích tắc nhẹ + silence",
+        "silence_beat": false
+      },
+      "on_screen_text": {
+        "content": null,
+        "style": null,
+        "animation": null,
+        "timing": null
+      },
+      "transition_to_next": {
+        "type": "light_leak",
+        "motivation": "Light leak ấm — ánh sáng le lói trở lại, hy vọng bắt đầu"
+      }
+    },
+    {
+      "scene_id": "S08",
+      "timeframe": "00:29 - 00:33",
+      "section": "The Return",
+      "dramatic_purpose": "Bước ngoặt — Neymar không gục ngã, anh đứng dậy. Viewer bắt đầu cảm nhận sức mạnh nội tại.",
+      "emotional_beat": "hope",
+      "visual": {
+        "camera_shot": "Low angle + slow dolly in",
+        "shot_motivation": "Góc thấp tôn vinh sự trở lại, dolly in từ từ kéo viewer vào khoảnh khắc quyết tâm",
+        "description": "Neymar đứng ở đường hầm sân vận động, ánh sáng phía trước rực rỡ, bóng đổ phía sau, bước từng bước ra sân.",
+        "lighting": "Backlight mạnh từ cuối đường hầm — ánh sáng cuối con đường",
+        "color_temperature": "Warm (4000K) — hy vọng, tái sinh"
+      },
+      "visual_assets": {
+        "type": "ai_generated",
+        "prompt": "Cinematic low angle silhouette of a soccer player walking through a stadium tunnel towards bright warm light at the end, dramatic backlight creating a heroic silhouette, shadow to light transition, determination, photorealistic, 9:16 portrait, 4K",
+        "style": "photorealistic cinematic",
+        "aspect_ratio": "9:16",
+        "treatment": "ken_burns_slow_zoom"
+      },
+      "vfx_suggestions": ["god_rays", "lens_flare"],
+      "pacing_note": {
+        "rhythm": "MODERATE",
+        "energy_level": 6,
+        "breathing_room_after": false
+      },
+      "audio": {
+        "voiceover": "Nhưng thiên tài không bao giờ tắt. Mỗi lần ngã, Nây-ma lại đứng dậy, lại bước ra ánh sáng.",
+        "voiceover_tone": "Dần mạnh mẽ, ấm áp, truyền cảm hứng",
+        "sfx": "Tiếng bước chân vang vọng trong đường hầm + tiếng reo hò xa xa dần lớn",
+        "silence_beat": false
+      },
+      "on_screen_text": {
+        "content": "ĐỨNG DẬY",
+        "style": "Chữ trắng bold, ánh sáng glow nhẹ",
+        "animation": "Fade up from bottom, 0.4s",
+        "timing": "Appears at 1.5s, holds 2s"
+      },
+      "transition_to_next": {
+        "type": "crossfade",
+        "motivation": "Crossfade mượt — từ hy vọng sang hành động"
+      }
+    },
+    {
+      "scene_id": "S09",
+      "timeframe": "00:33 - 00:37",
+      "section": "The Legacy",
+      "dramatic_purpose": "Nhắc nhở viewer về di sản không thể phủ nhận — Olympic vàng, kỷ lục ghi bàn Brazil. Neymar không chỉ là ngôi sao, anh là huyền thoại.",
+      "emotional_beat": "pride",
+      "visual": {
+        "camera_shot": "Medium close-up",
+        "shot_motivation": "Medium close-up để thấy cả con người lẫn tấm huy chương — cá nhân và thành tựu hòa quyện",
+        "description": "Neymar hôn tấm huy chương vàng Olympic, nước mắt hạnh phúc lăn trên má, áo vàng Brazil rực rỡ.",
+        "lighting": "Warm golden light — vinh quang thiêng liêng",
+        "color_temperature": "Warm (3200K) — vinh quang, tự hào"
+      },
+      "visual_assets": {
+        "type": "ai_generated",
+        "prompt": "Cinematic medium close-up of a Brazilian soccer player kissing a gold Olympic medal, tears of joy on face, wearing yellow Brazil jersey, warm golden stadium lighting, emotional moment, photorealistic, 9:16 portrait, 4K",
+        "style": "photorealistic cinematic",
+        "aspect_ratio": "9:16",
+        "treatment": "ken_burns_slow_zoom"
+      },
+      "vfx_suggestions": ["golden_flash", "sparkle_rain"],
+      "pacing_note": {
+        "rhythm": "MODERATE",
+        "energy_level": 8,
+        "breathing_room_after": false
+      },
+      "audio": {
+        "voiceover": "Huy chương vàng Ô-lim-pích, vua phá lưới đội tuyển Bra-din, những kỷ lục mà không ai có thể xóa nhòa.",
+        "voiceover_tone": "Tự hào, mạnh mẽ, chắc nịch",
+        "sfx": "Tiếng quốc ca Brazil nhẹ + tiếng vỗ tay",
+        "silence_beat": false
+      },
+      "on_screen_text": {
+        "content": "HUYỀN THOẠI",
+        "style": "Chữ vàng gold viền đen, lấp lánh",
+        "animation": "Scale up with golden glow, 0.4s",
+        "timing": "Appears at 1s, holds 2.5s"
+      },
+      "transition_to_next": {
+        "type": "crossfade",
+        "motivation": "Crossfade ấm áp — chuyển sang thông điệp truyền cảm hứng"
+      }
+    },
+    {
+      "scene_id": "S10",
+      "timeframe": "00:37 - 00:42",
+      "section": "The Message",
+      "dramatic_purpose": "Thông điệp cốt lõi — Neymar là biểu tượng của việc không bao giờ bỏ cuộc. Viewer được truyền cảm hứng.",
+      "emotional_beat": "inspiration",
+      "visual": {
+        "camera_shot": "Close-up portrait + subtle dolly in",
+        "shot_motivation": "Close-up ánh mắt kiên định, dolly in kéo viewer vào tâm hồn — kết nối cá nhân",
+        "description": "Neymar nhìn thẳng về phía trước, ánh mắt kiên định, nụ cười nhẹ, ánh sáng ấm áp chiếu một bên mặt.",
+        "lighting": "Rembrandt lighting — dramatic nhưng ấm áp",
+        "color_temperature": "Warm (3500K) — ấm áp, chân thành"
+      },
+      "visual_assets": {
+        "type": "ai_generated",
+        "prompt": "Cinematic close-up portrait of a determined Brazilian soccer player looking directly at camera, slight confident smile, Rembrandt lighting with warm tones on one side of face, dark background, intense eyes full of determination, photorealistic, 9:16 portrait, 4K",
+        "style": "photorealistic cinematic",
+        "aspect_ratio": "9:16",
+        "treatment": "ken_burns_slow_zoom"
+      },
+      "vfx_suggestions": ["bokeh_background", "film_grain"],
+      "pacing_note": {
+        "rhythm": "SLOW",
+        "energy_level": 7,
+        "breathing_room_after": true
+      },
+      "audio": {
+        "voiceover": "Nây-ma không chỉ là một cầu thủ. Anh là minh chứng sống rằng thiên tài thật sự không bao giờ tắt, dù số phận có nghiệt ngã đến đâu.",
+        "voiceover_tone": "Truyền cảm hứng, ấm áp, chậm rãi, đầy trọng lượng — climax emotional",
+        "sfx": "Piano solo nhẹ nhàng + silence nhẹ",
+        "silence_beat": false
+      },
+      "on_screen_text": {
+        "content": "KHÔNG BAO GIỜ TẮT",
+        "style": "Chữ trắng bold, glow ấm áp",
+        "animation": "Typewriter effect, character by character",
+        "timing": "Appears at 2s, holds 3s"
+      },
+      "transition_to_next": {
+        "type": "crossfade",
+        "motivation": "Crossfade nhẹ nhàng sang khoảnh khắc cuối — cảm xúc lắng đọng"
+      }
+    },
+    {
+      "scene_id": "S11",
+      "timeframe": "00:42 - 00:47",
+      "section": "Resolution",
+      "dramatic_purpose": "Kết thúc mở — Neymar vẫn đang viết câu chuyện của mình. Viewer cảm thấy hành trình chưa kết thúc, muốn follow để theo dõi tiếp.",
+      "emotional_beat": "warmth",
+      "visual": {
+        "camera_shot": "Wide shot + slow dolly out",
+        "shot_motivation": "Dolly out từ từ — Neymar nhỏ dần giữa sân cỏ rộng lớn, nhưng không cô đơn mà đầy hy vọng",
+        "description": "Neymar đứng giữa sân cỏ xanh mướt, nhìn về phía khán đài, ánh hoàng hôn vàng cam chiếu từ phía sau, bóng đổ dài.",
+        "lighting": "Golden hour — backlight ấm áp, bóng dài",
+        "color_temperature": "Warm (3000K) — golden hour, bình yên, hy vọng"
+      },
+      "visual_assets": {
+        "type": "ai_generated",
+        "prompt": "Cinematic wide shot of a soccer player standing alone in the center of a vast green pitch, facing towards the stands, beautiful golden sunset backlighting creating long shadow, warm amber atmosphere, peaceful yet powerful, photorealistic, 9:16 portrait, 4K",
+        "style": "photorealistic cinematic",
+        "aspect_ratio": "9:16",
+        "treatment": "ken_burns_pan"
+      },
+      "vfx_suggestions": ["god_rays", "lens_flare", "film_grain"],
+      "pacing_note": {
+        "rhythm": "VERY_SLOW",
+        "energy_level": 5,
+        "breathing_room_after": true
+      },
+      "audio": {
+        "voiceover": "Câu chuyện của Nây-ma chưa kết thúc. Và có lẽ, nó sẽ không bao giờ kết thúc. [pause] Nhấn Follow ngay để không bỏ lỡ những câu chuyện truyền cảm hứng nhất trong bóng đá.",
+        "voiceover_tone": "Trầm ấm, lửng lơ, để lại dư vị — rồi chuyển sang CTA giọng thân thiện",
+        "sfx": "Piano cuối cùng ngân dài + tiếng gió nhẹ",
+        "silence_beat": false
+      },
+      "on_screen_text": {
+        "content": "CHƯA KẾT THÚC",
+        "style": "Chữ vàng gold, glow ấm áp",
+        "animation": "Fade in slowly, 0.8s",
+        "timing": "Appears at 1s, holds 3s, fades before CTA"
+      },
+      "transition_to_next": {
+        "type": "fade_to_black",
+        "motivation": "Fade to black — chuyển sang CTA cuối video"
+      }
+    },
+    {
+      "scene_id": "S12",
+      "timeframe": "00:47 - 00:60",
+      "section": "CTA",
+      "dramatic_purpose": "Kêu gọi Follow kênh bóng đá — giữ chân viewer sau khi đã bị cuốn vào câu chuyện.",
+      "emotional_beat": "action",
+      "visual": {
+        "camera_shot": "Static centered",
+        "shot_motivation": "Static để viewer tập trung vào nút Follow — không distraction",
+        "description": "Nền sân vận động mờ ảo, avatar kênh bóng đá ở giữa, nút Follow hiện rõ, cursor animation click vào nút.",
+        "lighting": "Dark overlay + spotlight vào CTA elements",
+        "color_temperature": "Neutral — professional"
+      },
+      "visual_assets": {
+        "type": "ai_generated",
+        "prompt": "Dark stadium background with soft bokeh lights, centered layout for CTA overlay, cinematic dark atmosphere, photorealistic, 9:16 portrait",
+        "style": "photorealistic cinematic",
+        "aspect_ratio": "9:16",
+        "treatment": "static_bg"
+      },
+      "vfx_suggestions": ["fade"],
+      "pacing_note": {
+        "rhythm": "MODERATE",
+        "energy_level": 5,
+        "breathing_room_after": false
+      },
+      "audio": {
+        "voiceover": null,
+        "voiceover_tone": null,
+        "sfx": "Click sound at 3.6s into CTA",
+        "silence_beat": false
+      },
+      "on_screen_text": {
+        "content": "FOLLOW",
+        "style": "Nút Follow trắng trên nền đỏ, chuyển sang Đã Follow",
+        "animation": "Button press animation + checkmark",
+        "timing": "Button appears at 1s, click at 3.6s"
+      }
+    }
+  ],
+  "narration_script": "Họ gọi anh là thiên tài. Là nghệ sĩ của sân cỏ. Nhưng trước ánh hào quang ấy, mấy ai biết được, cậu bé Neymar đã lớn lên trong một gia đình nghèo ở ngoại ô thành phố Sao Paulo, chơi bóng đôi chân trần trên những con ngõ đất đỏ. Cha anh, một cựu cầu thủ, đã nhìn thấy ngọn lửa trong đôi chân ấy. [pause] Mười bảy tuổi, Neymar tỏa sáng rực rỡ trong màu áo Santos. Và rồi năm hai không mười ba, cả thế giới nín thở khi anh đặt chân đến xứ Catalonia, sát cánh cùng Messi và Suarez tạo thành bộ ba huyền thoại. Cúp C1 châu Âu, La Liga, tất cả nằm trong tay. Neymar đã chạm đến đỉnh cao của sự nghiệp. [pause] Nhưng số phận đã thử thách anh. Cúp thế giới hai không mười bốn ngay trên chính quê nhà, một cú va chạm gãy xương sống đã cướp đi tất cả. Giấc mơ vỡ tan trước mắt hàng triệu người Brazil. [pause] Kết thúc mùa giải trong đau đớn, Neymar rời Tây Ban Nha để đến với thủ đô nước Pháp. Những năm tháng đỉnh cao nhưng cũng đầy cô đơn. Anh đắm chìm vào những buổi tiệc thâu đêm, và chấn thương cứ chồng chấn thương. Người hâm mộ bắt đầu hoài nghi. Một ngôi sao bắt đầu bị lãng quên. [pause] Nhưng ánh sáng của thiên tài không bao giờ tắt. Mỗi lần ngã, Neymar lại đứng dậy, lại bước ra ánh sáng. Huy chương vàng thế vận hội, vua phá lưới đội tuyển quốc gia, những kỷ lục mà không ai có thể xóa nhòa. [pause] Neymar không chỉ là một cầu thủ. Anh là minh chứng sống rằng điệu nhảy của vũ công samba trên sân cỏ sẽ không bao giờ dừng lại, dù số phận có nghiệt ngã đến đâu. Câu chuyện của Neymar chưa kết thúc. Và có lẽ, nó sẽ không bao giờ kết thúc. [pause] Nhấn theo dõi ngay để không bỏ lỡ những câu chuyện truyền cảm hứng nhất trong thế giới bóng đá.",
+  "directors_notes": [
+    "Voice: huu-bang — Giọng BTV ấm áp, truyền cảm, mạch lạc",
+    "Speech rate: 1.05x — pacing tự nhiên, không quá nhanh, phù hợp tone ấm áp",
+    "Quality: broadcast — 32 inference steps, mượt mà",
+    "Tone: Ấm áp & truyền cảm hứng — không đanh thép như Messi video, mà nhẹ nhàng, sâu lắng hơn",
+    "Color arc: Golden warm → Cool blue (chấn thương) → Warm gold trở lại (phục hồi)",
+    "Pronunciation: Neymar = Nây-ma, Barcelona = Bác-xê-lô-na, Santos = San-tốt, Mogi das Cruzes = Mô-gi đát Cru-dét, PSG = Pa-ri, Suárez = Su-a-rét",
+    "Kết thúc mở — 'chưa kết thúc' tạo cliffhanger nhẹ, viewer muốn follow để biết tiếp",
+    "Scene 6 (chấn thương) là emotional climax — cần silence beat và pacing rất chậm"
+  ]
+}

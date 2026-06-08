@@ -1,0 +1,58 @@
+{
+  "total_duration": 33.3,
+  "sample_rate": 24000,
+  "voice_id": "tuan-duong",
+  "voice_name": "Tuấn Dương",
+  "bgm_volume": 0.0,
+  "bgm_bpm": 120,
+  "bgm_key": "major",
+  "quality": "high",
+  "screenplay": "/Users/quoc01/VIdeo_AI/ai_time_app/screenplay-tts.json",
+  "files": {
+    "mixed": "/Users/quoc01/VIdeo_AI/ai_time_app/assets/narration.wav",
+    "voice": "/Users/quoc01/VIdeo_AI/ai_time_app/assets/narration-voice.wav",
+    "bgm": "/Users/quoc01/VIdeo_AI/ai_time_app/assets/bgm.wav"
+  },
+  "sections": [
+    {
+      "index": 1,
+      "start": 0.0,
+      "duration": 3.32,
+      "text": "Lại trễ đét-lai? Một ngày 24 giờ thực sự không đủ?"
+    },
+    {
+      "index": 2,
+      "start": 3.62,
+      "duration": 5.49,
+      "text": "Họp hành, báo cáo, việc không tên. Bạn đang mất 3 tiếng mỗi ngày chỉ để sắp xếp việc cần làm!"
+    },
+    {
+      "index": 3,
+      "start": 9.41,
+      "duration": 4.61,
+      "text": "Dừng lại đi! Hãy để TimeMaster ây-ai, Trợ lý ây-ai thế hệ mới, gánh vác thay bạn."
+    },
+    {
+      "index": 4,
+      "start": 14.32,
+      "duration": 7.34,
+      "text": "Chỉ với 1 chạm, ây-ai sẽ tự động phân loại việc gấp, tối ưu lịch trình và nhắc nhở bạn thông minh để không bao giờ bị kiệt sức."
+    },
+    {
+      "index": 5,
+      "start": 21.96,
+      "duration": 6.38,
+      "text": "Làm việc ít hơn, hiệu quả cao hơn. Hơn 100 nghìn dân văn phòng đã lấy lại 2 giờ thảnh thơi mỗi ngày."
+    },
+    {
+      "index": 6,
+      "start": 28.64,
+      "duration": 4.66,
+      "text": "Tải ngay TimeMaster ây-ai tại link trong bio để trải nghiệm miễn phí hôm nay!"
+    }
+  ],
+  "hyperframes_hint": {
+    "next_step": "npx hyperframes transcribe /Users/quoc01/VIdeo_AI/ai_time_app/assets/narration-voice.wav --model small --language vi",
+    "audio_tag": "<audio id=\"narration\" src=\"/Users/quoc01/VIdeo_AI/ai_time_app/assets/narration.wav\" data-start=\"0\" data-track-index=\"0\" data-volume=\"1\"></audio>"
+  }
+}

@@ -1,0 +1,291 @@
+{
+  "metadata": {
+    "title": "Đêm Lusail — Messi & Giấc Mơ Cuối Cùng",
+    "logline": "Hành trình từ cậu bé Rosario đến đêm vinh quang ở Lusail — câu chuyện về giấc mơ không bao giờ chết.",
+    "target_audience": "Fan bóng đá, người yêu thể thao, Gen Z & Millennials",
+    "duration_seconds": 30,
+    "aspect_ratio": "9:16",
+    "platform": "TikTok / Reels / Shorts",
+    "style_and_tone": "Documentary cinematic — giọng BTV chuyên nghiệp, mạch lạc, hình ảnh mạnh",
+    "genre": "documentary",
+    "language": "vi",
+    "emotional_arc": "Tuổi thơ → Đau → Kiên trì → Hy vọng → Climax → Vinh quang → Bất tử"
+  },
+  "production_notes": {
+    "director_vision": "Kể bằng hình ảnh cụ thể — mỗi scene là một bức ảnh đọng lại. Narration không kể lể mà ĐẶT viewer vào từng khoảnh khắc. Giọng đọc rõ ràng, mạch lạc, truyền cảm — giống BTV thể thao đang dẫn chương trình đặc biệt.",
+    "background_music": {
+      "00:00-00:08": "Piano nhẹ + ambient — nostalgic, warm",
+      "00:08-00:16": "Strings crescendo dần — tension building",
+      "00:16-00:22": "Drums + orchestra build → 1s silence → EXPLOSION",
+      "00:22-00:30": "Orchestra decrescendo → piano trở lại"
+    },
+    "color_grading": {
+      "00:00-00:08": "Sepia warm → desaturated cool — từ hoài niệm sang đau",
+      "00:08-00:16": "Cool blue → amber dần — hy vọng le lói",
+      "00:16-00:22": "Amber → gold explosion — climax",
+      "00:22-00:30": "Ultra warm gold → warm black — thiêng liêng"
+    },
+    "mood_board": {
+      "color_palette": ["#000000", "#0a0a0f", "#1a2744", "#c8941e", "#f5c542", "#ffffff"],
+      "reference_style": "The Last Dance + Nike Dream Crazy",
+      "typography_style": "Bold condensed cho text lớn, serif italic cho quotes",
+      "image_style": "photorealistic cinematic",
+      "visual_density": "minimal_with_punch"
+    }
+  },
+  "storyboard": [
+    {
+      "scene_id": "S01",
+      "timeframe": "00:00 - 00:04",
+      "section": "Hook — Tuổi thơ",
+      "dramatic_purpose": "Mở bằng hình ảnh gốc — cậu bé Rosario và quả bóng. Tạo nền tảng cảm xúc.",
+      "emotional_beat": "hoài niệm ấm áp",
+      "visual": {
+        "description": "Đường phố Rosario, hoàng hôn. Cậu bé đá bóng vào bức tường. Bóng đổ dài.",
+        "camera_shot": "Wide shot → slow zoom in",
+        "lighting": "Golden hour, rim light ấm"
+      },
+      "audio": {
+        "voiceover": "Năm nghìn chín trăm tám bảy, trên một con phố nhỏ ở Rosario, có một cậu bé đá bóng vào tường mỗi ngày.",
+        "voiceover_tone": "Warm, kể chuyện, nhịp vừa phải — như mở đầu phim tài liệu",
+        "sfx": "Tiếng bóng đập tường — bộp... bộp..."
+      },
+      "on_screen_text": { "content": null },
+      "transition_to_next": {
+        "type": "dissolve",
+        "motivation": "Ký ức hòa tan — thời gian trôi"
+      },
+      "pacing_note": { "rhythm": "MODERATE", "energy_level": 3 }
+    },
+    {
+      "scene_id": "S02",
+      "timeframe": "00:04 - 00:07",
+      "section": "Rise — Tài năng",
+      "dramatic_purpose": "Nhanh — tài năng thiên bẩm, thế giới chú ý.",
+      "emotional_beat": "hy vọng non trẻ",
+      "visual": {
+        "description": "Flash montage: Messi 13 tuổi ở Barcelona, kỹ thuật siêu phàm, khán đài đứng dậy.",
+        "camera_shot": "Quick cuts, 0.7s mỗi shot",
+        "lighting": "Sân cỏ xanh, đèn sân trắng"
+      },
+      "audio": {
+        "voiceover": "Cả thế giới nhìn thấy thiên tài trong đôi chân ấy.",
+        "voiceover_tone": "Giọng sáng hơn, tự hào nhẹ",
+        "sfx": "Crowd 'ooh' + tiếng vỗ tay"
+      },
+      "on_screen_text": { "content": null },
+      "transition_to_next": {
+        "type": "smash_cut",
+        "motivation": "Cắt đột ngột — thiên tài chưa đủ"
+      },
+      "pacing_note": { "rhythm": "FAST", "energy_level": 5 }
+    },
+    {
+      "scene_id": "S03",
+      "timeframe": "00:07 - 00:10",
+      "section": "Pain — Thất bại lặp lại",
+      "dramatic_purpose": "Nỗi đau tích lũy — 4 giải đấu, 4 lần thất bại.",
+      "emotional_beat": "đau đớn tích tụ",
+      "visual": {
+        "description": "Flash montage: World Cup 2006 (debut), 2010 (out), 2014 (thua chung kết — Messi nhìn cúp vàng đi ngang). Mỗi flash kèm năm.",
+        "camera_shot": "Rapid cuts + freeze frame ở 2014",
+        "lighting": "Desaturated, lạnh dần mỗi cut"
+      },
+      "audio": {
+        "voiceover": "Nhưng bốn kỳ World Cup đi qua — và cúp vàng vẫn chỉ là thứ anh nhìn thấy trong mơ.",
+        "voiceover_tone": "Trầm xuống, nặng nề, mỗi từ có trọng lượng",
+        "sfx": "Crowd groaning, whistle vang vọng"
+      },
+      "on_screen_text": {
+        "content": "2006 · 2010 · 2014 · 2018",
+        "style": "Condensed, trắng, opacity 50%, flash cùng montage"
+      },
+      "transition_to_next": {
+        "type": "dissolve",
+        "motivation": "Ký ức thất bại hòa vào nhau"
+      },
+      "pacing_note": { "rhythm": "MODERATE", "energy_level": 4 }
+    },
+    {
+      "scene_id": "S04",
+      "timeframe": "00:10 - 00:13",
+      "section": "Tunnel — Khoảnh khắc đối mặt",
+      "dramatic_purpose": "Hình ảnh mạnh nhất: Messi ngồi MỘT MÌNH trong đường hầm sau trận thua 2014. Đây là scene đọng lại.",
+      "emotional_beat": "cô đơn tuyệt đối",
+      "visual": {
+        "description": "Đường hầm Maracanã. Messi ngồi một mình trên băng ghế, đầu cúi. Đèn huỳnh quang lạnh. Xa xa tiếng Đức ăn mừng.",
+        "camera_shot": "Long shot tĩnh — không zoom, không pan",
+        "lighting": "Huỳnh quang xanh lạnh, harsh"
+      },
+      "audio": {
+        "voiceover": "Có những đêm anh ngồi lại một mình, và tự hỏi — mình đã đủ chưa.",
+        "voiceover_tone": "Gần mic, intimate, whisper nhẹ — như tâm sự",
+        "sfx": "Echo tiếng ăn mừng xa xa, nước nhỏ giọt"
+      },
+      "on_screen_text": { "content": null },
+      "transition_to_next": {
+        "type": "overexposure",
+        "motivation": "Ánh sáng nuốt khung hình — từ bóng tối bước ra"
+      },
+      "pacing_note": { "rhythm": "VERY_SLOW", "energy_level": 2, "breathing_room_after": true }
+    },
+    {
+      "scene_id": "S05",
+      "timeframe": "00:13 - 00:16",
+      "section": "Qatar — Lần cuối cùng",
+      "dramatic_purpose": "35 tuổi, đầu gối đau — nhưng vẫn lên đường. Tension: có thể là lần cuối.",
+      "emotional_beat": "quyết tâm tuyệt vọng",
+      "visual": {
+        "description": "Close-up mắt Messi — nếp nhăn, nhưng ánh mắt THÉP. Pull back reveal: đường hầm Lusail, ánh sáng vàng cuối tunnel.",
+        "camera_shot": "Extreme close-up → pull back",
+        "lighting": "Split tone: mặt xanh lạnh, ánh sáng tunnel vàng ấm"
+      },
+      "audio": {
+        "voiceover": "Ba mươi lăm tuổi. Đầu gối đau. [beat] Nhưng cái đầu — vẫn mơ.",
+        "voiceover_tone": "Khô khan ở facts, RUN nhẹ ở 'vẫn mơ'",
+        "sfx": "Crowd chant 'MESSI!' xa xa. Bước chân trên bê tông."
+      },
+      "on_screen_text": { "content": null },
+      "transition_to_next": {
+        "type": "whip_pan",
+        "motivation": "Tốc độ vụt qua — thời gian tua nhanh đến chung kết"
+      },
+      "pacing_note": { "rhythm": "MODERATE", "energy_level": 6 }
+    },
+    {
+      "scene_id": "S06",
+      "timeframe": "00:16 - 00:18",
+      "section": "Trận chung kết — Dẫn trước",
+      "dramatic_purpose": "Nhanh, sắc — dẫn 2-0, tưởng sẽ dễ.",
+      "emotional_beat": "phấn khích",
+      "visual": {
+        "description": "Flash: Messi penalty mở tỉ số. Di María ghi bàn. Bảng tỉ số 2-0. Crowd nhảy.",
+        "camera_shot": "Rapid flash montage",
+        "lighting": "Lusail — trắng xanh rực"
+      },
+      "audio": {
+        "voiceover": "Chung kết. Dẫn hai không. Cả nước mắt Argentina đã sắp vỡ oà.",
+        "voiceover_tone": "Nhanh, năng lượng — BTV tường thuật",
+        "sfx": "Crowd roar, tiếng lưới rung"
+      },
+      "on_screen_text": {
+        "content": "ARG 2 — 0 FRA",
+        "style": "Bold, trắng, flash 0.5s"
+      },
+      "transition_to_next": {
+        "type": "smash_cut",
+        "motivation": "CẮT NGANG — disaster strikes"
+      },
+      "pacing_note": { "rhythm": "FAST", "energy_level": 7 }
+    },
+    {
+      "scene_id": "S07",
+      "timeframe": "00:18 - 00:20",
+      "section": "Đảo lộn — Pháp gỡ hòa",
+      "dramatic_purpose": "Sốc. 97 giây, 2 bàn. Mọi thứ sụp đổ.",
+      "emotional_beat": "sốc + hoảng loạn",
+      "visual": {
+        "description": "Mbappé ghi 2 bàn trong 97 giây. Mặt Messi: sốc. Bảng tỉ số chuyển: 2-1 → 2-2. Desaturated, shaky cam feel.",
+        "camera_shot": "Quick cuts, mỗi 0.5s",
+        "lighting": "Desaturated, contrast cao"
+      },
+      "audio": {
+        "voiceover": "Chín mươi bảy giây. Mbappé gỡ hòa hai hai. Giấc mơ — đang vỡ.",
+        "voiceover_tone": "Shock — giọng bất lực, nhanh, gấp gáp",
+        "sfx": "Crowd gasp → groan → silence"
+      },
+      "on_screen_text": {
+        "content": "FRA 2 — 2 ARG",
+        "style": "Bold, đỏ flash"
+      },
+      "transition_to_next": {
+        "type": "flash_cut",
+        "motivation": "Flash trắng — penalty"
+      },
+      "pacing_note": { "rhythm": "STACCATO", "energy_level": 9 }
+    },
+    {
+      "scene_id": "S08",
+      "timeframe": "00:20 - 00:23",
+      "section": "Penalty — Khoảnh khắc",
+      "dramatic_purpose": "1 GIÂY IM LẶNG trước penalty cuối. Rồi bóng vào lưới. BÙNG NỔ.",
+      "emotional_beat": "nghẹt thở → giải thoát",
+      "visual": {
+        "description": "Montiel đứng trước chấm penalty. FREEZE 1s — đen. Rồi: SLOW MOTION — bóng bay, chạm lưới. Messi quỳ, tay hướng trời. GOLDEN FLASH.",
+        "camera_shot": "Freeze → slow motion → golden explosion",
+        "lighting": "Tối → VÀNG RỰC 0.2s"
+      },
+      "audio": {
+        "voiceover": "[silence 0.8s] Và đêm đó — cả giấc mơ — chạm vào tay anh.",
+        "voiceover_tone": "Whisper → powerful. Giọng VỠ nhẹ ở 'chạm vào tay anh'",
+        "sfx": "1s silence → tiếng sút THỤP → lưới PHẠCH → CROWD EXPLODES"
+      },
+      "on_screen_text": {
+        "content": "PEN 4 — 2",
+        "style": "Gold metallic, ultra bold"
+      },
+      "transition_to_next": {
+        "type": "light_leak",
+        "motivation": "Ánh vàng tràn sang scene sau"
+      },
+      "pacing_note": { "rhythm": "STACCATO", "energy_level": 10 }
+    },
+    {
+      "scene_id": "S09",
+      "timeframe": "00:23 - 00:27",
+      "section": "Resolution — Nâng cúp",
+      "dramatic_purpose": "Bisht đen vàng, cúp vàng, confetti — khoảnh khắc thiêng liêng. Callback đứa trẻ Rosario.",
+      "emotional_beat": "thiêng liêng",
+      "visual": {
+        "description": "Messi mặc bisht đen viền vàng, nâng cúp lên trời. Confetti vàng bay. Low angle — anh KHỔNG LỒ trong khung hình.",
+        "camera_shot": "Low angle slow motion",
+        "lighting": "Ultra warm gold — halo từ đèn sân"
+      },
+      "audio": {
+        "voiceover": "Đứa trẻ ở Rosario — vẫn đá bóng vào tường. [beat] Chỉ là bức tường bây giờ — là cả thế giới.",
+        "voiceover_tone": "Chậm, ấm, xúc động — gần như mỉm cười qua giọng nói",
+        "sfx": "Crowd 'MESSI! MESSI!' + confetti + wind qua bisht"
+      },
+      "on_screen_text": { "content": null },
+      "transition_to_next": {
+        "type": "fade_to_black",
+        "motivation": "Fade chậm — giấc mơ tan vào bóng tối yên bình"
+      },
+      "pacing_note": { "rhythm": "SLOW", "energy_level": 4, "breathing_room_after": true }
+    },
+    {
+      "scene_id": "S10",
+      "timeframe": "00:27 - 00:30",
+      "section": "End Card",
+      "dramatic_purpose": "Lời Messi thật — bằng tiếng Tây Ban Nha. Không cần dịch.",
+      "emotional_beat": "trọn vẹn",
+      "visual": {
+        "description": "Nền đen. Text trắng hiện dần. Gold particles rơi chậm.",
+        "camera_shot": "Static",
+        "lighting": "Không — text là ánh sáng"
+      },
+      "audio": {
+        "voiceover": null,
+        "voiceover_tone": null,
+        "sfx": "Heartbeat 2 nhịp cuối → im lặng. Piano nốt cuối sustain."
+      },
+      "on_screen_text": {
+        "content": "\"Soy campeón del mundo.\"\n— Leo Messi, 18.12.2022",
+        "style": "Serif italic, trắng ấm trên đen, elegant"
+      },
+      "transition_to_next": null,
+      "pacing_note": { "rhythm": "VERY_SLOW", "energy_level": 1 }
+    }
+  ],
+  "narration_script": "Rosario, nghìn chín trăm tám bảy. Một cậu bé, một quả bóng, một bức tường. [pause] Cả thế giới nhìn thấy thiên tài. [beat] Nhưng bốn kỳ World Cup — cúp vàng vẫn chỉ trong giấc mơ. [pause] Có những đêm anh ngồi lại một mình — mình đã đủ chưa. [pause] Ba mươi lăm tuổi. Đầu gối đau. [beat] Cái đầu — vẫn mơ. [beat] Chung kết. Dẫn hai không. [beat] Chín mươi bảy giây — Mbappé gỡ hòa. Giấc mơ đang vỡ. [pause] [silence 0.5s] Và đêm đó — cả giấc mơ chạm vào tay anh. [pause] Đứa trẻ ở Rosario — vẫn đá bóng vào tường. [beat] Bức tường bây giờ — là cả thế giới.",
+  "directors_notes": [
+    "Voice: huu-bang — giọng BTV chuyên nghiệp, rõ ràng, mạch lạc, truyền cảm",
+    "Speech rate: 1.1x — tự nhiên, không chậm không nhanh, như BTV đang dẫn chương trình đặc biệt",
+    "10 scenes trong 30s — mỗi scene ngắn gọn, chuyển cảnh nhanh nhưng hợp lý",
+    "Circular storytelling: S01 (đá bóng vào tường) → S09 (bức tường bây giờ là cả thế giới)",
+    "1 giây IM LẶNG ở S08 trước penalty — moment quan trọng nhất video",
+    "Bisht scene (S09) phải có breathing room — để cảm xúc thấm",
+    "End card bằng tiếng Tây Ban Nha — 'Soy campeón del mundo'",
+    "Color arc: Sepia warm → Blue cold → Amber → GOLD → Warm black"
+  ]
+}

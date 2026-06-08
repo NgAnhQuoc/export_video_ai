@@ -1,0 +1,82 @@
+{
+  "total_duration": 71.58,
+  "sample_rate": 24000,
+  "voice_id": "huu-bang",
+  "voice_name": "Hữu Bằng",
+  "bgm_volume": 0.4,
+  "bgm_bpm": 130,
+  "bgm_key": "minor",
+  "quality": "broadcast",
+  "screenplay": "/Users/quoc01/VIdeo_AI/film_script/argentina-worldcup-2022-loop.json",
+  "files": {
+    "mixed": "/Users/quoc01/VIdeo_AI/assets/argentina-wc2022/voice.wav",
+    "voice": "/Users/quoc01/VIdeo_AI/assets/argentina-wc2022/voice-voice.wav",
+    "bgm": "/Users/quoc01/VIdeo_AI/assets/argentina-wc2022/bgm.wav"
+  },
+  "sections": [
+    {
+      "index": 1,
+      "start": 0.0,
+      "duration": 5.59,
+      "text": "Mọi người nói Messi đã chạm đến đỉnh cao ở Lu-sa-il, rằng đó là khoảnh khắc vĩ đại nhất của bóng đá."
+    },
+    {
+      "index": 2,
+      "start": 5.87,
+      "duration": 3.68,
+      "text": "Nhưng hành trình vĩ đại ấy không bắt đầu bằng cúp vàng hay ánh hào quang."
+    },
+    {
+      "index": 3,
+      "start": 9.83,
+      "duration": 8.31,
+      "text": "Nó bắt đầu từ những đêm dài cậu bé mười một tuổi ở Rô-sa-ri-ô phải tự tiêm hoóc-môn tăng trưởng vào chân mình chỉ để có cơ hội được tiếp tục chơi bóng."
+    },
+    {
+      "index": 4,
+      "start": 18.87,
+      "duration": 9.7,
+      "text": "Suốt mười lăm năm sau đó là chịu đựng sự chỉ trích không ngừng nghỉ, gánh vác hy vọng của cả một quốc gia trên đôi vai, để rồi bốn lần gục ngã ngay trước ngưỡng cửa vinh quang."
+    },
+    {
+      "index": 5,
+      "start": 28.85,
+      "duration": 6.09,
+      "text": "Đến kỳ World Cup trên đất Ca-ta năm hai không hai hai, ở trận chung kết, khi Ki-li-an Êm-báp-pê, gỡ hòa ba đều!"
+    },
+    {
+      "index": 6,
+      "start": 35.19,
+      "duration": 12.2,
+      "text": "ở phút một trăm mười tám, mọi thứ tưởng chừng đã sụp đổ hoàn toàn, Mét-xi cùng các đồng đội đã thể hiện được bản lĩnh của mình trước người Pháp trên chấm luân lưu, viết nên cái kết vĩ đại nhất trong lịch sử bóng đá thế giới."
+    },
+    {
+      "index": 7,
+      "start": 48.12,
+      "duration": 1.78,
+      "text": "Nhưng câu chuyện chưa dừng lại ở đó."
+    },
+    {
+      "index": 8,
+      "start": 50.18,
+      "duration": 15.55,
+      "text": "Ở tuổi ba mươi tám vị vua một lần nữa bước ra sân khấu lớn nhất hành tinh trên đất Mỹ, tại kỳ world cup cuối cùng trong sự nghiệp vĩ đại của mình, không phải để chứng minh, không phải để chinh phục, mà để bảo vệ ngôi vương, để viết nốt chương cuối của một giấc mơ chưa bao giờ ngừng cháy."
+    },
+    {
+      "index": 9,
+      "start": 66.47,
+      "duration": 3.9,
+      "text": "Giờ đây, cả thế giới đang nín thở chờ đợi vũ điệu Tan-gô cuối cùng của GOAT."
+    },
+    {
+      "index": 10,
+      "start": 70.65,
+      "duration": 4.25,
+      "text": "Nhấn Follow ngay để không bỏ lỡ bất kỳ câu chuyện truyền cảm hứng nào trong bóng đá."
+    }
+  ],
+  "hyperframes_hint": {
+    "next_step": "npx hyperframes transcribe /Users/quoc01/VIdeo_AI/assets/argentina-wc2022/voice-voice.wav --model small --language vi",
+    "audio_tag": "<audio id=\"narration\" src=\"/Users/quoc01/VIdeo_AI/assets/argentina-wc2022/voice.wav\" data-start=\"0\" data-track-index=\"0\" data-volume=\"1\"></audio>"
+  }
+}

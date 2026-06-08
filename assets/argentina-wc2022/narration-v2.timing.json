@@ -1,0 +1,88 @@
+{
+  "total_duration": 23.74,
+  "sample_rate": 24000,
+  "voice_id": "huu-bang",
+  "voice_name": "Hữu Bằng",
+  "bgm_volume": 0.35,
+  "bgm_bpm": 60,
+  "bgm_key": "major",
+  "quality": "broadcast",
+  "screenplay": "film_script/argentina-worldcup-2022.json",
+  "files": {
+    "mixed": "assets/argentina-wc2022/narration-v2.wav",
+    "voice": "assets/argentina-wc2022/narration-v2-voice.wav",
+    "bgm": "assets/argentina-wc2022/bgm.wav"
+  },
+  "sections": [
+    {
+      "index": 1,
+      "start": 0.0,
+      "duration": 1.2,
+      "text": "Mười sáu năm."
+    },
+    {
+      "index": 2,
+      "start": 1.68,
+      "duration": 1.66,
+      "text": "Bốn kỳ World Cup."
+    },
+    {
+      "index": 3,
+      "start": 3.83,
+      "duration": 3.52,
+      "text": "Không một lần chạm tay vào cúp vàng."
+    },
+    {
+      "index": 4,
+      "start": 8.07,
+      "duration": 2.42,
+      "text": "Qatar, hai không hai hai."
+    },
+    {
+      "index": 5,
+      "start": 11.22,
+      "duration": 1.09,
+      "text": "Lần cuối cùng."
+    },
+    {
+      "index": 6,
+      "start": 12.79,
+      "duration": 0.78,
+      "text": "Tất cả—"
+    },
+    {
+      "index": 7,
+      "start": 13.8,
+      "duration": 1.65,
+      "text": "hoặc không gì cả."
+    },
+    {
+      "index": 8,
+      "start": 16.17,
+      "duration": 3.9,
+      "text": "Và khi quả penalty cuối cùng chạm lưới—"
+    },
+    {
+      "index": 9,
+      "start": 21.3,
+      "duration": 1.78,
+      "text": "Cả thế giới đứng lên."
+    },
+    {
+      "index": 10,
+      "start": 24.86,
+      "duration": 0.88,
+      "text": "Giấc mơ"
+    },
+    {
+      "index": 11,
+      "start": 25.94,
+      "duration": 1.08,
+      "text": "không bao giờ chết."
+    }
+  ],
+  "hyperframes_hint": {
+    "next_step": "npx hyperframes transcribe assets/argentina-wc2022/narration-v2-voice.wav --model small --language vi",
+    "audio_tag": "<audio id=\"narration\" src=\"assets/argentina-wc2022/narration-v2.wav\" data-start=\"0\" data-track-index=\"0\" data-volume=\"1\"></audio>"
+  }
+}

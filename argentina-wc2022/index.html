@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Vòng Lặp Vô Cực — Đêm Lusail & Giấc Mơ 2026</title>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"></script>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Montserrat:wght@700;900&display=swap');
+      :root { --bg:#050b14; --gold:#e5b842; --white:#fff; --red:#ff3333; --cyan:#00e5ff; }
+      body { margin:0; width:1080px; height:1920px; overflow:hidden; background:var(--bg);
+        font-family:'Montserrat',sans-serif; color:var(--white); }
+
+      .sc { position:absolute; top:0; left:0; width:1080px; height:1920px; overflow:visible;
+        display:flex; flex-direction:column; justify-content:flex-end; align-items:center;
+        text-align:center; padding:0 60px 260px 60px; box-sizing:border-box;
+        opacity:0; visibility:hidden; }
+      .sc-bg { position:absolute; top:0; left:0; width:1080px; height:1920px;
+        object-fit:cover; z-index:0; opacity:0; pointer-events:none;
+        transform-origin:center center; }
+
+      .ttl { font-family:'Oswald','Montserrat',sans-serif; font-size:72px; font-weight:700; letter-spacing:5px; text-transform:uppercase;
+        text-shadow:0 4px 24px rgba(0,0,0,0.95),0 0 50px rgba(0,0,0,0.5);
+        position:relative; z-index:10; line-height:1.15; max-width:920px; opacity:0; }
+      .sub { font-family:'Oswald','Montserrat',sans-serif; font-size:38px; font-weight:600; letter-spacing:3px;
+        text-shadow:0 3px 15px rgba(0,0,0,0.9); position:relative; z-index:10; margin-top:12px; opacity:0; }
+      .gold { color:var(--gold); }
+      .red { color:var(--red); }
+      .cyan { color:var(--cyan); }
+
+      .grain { position:absolute; top:0; left:0; width:100%; height:100%;
+        background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.04'/%3E%3C/svg%3E");
+        opacity:0.3; mix-blend-mode:overlay; pointer-events:none; z-index:200; }
+      .vig { position:absolute; top:0; left:0; width:100%; height:100%;
+        background:radial-gradient(ellipse at center,rgba(0,0,0,0) 25%,rgba(0,0,0,0.88) 100%);
+        pointer-events:none; z-index:199; }
+      #flash { position:absolute; top:0; left:0; width:100%; height:100%;
+        background:#fff; opacity:0; z-index:250; pointer-events:none; }
+      #leak { position:absolute; top:0; left:0; width:100%; height:100%;
+        background:rgba(198,147,32,0.25); opacity:0; z-index:90; pointer-events:none; }
+      .glow { position:absolute; border-radius:50%; pointer-events:none;
+        width:800px; height:800px; top:50%; left:50%; transform:translate(-50%,-50%); opacity:0; z-index:1; }
+    </style>
+  </head>
+  <body>
+    <!--
+      COMPOSITION v9 — Extended: 2022 + 2026
+      Total: 60s | Audio: 57.6s | 1080×1920
+      19 unique images, 19 scenes
+
+      PART 1: HÀNH TRÌNH 2022 (0-37.5s) — 14 scenes
+      SC01  0.0- 2.8  s9_trophy      — "Mọi người nói Messi đỉnh cao"
+      SC02  2.8- 5.3  s_stadium      — "khoảnh khắc vĩ đại nhất"
+      SC03  5.3- 8.3  s1_rosario     — "hành trình...cúp vàng"
+      SC04  8.3-11.5  s3_young_boy   — "những đêm dài cậu bé"
+      SC05 11.5-14.8  s2_barcelona   — "tự tiêm hormone"
+      SC06 14.8-17.0  s_boots        — "chỉ để chơi bóng"
+      SC07 17.0-20.9  s4_tunnel      — "15 năm chịu đựng"
+      SC08 20.9-23.5  s_flag         — "gánh cả quốc gia"
+      SC09 23.5-26.2  s6_defeat      — "4 lần gục ngã"
+      SC10 26.2-29.0  s_silhouette   — "chương cuối cùng"
+      SC11 29.0-31.4  s5_qatar       — "hòa 3-3"
+      SC12 31.4-32.5  s10_penalty    — "sụp đổ?"
+      SC13 32.5-35.5  s_ball_net     — "vị vua tỏa sáng"
+      SC14 35.5-37.5  s_confetti     — "vĩ đại nhất lịch sử"
+
+      PART 2: GIẤC MƠ 2026 (37.5-60s) — 5 scenes
+      SC15 37.5-43.5  s8_crowd       — "câu chuyện chưa dừng lại...hành tinh"
+      SC16 43.5-47.7  s_usa_stadium  — "trên đất Mỹ...huyền thoại"
+      SC17 47.7-51.0  s_messi_back   — "không phải chứng minh...bảo vệ ngôi vương"
+      SC18 51.0-55.0  s_crown_trophy — "viết nốt chương cuối...ngừng cháy"
+      SC19 55.0-60.0  s_messi_goat   — "vũ điệu cuối cùng của GOAT" + fade
+      SC20 59.5-65.0  CTA            — Follow kênh
+    -->
+    <div id="root" data-composition-id="argentina-wc2022-loop"
+      data-width="1080" data-height="1920" data-start="0" data-duration="77">
+
+      <audio id="narration" src="assets/argentina-wc2022/narration-loop.wav"
+        data-start="0" data-track-index="0" data-volume="1"></audio>
+      <div id="captions" class="clip" data-start="0" data-duration="72"
+        data-track-index="1" data-captions="assets/argentina-wc2022/transcript.json"
+        data-captions-style="minimal"></div>
+
+      <div class="grain" data-layout-ignore></div>
+      <div class="vig" data-layout-ignore></div>
+      <div id="flash" data-layout-ignore></div>
+      <div id="leak" data-layout-ignore></div>
+
+      <!-- PART 1: HÀNH TRÌNH 2022 -->
+      <div id="sc01" class="sc" style="z-index:1" data-layout-allow-overflow>
+        <img class="sc-bg" id="bg01" src="assets/argentina-wc2022/s9_trophy.png" data-layout-ignore>
+        <div class="glow" style="background:radial-gradient(circle,rgba(229,184,66,0.35) 0%,transparent 70%)" data-layout-ignore></div>
+        <div class="ttl gold" id="t01" data-layout-allow-overflow>ĐỈNH CAO</div>
+        <div class="sub gold" id="st01" data-layout-allow-overflow>LUSAIL 2022</div>
+      </div>
+      <div id="sc02" class="sc" style="z-index:2" data-layout-allow-overflow>
+        <img class="sc-bg" id="bg02" src="assets/argentina-wc2022/s_stadium.png" data-layout-ignore>
+        <div class="ttl gold" id="t02" data-layout-allow-overflow>VĨ ĐẠI NHẤT</div>
+      </div>
+      <div id="sc03" class="sc" style="z-index:3" data-layout-allow-overflow>
+        <img class="sc-bg" id="bg03" src="assets/argentina-wc2022/s1_rosario.png" data-layout-ignore>
+        <div class="ttl" id="t03" data-layout-allow-overflow>HÀNH TRÌNH</div>
+        <div class="sub" id="st03" data-layout-allow-overflow>BẮT ĐẦU TỪ...</div>
+      </div>
+      <div id="sc04" class="sc" style="z-index:4" data-layout-allow-overflow>
+        <img class="sc-bg" id="bg04" src="assets/argentina-wc2022/s3_young_boy.png" data-layout-ignore>
+        <div class="ttl" id="t04" data-layout-allow-overflow>NHỮNG ĐÊM DÀI</div>
+      </div>
+      <div id="sc05" class="sc" style="z-index:5" data-layout-allow-overflow>
+        <img class="sc-bg" id="bg05" src="assets/argentina-wc2022/s2_barcelona.png" data-layout-ignore style="filter:brightness(0.65) contrast(1.1);">
+        <div class="ttl red" id="t05" data-layout-allow-overflow>TỰ TIÊM<br>HORMONE</div>
+      </div>
+      <div id="sc06" class="sc" style="z-index:6" data-layout-allow-overflow>
+        <img class="sc-bg" id="bg06" src="assets/argentina-wc2022/s_boots.png" data-layout-ignore>
+        <div class="ttl" id="t06" data-layout-allow-overflow>CHỈ ĐỂ<br>CHƠI BÓNG</div>
+      </div>
+      <div id="sc07" class="sc" style="z-index:7" data-layout-allow-overflow>
+        <img class="sc-bg" id="bg07" src="assets/argentina-wc2022/s4_tunnel.png" data-layout-ignore style="filter:brightness(0.5) grayscale(0.3);">
+        <div class="ttl" id="t07" data-layout-allow-overflow>15 NĂM</div>
+        <div class="sub" id="st07" data-layout-allow-overflow>CHỊU ĐỰNG</div>
+      </div>
+      <div id="sc08" class="sc" style="z-index:8" data-layout-allow-overflow>
+        <img class="sc-bg" id="bg08" src="assets/argentina-wc2022/s_flag.png" data-layout-ignore>
+        <div class="ttl cyan" id="t08" data-layout-allow-overflow>GÁNH CẢ<br>QUỐC GIA</div>
+      </div>
+      <div id="sc09" class="sc" style="z-index:9" data-layout-allow-overflow>
+        <img class="sc-bg" id="bg09" src="assets/argentina-wc2022/s6_defeat.png" data-layout-ignore>
+        <div class="glow" style="background:radial-gradient(circle,rgba(255,51,51,0.25) 0%,transparent 70%)" data-layout-ignore></div>
+        <div class="ttl red" id="t09" style="font-size:32px;line-height:1.3" data-layout-allow-overflow>4 LẦN GỤC NGÃ<br>TRƯỚC NGƯỠNG CỬA<br>CỦA VINH QUANG</div>
+      </div>
+      <div id="sc10" class="sc" style="z-index:10" data-layout-allow-overflow>
+        <img class="sc-bg" id="bg10" src="assets/argentina-wc2022/s_silhouette.png" data-layout-ignore>
+        <div class="ttl gold" id="t10" style="font-size:52px;letter-spacing:4px" data-layout-allow-overflow>WORLD CUP<br>QATAR 2022</div>
+      </div>
+      <div id="sc11" class="sc" style="z-index:11" data-layout-allow-overflow>
+        <img class="sc-bg" id="bg11" src="assets/argentina-wc2022/s5_qatar.png" data-layout-ignore style="filter:brightness(0.6);">
+        <div class="ttl red" id="t11" data-layout-allow-overflow>HÒA 3-3</div>
+      </div>
+      <div id="sc12" class="sc" style="z-index:12" data-layout-allow-overflow>
+        <img class="sc-bg" id="bg12" src="assets/argentina-wc2022/s10_penalty.png" data-layout-ignore>
+        <div class="glow" style="background:radial-gradient(circle,rgba(229,184,66,0.2) 0%,transparent 70%)" data-layout-ignore></div>
+        <div class="ttl" id="t12" data-layout-allow-overflow>SỤP ĐỔ?</div>
+      </div>
+      <div id="sc13" class="sc" style="z-index:13" data-layout-allow-overflow>
+        <img class="sc-bg" id="bg13" src="assets/argentina-wc2022/s_ball_net.png" data-layout-ignore>
+        <div class="glow" style="background:radial-gradient(circle,rgba(229,184,66,0.4) 0%,transparent 70%)" data-layout-ignore></div>
+        <div class="ttl gold" id="t13" data-layout-allow-overflow>BẢN LĨNH<br>MESSI</div>
+      </div>
+      <div id="sc14" class="sc" style="z-index:14" data-layout-allow-overflow>
+        <img class="sc-bg" id="bg14" src="assets/argentina-wc2022/s_confetti.png" data-layout-ignore>
+        <div class="ttl gold" id="t14" data-layout-allow-overflow>VĨ ĐẠI NHẤT<br>LỊCH SỬ</div>
+      </div>
+
+      <!-- PART 2: GIẤC MƠ 2026 -->
+      <div id="sc15" class="sc" style="z-index:15" data-layout-allow-overflow>
+        <img class="sc-bg" id="bg15" src="assets/argentina-wc2022/s8_crowd.png" data-layout-ignore style="filter:brightness(0.7) sepia(0.15);">
+        <div class="ttl" id="t15" data-layout-allow-overflow>NHƯNG...</div>
+        <div class="sub cyan" id="st15" data-layout-allow-overflow>CHƯA KẾT THÚC</div>
+      </div>
+      <div id="sc16" class="sc" style="z-index:16" data-layout-allow-overflow>
+        <img class="sc-bg" id="bg16" src="assets/argentina-wc2022/s_usa_stadium.png" data-layout-ignore>
+        <div class="glow" style="background:radial-gradient(circle,rgba(0,229,255,0.2) 0%,transparent 70%)" data-layout-ignore></div>
+        <div class="ttl cyan" id="t16" data-layout-allow-overflow>ĐẤT MỸ<br>2026</div>
+        <div class="sub" id="st16" data-layout-allow-overflow>KỲ WORLD CUP CUỐI CÙNG</div>
+      </div>
+      <div id="sc17" class="sc" style="z-index:17" data-layout-allow-overflow>
+        <img class="sc-bg" id="bg17" src="assets/argentina-wc2022/s_messi_back.png" data-layout-ignore>
+        <div class="ttl" id="t17" data-layout-allow-overflow>KHÔNG PHẢI<br>CHỨNG MINH</div>
+      </div>
+      <div id="sc18" class="sc" style="z-index:18" data-layout-allow-overflow>
+        <img class="sc-bg" id="bg18" src="assets/argentina-wc2022/s_crown_trophy.png" data-layout-ignore>
+        <div class="glow" style="background:radial-gradient(circle,rgba(229,184,66,0.45) 0%,transparent 70%)" data-layout-ignore></div>
+        <div class="ttl gold" id="t18" data-layout-allow-overflow>BẢO VỆ<br>NGÔI VƯƠNG</div>
+      </div>
+      <div id="sc19" class="sc" style="z-index:19" data-layout-allow-overflow>
+        <img class="sc-bg" id="bg19" src="assets/argentina-wc2022/s_messi_goat.png" data-layout-ignore>
+        <div class="glow" style="background:radial-gradient(circle,rgba(229,184,66,0.5) 0%,transparent 70%)" data-layout-ignore></div>
+        <div class="ttl" id="t19" style="font-size:48px;letter-spacing:5px;color:#fff" data-layout-allow-overflow>VŨ ĐIỆU CUỐI CÙNG</div>
+        <div class="sub" id="st19" style="font-size:120px;color:#e5b842;letter-spacing:16px;margin-top:5px" data-layout-allow-overflow>GOAT</div>
+      </div>
+
+      <!-- CTA FOLLOW -->
+      <div id="sc20" class="sc" style="z-index:20" data-layout-allow-overflow>
+        <!-- Stadium background -->
+        <img class="sc-bg" id="bg20" src="assets/argentina-wc2022/cta_bg.png" data-layout-ignore>
+        <!-- Dark overlay for text readability -->
+        <div style="position:absolute;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,0.55)" data-layout-ignore></div>
+        <div style="position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);text-align:center;width:85%" data-layout-allow-overflow>
+          <!-- Avatar image -->
+          <img id="cta-emoji" src="assets/argentina-wc2022/avatar.png" style="width:140px;height:140px;border-radius:50%;border:4px solid #e5b842;margin-bottom:20px;box-shadow:0 0 30px rgba(229,184,66,0.5)" data-layout-allow-overflow>
+          <div id="cta-line1" style="font-family:'Inter',sans-serif;font-size:36px;font-weight:700;color:rgba(255,255,255,0.85);letter-spacing:2px;margin-bottom:8px" data-layout-allow-overflow>ĐỪNG BỎ LỠ</div>
+          <div id="cta-title" style="font-family:'Inter',sans-serif;font-size:46px;font-weight:900;color:#fff;letter-spacing:2px;margin-bottom:30px;line-height:1.35;text-shadow:0 2px 10px rgba(0,0,0,0.5)" data-layout-allow-overflow>NHỮNG CÂU CHUYỆN<br>TRUYỀN CẢM HỨNG<br>TIẾP THEO</div>
+          <div style="position:relative;display:flex;justify-content:center" data-layout-allow-overflow>
+            <div id="cta-btn" style="white-space:nowrap;background:linear-gradient(135deg,#fe2c55,#ff4466);color:#fff;font-family:'Inter',sans-serif;font-size:42px;font-weight:900;padding:22px 80px;border-radius:50px;letter-spacing:3px;border:3px solid rgba(255,255,255,0.3);box-shadow:0 0 25px rgba(254,44,85,0.5)" data-layout-allow-overflow>FOLLOW</div>
+            <div id="cta-btn-done" style="white-space:nowrap;background:linear-gradient(135deg,#25d366,#20c05c);color:#fff;font-family:'Inter',sans-serif;font-size:42px;font-weight:900;padding:22px 80px;border-radius:50px;letter-spacing:3px;border:3px solid rgba(255,255,255,0.3);position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);opacity:0;box-shadow:0 0 25px rgba(37,211,102,0.5)" data-layout-allow-overflow>Đã Follow</div>
+          </div>
+          <div id="cta-sub" style="font-family:'Inter',sans-serif;font-size:26px;color:rgba(255,255,255,0.6);margin-top:25px;letter-spacing:1px" data-layout-allow-overflow>Câu chuyện các ngôi sao bóng đá</div>
+        </div>
+        <!-- Arrow cursor (clean, bold) -->
+        <svg id="cursor-arrow" width="60" height="60" viewBox="0 0 24 24" style="position:absolute;top:78%;left:75%;opacity:0;filter:drop-shadow(2px 4px 6px rgba(0,0,0,0.6))" data-layout-allow-overflow>
+          <path d="M5 3l14 8-6 1.5L9.5 19z" fill="#fff" stroke="#000" stroke-width="1"/>
+        </svg>
+        <!-- Index finger pointing SVG (gold) -->
+        <svg id="cursor-hand" width="65" height="65" viewBox="0 0 24 24" style="position:absolute;top:57%;left:52%;opacity:0;filter:drop-shadow(3px 3px 8px rgba(0,0,0,0.7))" data-layout-allow-overflow>
+          <path d="M12 2C11.2 2 10.5 2.7 10.5 3.5V12L8 10.5C7.2 10 6.2 10.2 5.7 11C5.2 11.8 5.5 12.8 6.3 13.3L10 16C11 17.2 12.5 18 14.5 18C17.5 18 19 15.5 19 13V7.5C19 6.7 18.3 6 17.5 6C17.1 6 16.7 6.2 16.5 6.4V5.5C16.5 4.7 15.8 4 15 4C14.6 4 14.2 4.2 14 4.4V3.5C14 2.7 13.3 2 12.5 2H12Z" fill="#ffd700" stroke="#c9a200" stroke-width="1.2" stroke-linejoin="round"/>
+        </svg>
+        <!-- Click ripple -->
+        <div id="btn-ripple" style="position:absolute;top:57%;left:50%;width:0;height:0;border-radius:50%;background:rgba(255,255,255,0.4);transform:translate(-50%,-50%);opacity:0" data-layout-allow-overflow></div>
+      </div>
+
+      <!-- Click SFX -->
+      <audio id="click-sfx" src="assets/argentina-wc2022/click.wav"
+        data-start="70.6" data-track-index="1" data-volume="0.8"></audio>
+    </div>
+
+    <script>
+      window.__timelines = window.__timelines || {};
+      var tl = gsap.timeline({ paused: true });
+      gsap.set(".sc", { opacity:0, x:0, y:0, visibility:"hidden" });
+      gsap.set(".ttl,.sub", { opacity:0 });
+
+      // ─── SMOOTH TRANSITIONS ───
+      function crossfade(from, to, t, dur) {
+        dur = dur || 0.7;
+        var h = dur * 0.5;
+        tl.set(to, { visibility:"visible", opacity:0 }, t - dur);
+        tl.to(to, { opacity:1, duration:dur, ease:"power2.inOut" }, t - dur);
+        tl.to(from, { opacity:0, duration:dur * 0.8, ease:"power2.in" }, t - dur + h * 0.3);
+        tl.set(from, { visibility:"hidden" }, t);
+      }
+      function softWhip(from, to, t, dir) {
+        var d = 0.35, xF = dir === "r" ? -1080 : 1080, xT = dir === "r" ? 1080 : -1080;
+        tl.to(from, { x:xF, opacity:0.3, duration:d, ease:"power2.inOut" }, t - d);
+        tl.set(from, { visibility:"hidden", x:0, opacity:0 }, t);
+        tl.set(to, { visibility:"visible", opacity:0.3 }, t - d);
+        tl.fromTo(to, { x:xT }, { x:0, opacity:1, duration:d, ease:"power2.inOut" }, t - d);
+      }
+      function softFlash(from, to, t) {
+        tl.to("#flash", { opacity:0.6, duration:0.15, ease:"power2.in" }, t - 0.15);
+        tl.set(from, { opacity:0, visibility:"hidden" }, t);
+        tl.set(to, { opacity:1, visibility:"visible" }, t);
+        tl.to("#flash", { opacity:0, duration:0.5, ease:"power2.out" }, t);
+      }
+      function softLeak(from, to, t) {
+        var d = 0.6;
+        tl.to("#leak", { opacity:0.6, duration:d * 0.4, ease:"sine.in" }, t - d * 0.4);
+        tl.set(to, { visibility:"visible", opacity:0 }, t - d * 0.3);
+        tl.to(to, { opacity:1, duration:d * 0.5, ease:"power2.out" }, t - d * 0.3);
+        tl.to(from, { opacity:0, duration:d * 0.4, ease:"power2.in" }, t - d * 0.3);
+        tl.set(from, { visibility:"hidden" }, t);
+        tl.to("#leak", { opacity:0, duration:d * 0.6, ease:"sine.out" }, t);
+      }
+      function softZoom(from, to, t) {
+        var d = 0.5;
+        tl.to(from, { scale:1.15, opacity:0, duration:d, ease:"power2.inOut" }, t - d);
+        tl.set(from, { visibility:"hidden", scale:1 }, t);
+        tl.set(to, { visibility:"visible", opacity:0 }, t - d * 0.6);
+        tl.to(to, { opacity:1, duration:d * 0.6, ease:"power2.out" }, t - d * 0.6);
+      }
+
+      function kb(id, s, dur, fs, ts, op) {
+        tl.fromTo(id, { opacity:0, scale:fs||1.08 }, { opacity:op||0.75, scale:ts||1.0, duration:dur, ease:"none" }, s);
+      }
+      function ti(id, s, y, d) {
+        tl.fromTo(id, { y:y||40, opacity:0, scale:0.95 }, { y:0, opacity:1, scale:1, duration:d||0.5, ease:"power2.out" }, s);
+      }
+      function to2(id, t, d) {
+        tl.to(id, { opacity:0, y:-15, duration:d||0.3, ease:"power2.in" }, t);
+      }
+
+      // SC01 — TROPHY (0→3.2) "đỉnh cao ở Lusail"
+      tl.set("#sc01", { opacity:1, visibility:"visible" }, 0);
+      kb("#bg01", 0, 3.2, 1.15, 1.0, 0.85);
+      ti("#t01", 0.3, 60, 0.6); ti("#st01", 0.6, 30, 0.5);
+      to2("#t01", 2.7, 0.4); to2("#st01", 2.7, 0.4);
+      softZoom("#sc01", "#sc02", 3.2);
+
+      // SC02 — LUSAIL (3.2→5.5) "khoảnh khắc vĩ đại nhất"
+      kb("#bg02", 2.9, 2.6, 1.0, 1.08, 0.8);
+      ti("#t02", 3.4, 50, 0.5);
+      to2("#t02", 5.0, 0.4);
+      crossfade("#sc02", "#sc03", 5.5, 0.7);
+
+      // SC03 — ROSARIO (5.5→9.4) "Nhưng hành trình...hào quang"
+      kb("#bg03", 5.1, 4.3, 1.1, 1.0, 0.6);
+      ti("#t03", 5.7, 40, 0.5); ti("#st03", 6.1, 25, 0.4);
+      to2("#t03", 8.7, 0.5); to2("#st03", 8.7, 0.5);
+      crossfade("#sc03", "#sc04", 9.4, 0.7);
+
+      // SC04 — YOUNG BOY (9.4→13.0) "cậu bé 11 tuổi ở Rosario"
+      kb("#bg04", 9.0, 3.6, 1.05, 1.12, 0.65);
+      ti("#t04", 9.6, 40, 0.5);
+      to2("#t04", 12.5, 0.4);
+      softFlash("#sc04", "#sc05", 13.0);
+
+      // SC05 — INJECTION (13.0→15.6) "tự tiêm hoóc-môn"
+      kb("#bg05", 12.7, 2.9, 1.12, 1.0, 0.65);
+      ti("#t05", 13.2, 50, 0.5);
+      tl.to("#sc05", { x:5, duration:0.06, ease:"sine.inOut" }, 14.2);
+      tl.to("#sc05", { x:-5, duration:0.06, ease:"sine.inOut" }, 14.26);
+      tl.to("#sc05", { x:3, duration:0.06, ease:"sine.inOut" }, 14.32);
+      tl.to("#sc05", { x:0, duration:0.08, ease:"sine.out" }, 14.38);
+      to2("#t05", 15.1, 0.4);
+      crossfade("#sc05", "#sc06", 15.6, 0.6);
+
+      // SC06 — BOOTS (15.6→18.0) "tiếp tục chơi bóng"
+      kb("#bg06", 15.2, 2.8, 1.08, 1.0, 0.75);
+      ti("#t06", 15.8, 35, 0.5);
+      to2("#t06", 17.5, 0.4);
+      softWhip("#sc06", "#sc07", 18.0, "l");
+
+      // SC07 — TUNNEL (18.0→22.0) "Suốt 15 năm chịu đựng"
+      kb("#bg07", 17.6, 4.4, 1.0, 1.1, 0.55);
+      ti("#t07", 18.2, 45, 0.5); ti("#st07", 18.6, 25, 0.4);
+      to2("#t07", 21.3, 0.5); to2("#st07", 21.3, 0.5);
+      crossfade("#sc07", "#sc08", 22.0, 0.7);
+
+      // SC08 — FLAG (22.0→25.5) "gánh vác hy vọng...quốc gia"
+      kb("#bg08", 21.6, 3.9, 1.05, 1.1, 0.8);
+      ti("#t08", 22.2, 50, 0.5);
+      to2("#t08", 24.8, 0.5);
+      softZoom("#sc08", "#sc09", 25.5);
+
+      // SC09 — DEFEAT (25.5→28.0) "bốn lần gục ngã trước ngưỡng cửa vinh quang"
+      kb("#bg09", 25.1, 2.9, 1.1, 1.0, 0.7);
+      ti("#t09", 25.7, 50, 0.5);
+      tl.to("#t09", { scale:1.06, duration:0.25, ease:"sine.inOut" }, 27.0);
+      tl.to("#t09", { scale:1, duration:0.2, ease:"sine.out" }, 27.25);
+      to2("#t09", 27.5, 0.4);
+      softLeak("#sc09", "#sc10", 28.0);
+
+      // SC10 — SILHOUETTE (28.0→32.0) "Qatar 2022, Mbappé gỡ hòa"
+      kb("#bg10", 27.6, 4.4, 1.08, 1.0, 0.75);
+      ti("#t10", 28.2, 45, 0.5);
+      to2("#t10", 31.3, 0.4);
+      softWhip("#sc10", "#sc11", 32.0, "r");
+
+      // SC11 — QATAR (32.0→35.5) "phút 118, sụp đổ hoàn toàn"
+      kb("#bg11", 31.6, 3.9, 1.12, 1.0, 0.7);
+      ti("#t11", 32.2, 40, 0.4);
+      tl.to("#sc11", { x:4, duration:0.05, ease:"sine.inOut" }, 33.8);
+      tl.to("#sc11", { x:-4, duration:0.05, ease:"sine.inOut" }, 33.85);
+      tl.to("#sc11", { x:2, duration:0.05, ease:"sine.inOut" }, 33.9);
+      tl.to("#sc11", { x:0, duration:0.06, ease:"sine.out" }, 33.95);
+      to2("#t11", 34.9, 0.4);
+      softFlash("#sc11", "#sc12", 35.5);
+
+      // SC12 — PENALTY (35.5→38.5) "Messi ĐÃ THỂ HIỆN BẢN LĨNH"
+      kb("#bg12", 35.1, 3.4, 1.1, 1.02, 0.75);
+      ti("#t12", 35.7, 40, 0.4);
+      tl.to("#t12", { scale:1.08, duration:0.3, ease:"sine.inOut" }, 37.2);
+      tl.to("#t12", { scale:1, opacity:0, y:-10, duration:0.3, ease:"power2.in" }, 37.8);
+      softFlash("#sc12", "#sc13", 38.5);
+
+      // SC13 — BALL NET (38.5→43.0) "PHÁP TRÊN CHẤM LUÂN LƯU"
+      kb("#bg13", 38.1, 4.9, 1.0, 1.1, 0.85);
+      ti("#t13", 38.7, 50, 0.5);
+      to2("#t13", 42.2, 0.5);
+      softZoom("#sc13", "#sc14", 43.0);
+
+      // SC14 — CONFETTI (43.0→46.3) "vĩ đại nhất lịch sử bóng đá"
+      kb("#bg14", 42.6, 3.7, 1.0, 1.05, 0.9);
+      ti("#t14", 43.2, 45, 0.5);
+      to2("#t14", 45.6, 0.5);
+      crossfade("#sc14", "#sc15", 46.3, 0.8);
+
+      // SC15 — CROWD (45.0→49.0) "Nhưng câu chuyện chưa dừng lại...tuổi 38"
+      kb("#bg15", 44.5, 4.5, 1.0, 1.08, 0.7);
+      ti("#t15", 45.2, 40, 0.6);
+      ti("#st15", 45.6, 25, 0.5);
+      to2("#t15", 48.2, 0.5); to2("#st15", 48.2, 0.5);
+      softLeak("#sc15", "#sc16", 49.0);
+
+      // SC16 — USA STADIUM (49.0→54.0) "sân khấu...trên đất Mỹ. Tại kỳ WC cuối cùng"
+      kb("#bg16", 48.5, 5.5, 1.08, 1.0, 0.85);
+      ti("#t16", 49.2, 60, 0.6);
+      ti("#st16", 49.6, 30, 0.5);
+      to2("#t16", 53.0, 0.6); to2("#st16", 53.0, 0.6);
+      crossfade("#sc16", "#sc17", 54.0, 0.8);
+
+      // SC17 — SILHOUETTE BACK (54.0→58.0) "không phải chứng minh...chinh phục"
+      kb("#bg17", 53.5, 4.5, 1.05, 1.1, 0.7);
+      ti("#t17", 54.2, 50, 0.5);
+      to2("#t17", 57.2, 0.5);
+      softFlash("#sc17", "#sc18", 58.0);
+
+      // SC18 — CROWN TROPHY (58.0→63.0) "bảo vệ ngôi vương...giấc mơ chưa ngừng cháy"
+      kb("#bg18", 57.5, 5.5, 1.0, 1.05, 0.9);
+      ti("#t18", 58.2, 60, 0.6);
+      tl.to("#t18", { scale:1.05, duration:0.8, ease:"sine.inOut", repeat:1, yoyo:true }, 59.5);
+      to2("#t18", 62.2, 0.5);
+      crossfade("#sc18", "#sc19", 63.0, 0.8);
+
+      // SC19 — GOAT (63.0→67.0) "Giờ đây...vũ điệu Tan-gô cuối cùng của GOAT"
+      kb("#bg19", 62.5, 4.5, 1.0, 1.08, 0.8);
+      ti("#t19", 63.2, 45, 0.6);
+      ti("#st19", 63.6, 25, 0.5);
+      to2("#t19", 65.8, 0.8);
+      to2("#st19", 65.8, 0.8);
+      tl.to("#bg19", { opacity:0, duration:1.2, ease:"sine.in" }, 65.8);
+      crossfade("#sc19", "#sc20", 67.0, 0.8);
+
+      // SC20 — CTA (67.0→77.0) "nhấn Follow ngay"
+      tl.set("#sc20", { visibility:"visible", opacity:0 }, 66.5);
+      tl.to("#sc20", { opacity:1, duration:0.7, ease:"power2.inOut" }, 67.0);
+      gsap.set("#cta-emoji", { opacity:0, scale:0.3 });
+      tl.to("#cta-emoji", { opacity:1, scale:1, duration:0.4, ease:"back.out(1.7)" }, 67.3);
+      gsap.set("#cta-line1", { opacity:0, y:20 });
+      tl.to("#cta-line1", { opacity:1, y:0, duration:0.4, ease:"power2.out" }, 67.5);
+      gsap.set("#cta-title", { opacity:0, y:40 });
+      tl.to("#cta-title", { opacity:1, y:0, duration:0.5, ease:"power2.out" }, 67.5);
+      gsap.set("#cta-btn", { opacity:0, scale:0.5 });
+      tl.to("#cta-btn", { opacity:1, scale:1, duration:0.4, ease:"back.out(2)" }, 67.8);
+      gsap.set("#cta-sub", { opacity:0 });
+      tl.to("#cta-sub", { opacity:1, duration:0.4, ease:"sine.in" }, 68.0);
+      tl.to("#cta-btn", { scale:1.06, duration:0.35, ease:"sine.inOut", repeat:2, yoyo:true }, 68.2);
+      gsap.set("#cursor-arrow", { opacity:0 });
+      gsap.set("#cursor-hand", { opacity:0, scale:1 });
+      tl.to("#cursor-arrow", { opacity:1, duration:0.3, ease:"sine.in" }, 69.0);
+      tl.to("#cursor-arrow", { top:"57%", left:"52%", duration:0.8, ease:"power2.inOut" }, 69.2);
+      tl.to("#cursor-arrow", { opacity:0, duration:0.12 }, 70.0);
+      tl.to("#cursor-hand", { opacity:1, duration:0.12 }, 70.0);
+      tl.to("#cursor-hand", { rotation:8, duration:0.15, ease:"sine.inOut" }, 70.12);
+      tl.to("#cursor-hand", { rotation:-5, duration:0.12, ease:"sine.inOut" }, 70.27);
+      tl.to("#cursor-hand", { rotation:0, duration:0.1, ease:"sine.out" }, 70.39);
+      tl.to("#cursor-hand", { scale:0.75, y:8, duration:0.1, ease:"power2.in" }, 70.6);
+      tl.to("#cursor-hand", { scale:1, y:0, duration:0.15, ease:"back.out(2)" }, 70.7);
+      tl.to("#cta-btn", { scale:0.9, duration:0.1, ease:"power2.in" }, 70.6);
+      tl.to("#cta-btn", { opacity:0, duration:0.15 }, 70.7);
+      tl.to("#cta-btn-done", { opacity:1, scale:1.1, duration:0.25, ease:"back.out(2)" }, 70.75);
+      gsap.set("#btn-ripple", { width:0, height:0, opacity:0.6 });
+      tl.to("#btn-ripple", { width:300, height:300, opacity:0, duration:0.6, ease:"power2.out" }, 70.6);
+      tl.to("#cta-btn-done", { boxShadow:"0 0 60px rgba(37,211,102,0.8)", scale:1.0, duration:0.4, ease:"sine.out" }, 71.1);
+      tl.to("#cursor-hand", { opacity:0, duration:0.3 }, 71.2);
+      tl.to("#cta-btn-done", { scale:1.06, duration:0.35, ease:"sine.inOut", repeat:3, yoyo:true }, 71.4);
+      tl.to("#sc20", { opacity:0, duration:0.8, ease:"sine.in" }, 75.5);
+
+      window.__timelines["argentina-wc2022-loop"] = tl;
+    </script>
+  </body>
+</html>
+

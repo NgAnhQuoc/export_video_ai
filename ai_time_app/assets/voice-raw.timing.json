@@ -1,0 +1,76 @@
+{
+  "total_duration": 51.69,
+  "sample_rate": 24000,
+  "voice_id": "minh-duc",
+  "voice_name": "Minh Đức",
+  "bgm_volume": 0.0,
+  "bgm_bpm": 110,
+  "bgm_key": "major",
+  "quality": "high",
+  "screenplay": "/Users/quoc01/VIdeo_AI/ai_time_app/screenplay-tts.json",
+  "files": {
+    "mixed": "/Users/quoc01/VIdeo_AI/ai_time_app/assets/voice-raw.wav",
+    "voice": "/Users/quoc01/VIdeo_AI/ai_time_app/assets/voice-raw-voice.wav",
+    "bgm": "/Users/quoc01/VIdeo_AI/ai_time_app/assets/bgm.wav"
+  },
+  "sections": [
+    {
+      "index": 1,
+      "start": 0.0,
+      "duration": 1.76,
+      "text": "Lại trễ đét-lai?"
+    },
+    {
+      "index": 2,
+      "start": 2.06,
+      "duration": 2.33,
+      "text": "24 giờ, không đủ."
+    },
+    {
+      "index": 3,
+      "start": 4.69,
+      "duration": 7.83,
+      "text": "Họp hành, báo cáo, tin nhắn dồn dập. Bạn mất 3 tiếng mỗi ngày chỉ để sắp xếp việc."
+    },
+    {
+      "index": 4,
+      "start": 12.82,
+      "duration": 5.47,
+      "text": "Dừng lại! Hãy để TimeMaster ây-ai gánh vác thay bạn."
+    },
+    {
+      "index": 5,
+      "start": 18.59,
+      "duration": 6.57,
+      "text": "Mở ép, ây-ai quét lịch trình và sắp xếp mọi thứ trong 3 giây."
+    },
+    {
+      "index": 6,
+      "start": 25.46,
+      "duration": 8.67,
+      "text": "1 chạm, ây-ai phân loại việc gấp, việc quan trọng, việc hoãn được. Lịch trình tối ưu, dễ theo dõi."
+    },
+    {
+      "index": 7,
+      "start": 34.43,
+      "duration": 7.72,
+      "text": "Nhắc nhở thông minh khi nào nghỉ, khi nào tập trung. ây-ai chính xác đến 98 phần trăm!"
+    },
+    {
+      "index": 8,
+      "start": 42.45,
+      "duration": 4.31,
+      "text": "100 nghìn người đã lấy lại 2 giờ thảnh thơi mỗi ngày."
+    },
+    {
+      "index": 9,
+      "start": 47.06,
+      "duration": 4.63,
+      "text": "Tải TimeMaster ây-ai ngay! Link trong bio!"
+    }
+  ],
+  "hyperframes_hint": {
+    "next_step": "npx hyperframes transcribe /Users/quoc01/VIdeo_AI/ai_time_app/assets/voice-raw-voice.wav --model small --language vi",
+    "audio_tag": "<audio id=\"narration\" src=\"/Users/quoc01/VIdeo_AI/ai_time_app/assets/voice-raw.wav\" data-start=\"0\" data-track-index=\"0\" data-volume=\"1\"></audio>"
+  }
+}

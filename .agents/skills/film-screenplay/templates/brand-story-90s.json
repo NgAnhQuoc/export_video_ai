@@ -1,0 +1,216 @@
+{
+  "metadata": {
+    "title": "Câu chuyện thương hiệu — Hành trình từ Ý tưởng đến Hiện thực",
+    "logline": "Một founder trẻ với ý tưởng bị mọi người từ chối, kiên trì xây dựng và cuối cùng tạo ra sản phẩm thay đổi cuộc sống hàng ngàn người.",
+    "target_audience": "Startup community, entrepreneur, people who appreciate underdog stories",
+    "duration_seconds": 90,
+    "aspect_ratio": "16:9",
+    "platform": "YouTube / Website",
+    "style_and_tone": "Cinematic, cảm xúc, storytelling chậm rãi — documentary meet commercial",
+    "genre": "narrative",
+    "language": "vi",
+    "emotional_arc": "Loneliness → Rejection → Determination → Struggle → Breakthrough → Pride → Inspiration"
+  },
+  "production_notes": {
+    "director_vision": "Đây là mini-film kể chuyện con người, không phải quảng cáo sản phẩm. Sản phẩm xuất hiện tự nhiên như nhân vật phụ trong câu chuyện founder. Viewer phải rời video với cảm giác ĐƯỢC TRUYỀN CẢM HỨNG — 'nếu họ làm được, mình cũng có thể'. Camera work intimate, color palette earthy, music acoustic-electronic blend.",
+    "background_music": {
+      "00:00-00:05": "Silence + ambient. Chỉ room tone, breath. Let the image speak.",
+      "00:05-00:30": "Solo piano, minor key, sparse. Melancholic nhưng beautiful. Rubato timing (tự do, không metronome). Like Ólafur Arnalds.",
+      "00:30-00:50": "Piano + cello join. Building layers. Tempo solidify 85 BPM. Determination theme.",
+      "00:50-01:10": "Full strings + electronic beats emerge. Major key resolve at 01:00. Crescendo to emotional peak.",
+      "01:10-01:30": "Acoustic guitar + warm pads. Settle down gently. Resolution theme. Fade to silence cuối."
+    },
+    "color_grading": {
+      "00:00-00:30": "Desaturated 35%, crushed blacks nhẹ, tone trầm earthy. Film grain subtle. Memory feel.",
+      "00:30-00:50": "Saturation tăng dần 35%→55%. Warmer mids. Less grain. Clarity increasing.",
+      "00:50-01:10": "Full saturation 80%, warm highlights, lifted shadows. Cinematic color. Beautiful.",
+      "01:10-01:30": "Peak warmth, golden tones, slight diffusion/bloom. Dreamy, aspirational."
+    },
+    "sound_design": {
+      "ambient": "Room ambience shifts qua các scene: small room (echo nhẹ) → garage/workshop (raw) → office (clean) → open space (wide reverb). Mỗi không gian kể một phase trong journey.",
+      "foley_notes": "Keyboard gõ đêm khuya, café khuấy, marker viết whiteboard, footsteps on different surfaces (wooden floor → concrete → carpet), papers shuffling, handshake.",
+      "music_arc": "Solo instrument → duo → ensemble → electronic merge → acoustic landing. Music mirrors the founder's journey: alone → finding partners → building team → product launch → looking back."
+    },
+    "visual_style": "Documentary-inspired cinematography. Shallow depth of field. Natural light preferred. Handheld for early scenes (raw, searching), steadicam for later scenes (confident, found direction). No motion graphics until product is shown — everything before is human."
+  },
+  "storyboard": [
+    {
+      "scene_id": "S01",
+      "timeframe": "00:00 - 00:05",
+      "section": "Opening Image",
+      "dramatic_purpose": "Visual thesis — một hình ảnh duy nhất encapsulate 'before state'. Không cần hiểu chuyện gì xảy ra, chỉ cần CẢM NHẬN sự cô đơn và quyết tâm.",
+      "emotional_beat": "loneliness",
+      "visual": {
+        "camera_shot": "Wide Shot (Toàn cảnh), static, locked tripod",
+        "shot_motivation": "Wide shot nhân vật nhỏ bé trong không gian rộng — visual metaphor cho 'một mình chống lại thế giới'. Static camera = observer, documentary distance.",
+        "description": "Căn phòng nhỏ, đêm khuya. Ánh sáng duy nhất từ laptop. Silhouette nhân vật ngồi một mình. Cốc café nguội bên cạnh. Đồng hồ treo tường chỉ 2:47 AM.",
+        "composition": "Nhân vật nhỏ ở center-bottom. Darkness bao quanh chiếm 70% frame. Laptop glow là visual anchor. Extreme negative space = loneliness.",
+        "lighting": "Single practical source: laptop screen. Everything else in darkness. Chiaroscuro effect — Rembrandt-inspired.",
+        "motion_graphics": null,
+        "color_temperature": "Cool blue (7000K) — laptop light only. Isolated, digital, 2AM energy."
+      },
+      "audio": {
+        "voiceover": null,
+        "voiceover_tone": null,
+        "sfx": "Room tone. Keyboard clicks. Clock ticking faintly. That's it.",
+        "music_note": "Silence. Ambient only. Let the quiet do the work.",
+        "silence_beat": true
+      },
+      "on_screen_text": null,
+      "transition_to_next": {
+        "type": "dissolve",
+        "motivation": "Slow dissolve — time passing, nights blending together. Each night looks the same."
+      }
+    },
+    {
+      "scene_id": "S02",
+      "timeframe": "00:05 - 00:20",
+      "section": "Setup + Inciting Incident",
+      "dramatic_purpose": "Establish nhân vật và dream của họ — rồi phá vỡ bằng rejection. Viewer phải root for nhân vật TRƯỚC khi thấy họ bị từ chối. Setup → emotional investment → heightened stakes.",
+      "emotional_beat": "rejection",
+      "visual": {
+        "camera_shot": "CU face → OTS meeting room → CU hands crumpling paper",
+        "shot_motivation": "CU mở đầu để viewer bond với nhân vật (thấy passion trong mắt). OTS trong phòng meeting để thấy CONTEXT rejection — người đối diện lắc đầu. CU tay vò giấy = physical manifestation of heartbreak.",
+        "description": "CU: Mắt nhân vật sáng lên khi nhìn laptop — đang code/design. OTS: Phòng meeting, nhân vật present idea, nhà đầu tư/sếp lắc đầu, bảng whiteboard bị gạch X. CU: Tay vò nát tờ business plan, bỏ vào thùng rác.",
+        "composition": "CU face: Eyes ở 1/3 trên. Meeting: nhân vật ở 1/3 trái, rejection ở 2/3 phải (weight of rejection > hope). Crumpled paper: center frame.",
+        "lighting": "Face: warm practical (passion). Meeting room: flat fluorescent (cold, institutional, uncaring). Crumpled paper: single overhead spot — dramatic.",
+        "motion_graphics": null,
+        "color_temperature": "Shifts within scene: warm (passion) → cold (rejection) → dark (defeat)"
+      },
+      "audio": {
+        "voiceover": "Ai cũng nói [beat] ý tưởng của tôi [beat] sẽ không bao giờ thành hiện thực. [pause 1s] Ai cũng nói.",
+        "voiceover_tone": "Quiet, reflective, slight bitterness. Not angry — resigned. The repetition of 'ai cũng nói' is an anaphora delivered slower the second time — letting it sink in.",
+        "sfx": "Keyboard clicks (passion scene). Paper shuffling in meeting. Paper crumpling — loud, close-mic'd. Thùng rác clank.",
+        "music_note": "Solo piano enters at 00:05. Simple melody, minor key. Each note has space between them — breathing, thinking.",
+        "silence_beat": false
+      },
+      "on_screen_text": null,
+      "transition_to_next": {
+        "type": "match_cut",
+        "motivation": "Match cut: crumpled paper in trash → crumpled paper uncrumpled, smoothed out. Nhân vật lấy lại từ thùng rác, smooth nó ra — refuses to give up. Turning point."
+      }
+    },
+    {
+      "scene_id": "S03",
+      "timeframe": "00:20 - 00:40",
+      "section": "Rising Action",
+      "dramatic_purpose": "Montage of struggle and growth — time compression. Từ một mình → tìm team → build product. Visual storytelling thuần túy, VO minimal. Nhịp tăng dần theo determination.",
+      "emotional_beat": "determination",
+      "visual": {
+        "camera_shot": "Montage: Handheld tracking → Steadicam as confidence grows",
+        "shot_motivation": "Handheld ban đầu = raw, searching, not sure of the path. Gradually steadicam = found direction, confidence. Camera stability MIRRORS character stability. Viewer subconsciously feels the shift.",
+        "description": "Montage: (1) Nhân vật smooth tờ giấy, viết lại plan. (2) Coding đêm khuya, empty pizza boxes. (3) Whiteboard full of diagrams, nhân vật bước lùi nhìn tổng thể. (4) Coffee shop meeting với co-founder — handshake. (5) Garage setup, 2 người bắt đầu build. (6) Team grow to 4, high-five moment. (7) First user test — nervous watching.",
+        "composition": "Mỗi sub-shot tăng dần số người trong frame: 1→1→1→2→2→4→4+user. Frame cũng mở rộng dần: tight→medium→wide. Visual expansion = growth.",
+        "lighting": "Tiến từ practical/available light (early struggle) → better lit spaces (progress) → naturally lit office (success). Lighting quality = company quality.",
+        "motion_graphics": null,
+        "color_temperature": "Progressive warming: 6000K→5000K→4500K. Saturation rising. The world literally gets warmer and more colorful."
+      },
+      "audio": {
+        "voiceover": "[pause 1s] Nhưng ý tưởng [beat] không chết [beat] nếu bạn không cho phép nó chết. [pause] Mỗi lần bị từ chối [beat] là một lần biết rõ hơn [beat] mình cần gì.",
+        "voiceover_tone": "Quiet determination building to confidence. First sentence deliberate, weight on each word. Second sentence slightly faster, wiser. No bravado — earned wisdom.",
+        "sfx": "Montage sounds layer: keyboard, marker on whiteboard, coffee pour, handshake, high-five, mouse clicks. Each sound brief, punchy, rhythmic — building like a drumroll.",
+        "music_note": "Piano continues, cello joins at 00:30. Melody becomes more defined. Tempo solidifies at 85 BPM. The music finds its groove just as the founder finds their path.",
+        "silence_beat": false
+      },
+      "on_screen_text": null,
+      "transition_to_next": {
+        "type": "crossfade",
+        "motivation": "Long crossfade (1.5s) — time is moving, growth is continuous, one phase melts into the next."
+      }
+    },
+    {
+      "scene_id": "S04",
+      "timeframe": "00:40 - 01:00",
+      "section": "Climax",
+      "dramatic_purpose": "PEAK MOMENT — sản phẩm launch, và phản ứng thực sự từ users. Đây không phải 'sản phẩm tốt' — đây là 'ý tưởng mà ai cũng nói sẽ fail, THÀNH CÔNG'. Emotional payoff cho toàn bộ journey.",
+      "emotional_beat": "breakthrough",
+      "visual": {
+        "camera_shot": "Medium Shot → Dolly In slow → CU reaction face",
+        "shot_motivation": "MS cho context (team around laptop, watching metrics). Dolly in slow builds tension — 'sắp có gì quan trọng'. CU face nhân vật khi user numbers climb — REACTION là story, không phải numbers.",
+        "description": "Team ngồi quanh bàn, laptop ở center, launch day. Refresh dashboard — user signups climbing. Faces lit by screen glow. Founder's eyes widen, then smile breaks. Team erupts — hugs, fist pumps. Cut to: user review on phone 'App này thay đổi cách tôi làm việc'. Another: 'Ước gì biết sớm hơn'.",
+        "composition": "Group around laptop: classic ensemble framing. CU face: eyes ở 1/3 trên, tears/joy visible. User reviews: phone screen mockup, centered.",
+        "lighting": "Laptop glow (callback to scene 1 — but this time surrounded by people, not alone). Then office light floods as team celebrates — natural light victory.",
+        "motion_graphics": "Dashboard metrics animation on laptop (real-time counter feel). User review cards with avatar and star ratings.",
+        "color_temperature": "Peak warm (3800K), saturation 85%. Golden light. Celebration."
+      },
+      "audio": {
+        "voiceover": "[pause 1s] Và rồi [pause] thế giới bắt đầu lắng nghe. [pause 1.5s] Không phải vì chúng tôi hét to hơn. [beat] Mà vì sản phẩm [beat] tự nó lên tiếng.",
+        "voiceover_tone": "Emotional, controlled pride. Not bragging — GRATEFUL. Voice slightly thicker with emotion. Pauses are longer here — let viewer feel it. 'Tự nó lên tiếng' delivered quietly — understatement is power.",
+        "sfx": "Keyboard click (refresh). Rising digital counter sound. Gasps/cheers from team — genuine, not produced. Notification chimes multiplying (positive this time — contrast with S02 problem notifications).",
+        "music_note": "Full strings + electronic beats merge. Major key resolve at 01:00 — the KEY CHANGE. This is the 'sunrise' moment. Crescendo to emotional peak. Goosebumps territory.",
+        "silence_beat": true
+      },
+      "on_screen_text": null,
+      "transition_to_next": {
+        "type": "fade_to_white",
+        "motivation": "Fade to white — brightness overwhelming, new dawn, clean slate. White > black here because the story ends in LIGHT, not darkness."
+      }
+    },
+    {
+      "scene_id": "S05",
+      "timeframe": "01:00 - 01:20",
+      "section": "Resolution",
+      "dramatic_purpose": "Callback + brand reveal — show the founder NOW, looking back. The brand/product emerges naturally from the story — not forced, EARNED. Viewer now has emotional relationship with the brand before seeing the logo.",
+      "emotional_beat": "pride",
+      "visual": {
+        "camera_shot": "Wide Shot (office/team) → MS founder at window → CU eyes (callback to S01)",
+        "shot_motivation": "Wide shot shows HOW FAR they've come — full office, team, sunlight. MS at window = contemplation, looking at how far they've come. CU eyes callbacks S01 — same eyes, different world.",
+        "description": "Modern office, team working in background, sunlit. Founder walks to window, looks out at city. Turns back, smiles at team. CU: Same eyes from scene 1 — but now there's light in them, confidence. Product logo appears naturally on wall/screen behind them.",
+        "composition": "Wide: balanced, harmonious team. Window: founder silhouette with city light — powerful. CU eyes: mirror framing of S01 but INVERTED — light where darkness was.",
+        "lighting": "Full natural light. Backlit at window — heroic silhouette. Warm ambient fill. Beautiful.",
+        "motion_graphics": null,
+        "color_temperature": "Peak warm (3500K), golden hour feel even if midday — grading creates the emotion."
+      },
+      "audio": {
+        "voiceover": "Hôm nay, [beat] khi nhìn lại, [pause] tôi biết ơn [beat] từng lời từ chối. [pause 1s] Vì chính những lời 'không' đó [beat] đã dạy tôi cách xây nên điều [beat] mà ai cũng muốn nói 'có'.",
+        "voiceover_tone": "Warm, wise, grateful. Mature voice — person who's been through it. Callback to 'ai cũng nói' from S02 — now flipped. Delivery slow, savoring each word. Final sentence builds — punchline is 'có'.",
+        "sfx": "Office ambient: soft keyboard, distant conversations, positive energy. Birds outside window. Subtle nature sounds.",
+        "music_note": "Acoustic guitar + warm synth pads. Intimate, reflective. Volume moderate — voice and image carry the scene.",
+        "silence_beat": false
+      },
+      "on_screen_text": null,
+      "transition_to_next": {
+        "type": "dissolve",
+        "motivation": "Gentle dissolve to closing card — story fades into brand identity, organic and earned."
+      }
+    },
+    {
+      "scene_id": "S06",
+      "timeframe": "01:20 - 01:30",
+      "section": "Final Image + CTA",
+      "dramatic_purpose": "Brand reveal that feels like the CONCLUSION of a story, not an advertisement. Logo + tagline carry the emotional weight of everything that came before. CTA is an invitation, not a push.",
+      "emotional_beat": "inspiration",
+      "visual": {
+        "camera_shot": "Graphic Card — Minimal",
+        "shot_motivation": "Clean card after intense story — let the brand speak in the silence. No busy graphics — just logo and words. The STORY is the selling.",
+        "description": "Dark/warm gradient background. Brand logo animates in — clean, simple. Tagline appears below. Small CTA text at bottom. URL/QR code.",
+        "composition": "Logo centered, vertical rhythm: logo → tagline → CTA. Breathing space generous. Premium, confident, unhurried.",
+        "lighting": "N/A — graphic. Warm glow around logo, subtle.",
+        "motion_graphics": "Logo: elegant scale-in or draw animation. Tagline: fade up. CTA: minimal fade. No flashy effects — story was the firework.",
+        "color_temperature": "Warm dark — sophisticated, premium, lasting impression"
+      },
+      "audio": {
+        "voiceover": "[Tên Brand]. [pause 1s] Bắt đầu câu chuyện của bạn.",
+        "voiceover_tone": "Simple. Warm. Confident. Two short sentences that say everything. The pause between brand name and tagline = emotional weight.",
+        "sfx": "Subtle logo sound/sonic branding if available. Otherwise, clean silence after final note.",
+        "music_note": "Final piano chord — major, resonant, let it ring and decay naturally. No hard ending — let the note breathe and fade.",
+        "silence_beat": true
+      },
+      "on_screen_text": {
+        "content": "[TÊN BRAND]\nBắt đầu câu chuyện của bạn",
+        "style": "Logo: brand standard. Tagline: light weight, elegant serif or sans-serif, white/cream on dark. Understated.",
+        "animation": "Logo scale-in 0.6s ease-out. Tagline fade up 0.4s after logo settles. URL fade up last.",
+        "timing": "Logo at 01:21, tagline at 01:23, URL at 01:25. Hold to end."
+      }
+    }
+  ],
+  "narration_script": "Ai cũng nói [beat] ý tưởng của tôi [beat] sẽ không bao giờ thành hiện thực. [pause 1s] Ai cũng nói. [pause 1s] Nhưng ý tưởng [beat] không chết [beat] nếu bạn không cho phép nó chết. [pause] Mỗi lần bị từ chối [beat] là một lần biết rõ hơn [beat] mình cần gì. [pause 1s] Và rồi [pause] thế giới bắt đầu lắng nghe. [pause 1.5s] Không phải vì chúng tôi hét to hơn. [beat] Mà vì sản phẩm [beat] tự nó lên tiếng. Hôm nay, [beat] khi nhìn lại, [pause] tôi biết ơn [beat] từng lời từ chối. [pause 1s] Vì chính những lời 'không' đó [beat] đã dạy tôi cách xây nên điều [beat] mà ai cũng muốn nói 'có'. [Tên Brand]. [pause 1s] Bắt đầu câu chuyện của bạn.",
+  "directors_notes": [
+    "S01 và S05 là mirror shots — cùng CU eyes, cùng nhân vật, hai thế giới. Nếu viewer nhận ra callback này, emotional impact gấp đôi.",
+    "Anaphora 'Ai cũng nói' lặp lại ở S02, và implicit flip ở S05 ('ai cũng muốn nói có'). Rhetorical callback tạo narrative closure.",
+    "Sản phẩm KHÔNG xuất hiện cho đến phút thứ 40 — 2/3 video là pure human story. Khi product xuất hiện, nó đã có emotional context. Viewer care about the product because they care about the founder.",
+    "Music key change từ minor → major ở 01:00 phải align CHÍNH XÁC với climax visual. Nếu lệch 0.5s = mất impact.",
+    "Camera stability progression (handheld → steadicam) là storytelling tool vô hình. Viewer không nhận ra consciously, nhưng subconsciously cảm nhận 'mọi thứ ổn định hơn'.",
+    "Alternative structure đã cân nhắc: chronological with interview cuts (documentary style). Chọn pure narrative vì target audience (startup community) respond tốt hơn với aspirational storytelling."
+  ]
+}

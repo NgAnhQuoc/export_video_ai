@@ -1,0 +1,82 @@
+{
+  "total_duration": 32.39,
+  "sample_rate": 24000,
+  "voice_id": "huu-bang",
+  "voice_name": "Hữu Bằng",
+  "bgm_volume": 0.4,
+  "bgm_bpm": 60,
+  "bgm_key": "major",
+  "quality": "normal",
+  "screenplay": "film_script/argentina-worldcup-2022.json",
+  "files": {
+    "mixed": "assets/argentina-wc2022/narration.wav",
+    "voice": "assets/argentina-wc2022/narration-voice.wav",
+    "bgm": "assets/argentina-wc2022/bgm.wav"
+  },
+  "sections": [
+    {
+      "index": 1,
+      "start": 0.0,
+      "duration": 1.64,
+      "text": "Mười sáu năm."
+    },
+    {
+      "index": 2,
+      "start": 1.94,
+      "duration": 2.05,
+      "text": "Bốn kỳ World Cup."
+    },
+    {
+      "index": 3,
+      "start": 4.29,
+      "duration": 4.34,
+      "text": "Không một lần chạm tay vào cúp vàng."
+    },
+    {
+      "index": 4,
+      "start": 9.33,
+      "duration": 3.07,
+      "text": "Qatar, hai không hai hai."
+    },
+    {
+      "index": 5,
+      "start": 13.1,
+      "duration": 2.03,
+      "text": "Lần cuối cùng."
+    },
+    {
+      "index": 6,
+      "start": 15.43,
+      "duration": 2.97,
+      "text": "Tất cả — hoặc không gì cả."
+    },
+    {
+      "index": 7,
+      "start": 19.1,
+      "duration": 4.87,
+      "text": "Và khi quả penalty cuối cùng chạm lưới —"
+    },
+    {
+      "index": 8,
+      "start": 24.97,
+      "duration": 2.6,
+      "text": "Cả thế giới đứng lên."
+    },
+    {
+      "index": 9,
+      "start": 29.07,
+      "duration": 1.72,
+      "text": "Giấc mơ"
+    },
+    {
+      "index": 10,
+      "start": 31.09,
+      "duration": 1.3,
+      "text": "không bao giờ chết."
+    }
+  ],
+  "hyperframes_hint": {
+    "next_step": "npx hyperframes transcribe assets/argentina-wc2022/narration-voice.wav --model small --language vi",
+    "audio_tag": "<audio id=\"narration\" src=\"assets/argentina-wc2022/narration.wav\" data-start=\"0\" data-track-index=\"0\" data-volume=\"1\"></audio>"
+  }
+}

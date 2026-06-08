@@ -1,0 +1,240 @@
+{
+  "metadata": {
+    "title": "Giới thiệu ứng dụng quản lý thời gian bằng AI",
+    "logline": "Một nhân viên văn phòng quá tải deadline khám phá ra trợ lý AI giúp lấy lại 2 giờ thảnh thơi mỗi ngày.",
+    "target_audience": "Dân văn phòng, người bận rộn, 25-40 tuổi",
+    "duration_seconds": 60,
+    "aspect_ratio": "9:16",
+    "platform": "TikTok / Shorts",
+    "style_and_tone": "Năng động, hiện đại, giải quyết vấn đề trực diện — đi từ chaos đến clarity",
+    "genre": "commercial",
+    "language": "vi",
+    "emotional_arc": "Frustration → Overwhelm → Curiosity → Relief → Empowerment → Action"
+  },
+  "production_notes": {
+    "director_vision": "Video này là một micro-film về transformation. Viewer phải CẢM THẤY sự ngạt thở của deadline trong 12 giây đầu — và CẢM THẤY nhẹ nhõm khi giải pháp xuất hiện. Không chỉ nói 'app tốt' — mà cho thấy thế giới THAY ĐỔI khi có app. Màu sắc, nhạc, pacing đều phục vụ emotional arc: từ lạnh/nhanh/chaos → ấm/mượt/calm.",
+    "background_music": {
+      "00:00-00:12": "Lo-fi Hip Hop minor key, tiết tấu nhanh dần (80→100 BPM), bass nặng, hi-hat dồn dập. Tạo cảm giác đồng hồ đang đếm ngược.",
+      "00:12-00:15": "Music drop → 1.5s near-silence. Chỉ còn sustain note trầm. Breathing room trước solution.",
+      "00:15-00:45": "Future Bass / Corporate Tech major key (120 BPM), synth pads ấm áp, melody uplifting dần. Energy tăng theo features.",
+      "00:45-01:00": "Cùng track nhưng build lên crescendo cuối, thêm clap/snare. Kết bằng final hit clean."
+    },
+    "color_grading": {
+      "00:00-00:12": "Tone lạnh (6500K+), desaturated 30%, shadows ám xanh teal. Contrast cao. Thể hiện digital overload, stress, áp lực.",
+      "00:12-00:15": "Transition: Fade từ cool sang neutral (5500K). Saturation tăng dần từ 30% → 50%.",
+      "00:15-00:45": "Tone ấm (4000K), saturation 70-80%, highlights vàng gold nhẹ. Skin tone đẹp. Thể hiện sự sống, hiệu quả.",
+      "00:45-01:00": "Peak saturation 90%, warm gold prominent. Skin tone glowing. Vibrant nhưng không neon."
+    },
+    "sound_design": {
+      "ambient": "00:00-00:12: Office ambient layer — quạt máy tính vo vo, keyboard xa xa, notification ting ting random. 00:15-01:00: Minimal ambient, clean — chỉ room tone nhẹ.",
+      "foley_notes": "Click chuột dồn dập (scene 1), giấy xào xạc (scene 2), tap screen satisfaction (scene 3), pop nhẹ khi task sắp xếp (scene 4), cốc café đặt nhẹ (scene 5), click kết thúc (scene 6).",
+      "music_arc": "Minor → Drop → Major → Crescendo. Nhạc đi từ anxiety (minor key, fast hi-hat) qua silence bridge sang relief (major key, warm pads) và kết bằng empowerment crescendo."
+    },
+    "visual_style": "Contrast giữa 2 thế giới: thế giới 'Before' (cluttered, cool, handheld feel, tight framing) vs thế giới 'After' (clean, warm, steady cam, breathing space). Motion graphics tối giản — chỉ dùng khi thể hiện app UI, không dùng để trang trí."
+  },
+  "storyboard": [
+    {
+      "scene_id": "S01",
+      "timeframe": "00:00 - 00:03",
+      "section": "Hook",
+      "dramatic_purpose": "Tạo identification tức thì — viewer phải thấy CHÍNH MÌNH trong 3 giây đầu. Không cần biết sản phẩm gì, chỉ cần CẢM THẤY 'đúng tôi rồi'.",
+      "emotional_beat": "frustration",
+      "visual": {
+        "camera_shot": "ECU (Extreme Close-Up) → Pull back nhẹ sang CU",
+        "shot_motivation": "ECU bàn tay vò đầu bứt tóc để viewer CẢM NHẬN stress qua body language mà không cần một từ nào giải thích. Pull back nhẹ reveal khuôn mặt mệt mỏi — từ chi tiết → cảm xúc.",
+        "description": "Một bàn tay đang lướt chuột điên cuồng, ngón tay gõ liên hồi. Màn hình máy tính phản chiếu lên mặt — đầy lịch đỏ chót, notification chồng chéo. Nhân vật vò đầu bứt tai, ánh mắt mệt mỏi.",
+        "composition": "Bàn tay đặt ở trung tâm frame, màn hình đỏ blur ở background tạo urgency. Shallow depth of field — chỉ focus bàn tay.",
+        "lighting": "Ánh sáng xanh từ màn hình chiếu lên mặt — cold, isolated. Không có nguồn sáng ấm nào.",
+        "motion_graphics": null,
+        "color_temperature": "Cool (7000K) — ánh sáng màn hình là nguồn sáng duy nhất, tạo cảm giác bị giam trong thế giới digital"
+      },
+      "audio": {
+        "voiceover": "Lại trễ deadline? [beat] Một ngày hai mươi tư giờ [beat] thực sự không đủ?",
+        "voiceover_tone": "Whisper → building. Bắt đầu gần micro, intimate, như tự hỏi chính mình. Câu cuối hơi raise pitch — từ statement sang question.",
+        "sfx": "Tiếng click chuột dồn dập (layer 1), tiếng thở dài ngao ngán (layer 2), notification 'ting' xa xa (layer 3).",
+        "music_note": "Lo-fi beat bắt đầu nhẹ, hi-hat 16th notes tạo urgency. Bass sub nhẹ.",
+        "silence_beat": false
+      },
+      "on_screen_text": {
+        "content": "QUÁ TẢI?",
+        "style": "Bold sans-serif, màu đỏ #FF4444, size lớn chiếm 40% frame width. Slight glow đỏ phía sau.",
+        "animation": "Shake effect mạnh 0.3s khi xuất hiện → hold → fade nhanh 0.2s",
+        "timing": "Xuất hiện tại 1.5s (sync với 'không đủ?'), hold 1.2s"
+      },
+      "transition_to_next": {
+        "type": "smash_cut",
+        "motivation": "Smash cut từ CU mặt → Top-down bàn làm việc. Thay đổi góc nhìn đột ngột tạo disorientation — từ 'cảm nhận stress' sang 'nhìn thấy nguyên nhân stress'."
+      }
+    },
+    {
+      "scene_id": "S02",
+      "timeframe": "00:03 - 00:12",
+      "section": "Problem",
+      "dramatic_purpose": "Agitate — không chỉ nói vấn đề, mà PHÓNG ĐẠI nó. Viewer phải cảm thấy 'Trời ơi, tôi cũng đang sống như thế này' và muốn thoát ra. Đẩy pain point lên đỉnh trước khi đưa giải pháp.",
+      "emotional_beat": "overwhelm",
+      "visual": {
+        "camera_shot": "Top-down shot (Bird's Eye) → Slow tilt down sang High Angle",
+        "shot_motivation": "Bird's eye view nhìn xuống bàn làm việc ngập ngụa — tạo cảm giác 'bị chôn vùi' từ trên. Nhân vật trông nhỏ bé giữa đống chaos. Tilt dần xuống để reveal thêm elements — stack of sticky notes, phone sáng liên tục.",
+        "description": "Bàn làm việc nhìn từ trên: giấy ghi chú (sticky notes) dán kín viền màn hình — vàng, hồng, xanh lá chồng chéo. Điện thoại bên cạnh liên tục sáng đèn, thông báo nổ từng đợt. Bàn tay nhân vật đặt lên trán, đầu cúi xuống.",
+        "composition": "Bàn làm việc chiếm toàn bộ frame. Nhân vật ở trung tâm nhưng bị bao quanh bởi giấy tờ — visual metaphor cho 'bị bao vây'. Leading lines từ sticky notes hướng về phía nhân vật.",
+        "lighting": "Overhead fluorescent tạo flat lighting — kiểu office không hồn. Ánh sáng đèn phone nháy tạo rhythm lighting nhẹ.",
+        "motion_graphics": null,
+        "color_temperature": "Cool (6500K) — fluorescent office lighting. Sticky notes là splash of color duy nhất nhưng tạo visual noise, không phải beauty."
+      },
+      "audio": {
+        "voiceover": "Họp hành, [beat] báo cáo, [beat] việc không tên... [pause] Bạn đang mất ba tiếng mỗi ngày [beat] chỉ để sắp xếp việc cần làm!",
+        "voiceover_tone": "Building urgency. Bắt đầu listing monotone (họp, báo cáo — đều đều như routine), [pause] dài trước 'ba tiếng' — rồi deliver 'ba tiếng' với weight, emphasis. Câu cuối faster, stressed.",
+        "sfx": "Layer 1: Notification 'ting ting' dồn dập, tăng tần suất. Layer 2: Giấy xào xạc nhẹ. Layer 3: Clock ticking nhẹ underneath. Tất cả build lên crescendo nhỏ cuối scene.",
+        "music_note": "Lo-fi beat tăng tempo lên 95 BPM. Thêm layer percussion. Cảm giác 'đuổi theo thời gian'.",
+        "silence_beat": false
+      },
+      "on_screen_text": {
+        "content": "Mất 3 tiếng/ngày\nchỉ để xếp lịch?",
+        "style": "Sans-serif bold, màu vàng #F4C430 trên nền tối. Font hiện đại, canh giữa. '3 tiếng' size lớn hơn 150% so với text còn lại.",
+        "animation": "Slide up từ dưới, ease-out. '3 tiếng' animate riêng — scale from 80% → 100% với slight bounce.",
+        "timing": "Xuất hiện tại 6s, hold đến 11s. '3 tiếng' emphasize tại 7s sync với voiceover."
+      },
+      "transition_to_next": {
+        "type": "match_cut",
+        "motivation": "Match cut: bàn tay đặt trên trán (stress) → bàn tay cầm điện thoại (solution). Cùng bàn tay, hai trạng thái — visual metaphor cho transformation từ bị động sang chủ động."
+      }
+    },
+    {
+      "scene_id": "S03",
+      "timeframe": "00:12 - 00:25",
+      "section": "Solution",
+      "dramatic_purpose": "Relief và revelation — sau 12 giây tension, đây là lúc GIẢI PHÓNG. Viewer phải cảm nhận 'ÀH, thế này mới đúng'. Không chỉ giới thiệu app — mà cho thấy thế giới THAY ĐỔI khi có app. Color, music, pacing tất cả shift cùng lúc.",
+      "emotional_beat": "relief",
+      "visual": {
+        "camera_shot": "Medium Shot (Trung cảnh) + Slow Dolly In",
+        "shot_motivation": "Medium shot để viewer thấy cả nhân vật VÀ điện thoại — context + action. Slow dolly in kéo viewer vào moment khám phá — tăng intimacy dần khi nhân vật bắt đầu mỉm cười. Dolly in = 'điều này quan trọng, hãy đến gần hơn'.",
+        "description": "Nhân vật ngẩng đầu lên, ánh mắt sáng. Tay cầm điện thoại, mở app. Giao diện AI tối giản hiện ra — trắng sạch, typography rõ ràng. App tự động quét calendar, sắp xếp lịch trình trong 3 giây — animation smooth, satisfying. Nhân vật hơi mỉm cười.",
+        "composition": "Nhân vật ở 1/3 trái, điện thoại + app UI ở 1/3 phải. Khoảng trống ở trên tạo 'room to breathe' — contrast với frame chật chội ở scene trước.",
+        "lighting": "Ánh sáng warm từ cửa sổ bắt đầu fill room — practical light shift từ cold → warm. Rim light nhẹ trên tóc nhân vật.",
+        "motion_graphics": "App UI mockup trên điện thoại — animation quét calendar + tự sắp xếp task. Clean, minimal, no decoration.",
+        "color_temperature": "Transitioning warm (5000K → 4500K) — thế giới literally ấm lên khi solution xuất hiện"
+      },
+      "audio": {
+        "voiceover": "[pause 1.5s] Dừng lại. [beat] Hãy để [Tên App] [pause] trợ lý AI thế hệ mới [beat] gánh vác thay bạn.",
+        "voiceover_tone": "Powerful, calm confidence. Không hét, không excited — chỉ CHẮC CHẮN. 'Dừng lại' như một command nhẹ nhàng. Pause trước tên app để tạo weight. Giọng ấm hơn scenes trước.",
+        "sfx": "1.5s near-silence đầu scene (chỉ room tone). Tiếng 'whoosh' nhẹ khi mở app. Subtle shimmer khi AI quét calendar. Chime satisfaction khi sắp xếp xong.",
+        "music_note": "1.5s near-silence → sustain note resolve từ minor sang major → Future Bass drop nhẹ, 120 BPM. Pad ấm áp, melody bắt đầu.",
+        "silence_beat": true
+      },
+      "on_screen_text": {
+        "content": "[TÊN APP] — TRỢ LÝ AI",
+        "style": "Sans-serif medium weight, màu cyan #06B6D4, glow effect nhẹ phía sau. Premium feel, không quá to — để app UI là star.",
+        "animation": "Fade in elegant 0.5s, slight tracking expansion (letter-spacing animate từ tight → normal). Glow pulse nhẹ 1 lần.",
+        "timing": "Xuất hiện tại 16s sync với voiceover nói tên app, hold đến 24s."
+      },
+      "transition_to_next": {
+        "type": "j_cut",
+        "motivation": "J-cut: âm thanh 'pop' của task tự động sắp xếp bắt đầu 0.5s trước visual chuyển sang features — tạo anticipation. Viewer nghe thấy 'cái gì đang xảy ra' trước khi thấy."
+      }
+    },
+    {
+      "scene_id": "S04",
+      "timeframe": "00:25 - 00:45",
+      "section": "Features",
+      "dramatic_purpose": "Proof of concept — không chỉ NÓI app làm được gì, mà CHO THẤY nó hoạt động. Mỗi feature = 1 micro-story: problem → 1 tap → result. Pacing nhanh hơn solution scene để tạo momentum.",
+      "emotional_beat": "empowerment",
+      "visual": {
+        "camera_shot": "Split screen → Detail Shot (CU of screen) → Medium Long Shot",
+        "shot_motivation": "Split screen cho phép so sánh before/after CÙNG LÚC (10s đầu). Detail shot vào UI cho thấy app thực sự hoạt động — không phải promise, là PROOF. Pull back ra MLS ở cuối cho thấy nhân vật thoải mái — từ product → human impact.",
+        "description": "Sub-scene A (10s): Màn hình chia đôi — trái là lịch rối bời, phải là lịch sau khi AI sắp xếp (clean, color-coded, optimal). Ngón tay chạm nút 'Tự động sắp xếp', animation smooth từ chaos → order. Sub-scene B (10s): CU màn hình hiện notification nhắc nhở thông minh: 'Đến giờ nghỉ — bạn đã làm việc 90 phút liên tục'. Nhân vật mỉm cười, ngả lưng ghế.",
+        "composition": "Split screen: trái 50% / phải 50%, line chia mỏng. Detail shot: phone chiếm 2/3 frame, finger visible. MLS: nhân vật ở center, breathing room xung quanh.",
+        "lighting": "Warm consistent (4000K). Soft key light từ cửa sổ. Fill từ app screen tạo gentle glow lên mặt.",
+        "motion_graphics": "App UI animations: calendar reorganize (left→right morph), notification slide down, progress bar, checkmark animations. All clean, Apple-style.",
+        "color_temperature": "Warm (4000K) — consistent, comfortable, productive"
+      },
+      "audio": {
+        "voiceover": "Chỉ với một chạm, [beat] AI tự phân loại việc gấp, [beat] tối ưu lịch trình, [pause] và nhắc nhở bạn thông minh [beat] để không bao giờ bị kiệt sức.",
+        "voiceover_tone": "Excited nhưng controlled — như một người bạn khoe feature cool, không phải salesman push. Pace nhanh hơn scene 3 một chút. Emphasis trên 'một chạm', 'thông minh', 'kiệt sức'.",
+        "sfx": "Pop nhẹ (bubble pop) khi mỗi task tự sắp xếp — stagger rhythm tạo satisfaction. Notification chime gentle. Subtle 'success' tone khi calendar complete.",
+        "music_note": "Future Bass maintain 120 BPM, thêm arpeggiated synth. Energy level cao nhất. Melody catchy, memorable hook.",
+        "silence_beat": false
+      },
+      "on_screen_text": {
+        "content": "• Tự động xếp lịch\n• Nhắc nhở thông minh",
+        "style": "Sans-serif regular, trắng #FFFFFF trên nền mờ (frosted glass effect). Bullet points với icon nhỏ thay vì dots. Clean, modern.",
+        "animation": "Slide up staggered — item 1 lên trước 0.3s, item 2 theo sau. Subtle parallax.",
+        "timing": "Item 1 tại 28s, item 2 tại 35s. Hold đến 43s."
+      },
+      "transition_to_next": {
+        "type": "l_cut",
+        "motivation": "L-cut: visual chuyển sang nhân vật uống café nhưng voiceover feature cuối ('kiệt sức') vẫn resonates — audio bridge tạo cause-effect: 'vì app nhắc nghỉ, nên giờ đây nhân vật thảnh thơi'."
+      }
+    },
+    {
+      "scene_id": "S05",
+      "timeframe": "00:45 - 00:55",
+      "section": "Proof",
+      "dramatic_purpose": "Social proof + emotional payoff — viewer cần thấy RESULT, không chỉ feature. Scene này là 'happy ending' — transformation hoàn tất. Nhân vật scene 1 (stress) giờ là người hoàn toàn khác (thảnh thơi). Con số 100K tạo credibility.",
+      "emotional_beat": "warmth",
+      "visual": {
+        "camera_shot": "Medium Long Shot (Trung rộng) + Gentle Dolly Out",
+        "shot_motivation": "MLS cho thấy nhân vật TOÀN BỘ trong không gian thoải mái — contrast với CU chật chội ở scene 1. Dolly out nhẹ tạo cảm giác 'pull back, appreciate the moment' — breathing room visual. Đồng hồ 5PM visible = subtle visual proof.",
+        "description": "Nhân vật ngả lưng ghế, cốc café trong tay, mỉm cười gập máy tính lại. Ánh nắng chiều golden hour qua cửa sổ. Đồng hồ treo tường chỉ 5:00 PM — hết giờ làm. Bàn làm việc gọn gàng, một cây sen đá nhỏ. Không gian thở.",
+        "composition": "Nhân vật ở 1/3 phải. Cửa sổ golden hour ở background trái — natural leading light. Đồng hồ 5PM placed ở top-right — subtle, viewer tự notice. Negative space ≥ 40% frame.",
+        "lighting": "Golden hour practical light từ cửa sổ — warm, soft, flattering. Rim light vàng trên tóc và vai. No artificial light visible.",
+        "motion_graphics": null,
+        "color_temperature": "Warm (3500K) — peak warmth, golden hour. Đây là emotional reward cho viewer."
+      },
+      "audio": {
+        "voiceover": "Làm ít hơn, [beat] hiệu quả hơn. [pause 1s] Hơn một trăm ngàn dân văn phòng [beat] đã lấy lại hai giờ thảnh thơi mỗi ngày.",
+        "voiceover_tone": "Warm, gentle, satisfied — như kết thúc một câu chuyện có hậu. Antithesis 'ít hơn / hiệu quả hơn' deliver chậm, weight equal. Pause trước social proof number để tạo gravitas. 'Hai giờ thảnh thơi' — slow, savor.",
+        "sfx": "Tiếng cốc café đặt nhẹ xuống bàn (foley). Chim hót xa xa qua cửa sổ (ambient). Không có tech sound — world is analog, peaceful.",
+        "music_note": "Nhạc soften — Future Bass transition sang acoustic elements. Piano notes ấm. Volume giảm nhẹ để VO 'hai giờ thảnh thơi' được nghe rõ trong near-quiet.",
+        "silence_beat": false
+      },
+      "on_screen_text": {
+        "content": "Lấy lại 2 giờ mỗi ngày",
+        "style": "Rounded sans-serif, màu xanh lá tươi #22C55E — color of growth, success. Medium size, soft shadow. Feels organic, not salesy.",
+        "animation": "Gentle fade in 0.5s, no bounce, no slide — calm entrance matching scene mood.",
+        "timing": "Xuất hiện tại 50s, hold đến 54s."
+      },
+      "transition_to_next": {
+        "type": "crossfade",
+        "motivation": "Crossfade mượt từ live-action sang graphic overlay — smooth shift từ emotional proof sang rational CTA. Không đột ngột, giữ warmth carry over."
+      }
+    },
+    {
+      "scene_id": "S06",
+      "timeframe": "00:55 - 01:00",
+      "section": "CTA",
+      "dramatic_purpose": "Convert emotion thành action — viewer đã CẢM THẤY transformation, giờ cho họ CON ĐƯỜNG để đạt được. CTA phải clear, urgent nhưng không aggressive — 'bước tiếp theo hiển nhiên', không phải 'mua ngay kẻo hết'.",
+      "emotional_beat": "urgency",
+      "visual": {
+        "camera_shot": "Graphic Overlay (Đồ họa phủ màn hình)",
+        "shot_motivation": "Full graphic overlay vì đây là pure CTA — không cần live-action, cần clean space cho information. Phone mockup tạo tangibility ('đây là app thật, bạn tải được'). Arrow chỉ bio link = platform-specific CTA direction.",
+        "description": "Nền gradient ấm (vàng gold → cam nhẹ). Mockup điện thoại ở center với app UI hiển thị. Nút 'Tải ngay' lớn, rõ ràng. Mũi tên động nhẹ nhàng chỉ xuống (bio link direction). Logo app ở góc trên.",
+        "composition": "Phone mockup center, chiếm 50% frame height. CTA text phía trên. Arrow phía dưới. Symmetrical, clean, no clutter.",
+        "lighting": "N/A — full graphic. Gradient warm glow tạo feeling 'sáng sủa, tích cực'.",
+        "motion_graphics": "Phone mockup slight float animation (hover 3-4px). Nút CTA pulse glow nhẹ. Arrow bounce nhẹ liên tục. Subtle particle sparkle.",
+        "color_temperature": "Warm gold — emotional callback to scene 5's golden hour, maintaining warmth through CTA"
+      },
+      "audio": {
+        "voiceover": "Tải ngay [Tên App] tại link trong bio [beat] để trải nghiệm miễn phí — hôm nay!",
+        "voiceover_tone": "Warm nhưng urgent ở cuối — 'hôm nay' deliver chắc nịch, finality. Không hét, không push — invitation, not command. Smile in voice.",
+        "sfx": "Click sound clean khi nút CTA pulse. Subtle 'ding' final khi video kết thúc.",
+        "music_note": "Final crescendo — tất cả instruments build 3s cuối → clean hit kết thúc. Không fade out — end on energy.",
+        "silence_beat": false
+      },
+      "on_screen_text": {
+        "content": "TẢI NGAY — MIỄN PHÍ",
+        "style": "Bold sans-serif, trắng trên nút đỏ #E53E3E. Nút bo tròn, shadow nhẹ. 'MIỄN PHÍ' slightly smaller, placed dưới nút chính. In hoa toàn bộ.",
+        "animation": "Nút scale from 90% → 100% với bounce overshoot. Pulse glow đỏ nhẹ 2 lần. Arrow bounce loop.",
+        "timing": "Tất cả elements xuất hiện tại 55.5s, hold đến end."
+      }
+    }
+  ],
+  "narration_script": "Lại trễ deadline? [beat] Một ngày hai mươi tư giờ [beat] thực sự không đủ? Họp hành, [beat] báo cáo, [beat] việc không tên... [pause] Bạn đang mất ba tiếng mỗi ngày [beat] chỉ để sắp xếp việc cần làm! [pause 1.5s] Dừng lại. [beat] Hãy để [Tên App] [pause] trợ lý AI thế hệ mới [beat] gánh vác thay bạn. Chỉ với một chạm, [beat] AI tự phân loại việc gấp, [beat] tối ưu lịch trình, [pause] và nhắc nhở bạn thông minh [beat] để không bao giờ bị kiệt sức. Làm ít hơn, [beat] hiệu quả hơn. [pause 1s] Hơn một trăm ngàn dân văn phòng [beat] đã lấy lại hai giờ thảnh thơi mỗi ngày. Tải ngay [Tên App] tại link trong bio [beat] để trải nghiệm miễn phí — hôm nay!",
+  "directors_notes": [
+    "Color arc là nhân vật chính thứ hai: Cool→Warm kể chuyện transformation mà không cần lời. Nếu tắt tiếng, viewer vẫn HIỂU hành trình qua màu sắc.",
+    "Scene 3 có 1.5s near-silence — đây là moment quan trọng nhất. Sau 12s chaos, silence tạo CONTRAST cực mạnh. Đừng cắt silence này dù chỉ 0.5s.",
+    "Match cut S02→S03 (bàn tay stress → bàn tay cầm phone) là visual thesis của toàn bộ video: cùng con người, hai thế giới.",
+    "Đồng hồ 5PM ở scene 5 là 'show don't tell' — không cần nói 'hết giờ làm sớm hơn', đồng hồ tự kể.",
+    "Nếu budget cho phép, quay handheld nhẹ cho scenes 1-2 (chaos feel) và steadicam cho scenes 3-5 (calm feel). Sự khác biệt stabilization = storytelling tool.",
+    "Alternative hook đã cân nhắc: mở bằng kết quả (In Medias Res — nhân vật thảnh thơi → flashback). Đã chọn PAS vì TikTok audience respond tốt hơn với pain-first hook."
+  ]
+}

@@ -1,0 +1,173 @@
+{
+  "metadata": {
+    "title": "Ra mắt sản phẩm — [Tên sản phẩm]",
+    "logline": "Sản phẩm bí ẩn cuối cùng được hé lộ, ngay lập tức chứng minh nó giải quyết vấn đề mà mọi người đã chịu đựng quá lâu.",
+    "target_audience": "Early adopters, tech enthusiasts, potential customers",
+    "duration_seconds": 45,
+    "aspect_ratio": "9:16",
+    "platform": "Instagram Reels / TikTok",
+    "style_and_tone": "Bold, confident, cinematic reveal — Apple-meets-Tesla energy",
+    "genre": "commercial",
+    "language": "vi",
+    "emotional_arc": "Curiosity → Intrigue → Reveal → Awe → Desire → Action"
+  },
+  "production_notes": {
+    "director_vision": "In Medias Res — bắt đầu từ GIỮA hành động (sản phẩm đang được dùng, kết quả đang hiển thị) rồi mới reveal sản phẩm là gì. Ngược với traditional product launch (intro → features → demo). Ở đây: result → curiosity gap → reveal → features fast. Viewer phải HỎI 'cái gì vậy?' trước khi được TRẢ LỜI.",
+    "background_music": {
+      "00:00-00:10": "Deep bass pulse, sub-frequency. Cinematic tension. Like a heartbeat of something about to awaken.",
+      "00:10-00:20": "Bass + rising synth arpeggio. Building. Anticipation. Tempo: 100→120 BPM.",
+      "00:20-00:35": "DROP — energetic electronic/future bass. 128 BPM. Peak energy. Features showcase energy.",
+      "00:35-00:45": "Music sustain → final hit. Clean ending. Punctuation mark."
+    },
+    "color_grading": {
+      "00:00-00:10": "Dark, silhouette, selective color — only product accent color visible in darkness.",
+      "00:10-00:20": "Revealing: shadows lift, more color appears. Building from dark to light.",
+      "00:20-00:35": "Full bright, vibrant, product colors dominant. Hero lighting.",
+      "00:35-00:45": "Brand colors. Clean, premium. Final impression."
+    },
+    "sound_design": {
+      "ambient": "Minimal — this is a controlled, produced piece. No environmental ambience. Pure production sound.",
+      "foley_notes": "Product interaction sounds: touch, click, swipe. Haptic feedback. Unbox sounds if applicable. Each interaction = tactile satisfaction.",
+      "music_arc": "Heartbeat → Build → Drop → Landing. Like a rocket: rumble → countdown → launch → orbit."
+    },
+    "visual_style": "Product cinematography: extreme attention to materials, light reflections, texture. Shot like a luxury item regardless of price point. Dark-to-light reveal arc. Motion graphics for UI/features — clean, minimal, Apple-style."
+  },
+  "storyboard": [
+    {
+      "scene_id": "S01",
+      "timeframe": "00:00 - 00:08",
+      "section": "In Medias Res",
+      "dramatic_purpose": "Start with the RESULT — viewer sees something amazing happening but doesn't know WHAT is causing it. Create a curiosity gap that DEMANDS to be filled. The product is present but obscured/silhouetted.",
+      "emotional_beat": "curiosity",
+      "visual": {
+        "camera_shot": "ECU detail shots, rapid montage — silhouette/partial reveals",
+        "shot_motivation": "ECU fragments of the product in use — close enough to see DETAILS but not the whole picture. Like peeking through a keyhole. Each fragment increases curiosity without satisfying it.",
+        "description": "Quick cuts (1-1.5s each): (1) Finger swipe on a glowing screen in darkness — UI responds beautifully. (2) Eyes widen in wonder, lit by product glow. (3) Data/result on screen — impressive number/visual — but WHAT product? (4) Product edge/corner visible, materials gleaming, but never full reveal.",
+        "composition": "Tight, intimate, fragmented. Never show more than 30% of the product in any single frame. Selective lighting reveals TEXTURE and QUALITY.",
+        "lighting": "Product self-illuminating in darkness. Selective rim light on edges. Materials reflect light beautifully — metal gleam, glass clarity.",
+        "motion_graphics": "Subtle UI glimpses — enough to intrigue, not enough to understand.",
+        "color_temperature": "Cool dark with warm product accent — product is literally the light source"
+      },
+      "audio": {
+        "voiceover": null,
+        "voiceover_tone": null,
+        "sfx": "Deep bass pulse (heartbeat). Subtle haptic feedback sounds. Touch screen glass tap. Whispered breath (awe). Each cut has a subtle 'whoosh'.",
+        "music_note": "Sub-bass heartbeat. Slow pulse. Something is alive, about to reveal itself.",
+        "silence_beat": false
+      },
+      "on_screen_text": {
+        "content": "Bạn chưa từng thấy gì\nnhư thế này.",
+        "style": "Thin weight, white, lowercase feel. Elegant, understated. Appears letter by letter.",
+        "animation": "Typewriter effect, character by character. Disappears at scene end.",
+        "timing": "Appears at 03s, complete by 06s."
+      },
+      "transition_to_next": {
+        "type": "whip_pan",
+        "motivation": "Whip pan creates energy burst — transition from mystery to reveal. The whip motion says 'enough teasing — HERE IT IS'."
+      }
+    },
+    {
+      "scene_id": "S02",
+      "timeframe": "00:08 - 00:18",
+      "section": "The Reveal",
+      "dramatic_purpose": "THE MOMENT — full product reveal. Everything before was foreplay; this is the climax of curiosity. Viewer finally sees what caused all that wonder. Camera work and lighting should make the product feel ICONIC.",
+      "emotional_beat": "awe",
+      "visual": {
+        "camera_shot": "Hero Shot: Slow Dolly + Orbit around product",
+        "shot_motivation": "Slow orbit/dolly treats the product like a SCULPTURE in a museum. Every angle revealed with care. This is the 'money shot' — the frame people screenshot and share.",
+        "description": "Full product reveal: beautifully lit, 360° slow orbit. Product floating/on pedestal against gradient backdrop. Materials catch light as camera moves — metal, glass, texture visible. If software: clean hero UI on device, device rotating slowly.",
+        "composition": "Product center frame, generous space. Hero lighting setup: key 45°, fill soft, rim dramatic. Background gradient (dark edges, light center — product GLOWS).",
+        "lighting": "Three-point product lighting: strong key reveals form, soft fill reduces shadows, dramatic rim separates from background. Top light for that Apple-style gleam.",
+        "motion_graphics": "Product name + category text appear. Minimal, elegant. Product specifications float briefly.",
+        "color_temperature": "Neutral-warm (5000K) — product colors TRUE, slightly enhanced. Product is the color anchor."
+      },
+      "audio": {
+        "voiceover": "Giới thiệu [beat] [Tên sản phẩm]. [pause 1.5s] Được thiết kế [beat] cho những người [beat] không chấp nhận 'đủ tốt rồi'.",
+        "voiceover_tone": "Announcement voice — confident, proud, measured. NOT hype — AUTHORITY. Like a keynote presenter at the peak moment. 'Tên sản phẩm' delivered with weight, pause after lets it sink in. Tagline with conviction.",
+        "sfx": "Reveal: cinematic BOOM/impact. Product rotation: subtle whoosh. Material catch-light: shimmer sound. Name appear: tech tone.",
+        "music_note": "Build peaks and resolves into steady groove. Rising synth arpeggio → satisfying resolve chord. The reveal has its OWN musical moment.",
+        "silence_beat": true
+      },
+      "on_screen_text": {
+        "content": "[TÊN SẢN PHẨM]",
+        "style": "Brand font, large, white. Appear with confidence — no bounce, no overshoot. Elegant scale-in. Premium.",
+        "animation": "Scale from 95% → 100%, opacity 0→1, duration 0.6s. Clean, Apple-style.",
+        "timing": "Sync with voiceover product name. Hold throughout scene."
+      },
+      "transition_to_next": {
+        "type": "morph",
+        "motivation": "Product morphs into its being-used state — seamless transition from beauty shot to functional demonstration. Form follows function."
+      }
+    },
+    {
+      "scene_id": "S03",
+      "timeframe": "00:18 - 00:35",
+      "section": "Features Blitz",
+      "dramatic_purpose": "Rapid-fire feature showcase — each feature is a micro-story (problem→solution) in 3-4 seconds. Viewer should feel 'it does THAT too?!' with each new feature. Progressive acceleration builds excitement.",
+      "emotional_beat": "desire",
+      "visual": {
+        "camera_shot": "Quick cuts: CU interaction → Result → Next feature. Dynamic camera, varied angles.",
+        "shot_motivation": "Quick cuts match the energy of discovery — each feature is a mini-revelation. Varied angles (high, low, POV, detail) keep visual interest high across 17 seconds of features.",
+        "description": "3-4 feature demos, 4-5s each: Feature 1: One-tap action → instant result (the hero feature). Feature 2: Smart suggestion appearing → user impressed. Feature 3: Cross-device sync — phone → laptop seamless. Feature 4 (optional): Integration with popular tool → 'aha' moment.",
+        "composition": "Each feature: clean UI focus, clear cause → effect visual. Text callouts minimal. Device/product always in context of USE, not isolation.",
+        "lighting": "Bright, vibrant. Product in natural use environments — desk, hand, workspace. Life-like but elevated.",
+        "motion_graphics": "UI animations within the product. Feature callout text: clean, minimal. Speed indicators, checkmarks, success animations.",
+        "color_temperature": "Warm vibrant (4500K) — product in lived-in warmth, not sterile showroom"
+      },
+      "audio": {
+        "voiceover": "Một chạm — [beat] xong. [pause] Gợi ý thông minh [beat] trước khi bạn kịp nghĩ. [pause] Đồng bộ mọi nơi [beat] trong nháy mắt.",
+        "voiceover_tone": "Fast, punchy, excited — but not breathless. Each feature gets a short, impactful line. Confidence in brevity. 'Xong.' — one word, mic-drop energy.",
+        "sfx": "Each feature: satisfying UI sound (tap, swoosh, sync chime). Quick transition whooshes between features. Haptic feedback sounds. Each sound DIFFERENT — variety in 17 seconds.",
+        "music_note": "DROP — full energy electronic/future bass. 128 BPM. This is the 'fun and games' section — music matches the excitement of discovery. Peak energy of the entire video.",
+        "silence_beat": false
+      },
+      "on_screen_text": {
+        "content": "⚡ Một chạm, xong\n🧠 Gợi ý thông minh\n🔄 Đồng bộ mọi nơi",
+        "style": "Feature callouts with emoji icons. Bold, white on subtle dark overlay. Quick, scannable.",
+        "animation": "Slam in from direction of swipe/action. Quick hold. Quick fade. Keep pace with cuts.",
+        "timing": "Each feature text appears 0.5s into its segment, holds 3s."
+      },
+      "transition_to_next": {
+        "type": "zoom_through",
+        "motivation": "Zoom through product screen into CTA dimension — from demo directly into download. No friction between 'I want this' and 'I can get this'."
+      }
+    },
+    {
+      "scene_id": "S04",
+      "timeframe": "00:35 - 00:45",
+      "section": "CTA",
+      "dramatic_purpose": "Convert desire into action. Viewer has gone from 'what is that?' → 'wow' → 'I want it'. Now: 'HERE'S HOW'. CTA must feel like the natural next step, not a sales push.",
+      "emotional_beat": "urgency",
+      "visual": {
+        "camera_shot": "Graphic overlay + Product beauty shot background",
+        "shot_motivation": "Product beauty shot faded in background maintains the emotional connection. CTA graphics in foreground provide clear action path. Beauty + Function.",
+        "description": "Background: product beauty shot (blurred slightly). Foreground: CTA card — availability info, price (if applicable), download link/QR. Arrow to bio. Launch special offer if applicable. Countdown if limited.",
+        "composition": "CTA card centered. Generous padding. Clear hierarchy: action verb → product name → where to get it. No clutter.",
+        "lighting": "N/A — graphic overlay. Product glow in background.",
+        "motion_graphics": "CTA button pulse. Arrow bounce. QR code animate in. If countdown: number flip animation.",
+        "color_temperature": "Brand colors — final brand impression"
+      },
+      "audio": {
+        "voiceover": "[Tên sản phẩm]. [beat] Có mặt ngay hôm nay. [pause] Link trong bio.",
+        "voiceover_tone": "Clean, direct, warm. Not shouting — stating. 'Có mặt ngay hôm nay' with slight urgency. 'Link trong bio' casual, platform-native.",
+        "sfx": "CTA appear: clean tech tone. Button pulse: subtle heartbeat. Final: click + whoosh ending.",
+        "music_note": "Music sustains peak → final hit aligned with product name. Clean cut ending — not fade out. Decisiveness.",
+        "silence_beat": false
+      },
+      "on_screen_text": {
+        "content": "[TÊN SẢN PHẨM]\nCó mặt ngay hôm nay\n↓ Link trong bio",
+        "style": "Product name: brand font, large. Availability: medium, clean. Arrow: animated, pointing down. CTA button style if applicable.",
+        "animation": "Staggered entrance: name first, availability second, arrow last (guiding eye downward). Button pulse glow.",
+        "timing": "Name at 36s, availability at 37.5s, arrow at 39s. Hold to end."
+      }
+    }
+  ],
+  "narration_script": "Bạn chưa từng thấy gì như thế này. Giới thiệu [beat] [Tên sản phẩm]. [pause 1.5s] Được thiết kế [beat] cho những người [beat] không chấp nhận 'đủ tốt rồi'. Một chạm — [beat] xong. [pause] Gợi ý thông minh [beat] trước khi bạn kịp nghĩ. [pause] Đồng bộ mọi nơi [beat] trong nháy mắt. [Tên sản phẩm]. [beat] Có mặt ngay hôm nay. [pause] Link trong bio.",
+  "directors_notes": [
+    "In Medias Res structure — chống lại impulse bắt đầu bằng logo hoặc product intro. 8 giây đầu viewer KHÔNG BIẾT sản phẩm gì. Đó là FEATURE, không phải bug.",
+    "Product reveal ở 00:08 là climax đầu tiên — đây là dual-climax structure: curiosity climax (reveal) + desire climax (features).",
+    "Features blitz: mỗi feature DƯới 5 giây. Nếu cần giải thích > 5s, feature đó cần video riêng.",
+    "Sound design critical: mỗi product interaction cần SFX riêng. Viewer phải NGHE thấy chất lượng. 'Sounds expensive' is real.",
+    "Color journey: Dark→Light mirrors product journey from mystery→accessibility. Product literally emerges from darkness into light."
+  ]
+}

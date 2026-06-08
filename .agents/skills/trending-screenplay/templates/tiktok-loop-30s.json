@@ -1,0 +1,276 @@
+{
+  "metadata": {
+    "title": "Bí Quyết Làm Chủ Kỹ Năng - Loop 30s",
+    "logline": "Công thức 30 ngày để học bất kỳ kỹ năng mới nào một cách khoa học và nhanh chóng nhờ phương pháp thực chiến.",
+    "target_audience": "Học sinh, sinh viên, người đi làm muốn phát triển bản thân",
+    "duration_seconds": 30,
+    "aspect_ratio": "9:16",
+    "platform": "TikTok / Shorts / Reels",
+    "style_and_tone": "Năng động, cuốn hút, dứt khoát, hiện đại",
+    "genre": "explainer",
+    "language": "vi",
+    "emotional_arc": "Curiosity → Action → Empowerment"
+  },
+  "production_notes": {
+    "director_vision": "Video nhịp độ cực nhanh, chữ to nổi bật ở chính giữa màn hình, chuyển cảnh chớp nhoáng tạo sự tập trung tối đa. Tạo vòng lặp vô hạn ở câu nói cuối cùng để người xem tự động coi lại từ đầu.",
+    "background_music": {
+      "00:00-00:30": "Synthwave beat dồn dập, tiết tấu nhanh, năng lượng cao"
+    },
+    "color_grading": {
+      "00:00-00:30": "Vibrant, high contrast, tone xanh dương và vàng neon tương phản"
+    },
+    "sound_design": {
+      "ambient": "Tiếng gió lùa nhẹ + tiếng click chuột điện tử",
+      "foley_notes": "Tiếng gõ phím cơ giòn giã, tiếng sút bóng, tiếng viết bảng trắng",
+      "music_arc": "Nhịp nhạc tăng dần tốc độ ở giây thứ 20 đến 28 rồi đột ngột quay lại nhịp cơ bản tại giây 29 để nối vòng lặp"
+    },
+    "mood_board": {
+      "color_palette": ["#0b0c10", "#1f2833", "#c5a059", "#45f3ff", "#ffffff"],
+      "reference_style": "Alex Hormozi style video",
+      "typography_style": "Montserrat Black, viết hoa toàn bộ, viền đen dày, bóng đổ vàng neon",
+      "image_style": "cinematic photorealistic, góc rộng, chuyển động nhanh",
+      "visual_density": "high"
+    }
+  },
+  "storyboard": [
+    {
+      "scene_id": "S01",
+      "timeframe": "00:00 - 00:03",
+      "section": "Hook",
+      "dramatic_purpose": "Negative Hook đánh gục sự tự mãn, giữ chân người dùng ngay lập tức.",
+      "emotional_beat": "tò mò, lo lắng",
+      "visual": {
+        "description": "Cận cảnh một bàn tay đang xé toạc một tờ giấy nhớ có ghi chữ 'Kế Hoạch'. Camera lắc nhẹ.",
+        "camera_shot": "Close-up → shaky cam",
+        "lighting": "Harsh top light"
+      },
+      "audio": {
+        "voiceover": "Chín mươi chín phần trăm mọi người thất bại khi học kỹ năng mới...",
+        "voiceover_tone": "Dứt khoát, đanh thép, nhấn mạnh từ 'thất bại'",
+        "sfx": "Tiếng xé giấy xoạch một phát rất to"
+      },
+      "on_screen_text": {
+        "content": "99% THẤT BẠI",
+        "style": "Màu đỏ viền đen, flash giật"
+      },
+      "transition_to_next": {
+        "type": "smash_cut",
+        "motivation": "Cắt mạnh sang hành động thực chiến để giải quyết vấn đề"
+      },
+      "pacing_note": {
+        "rhythm": "FAST",
+        "energy_level": 8
+      }
+    },
+    {
+      "scene_id": "S02",
+      "timeframe": "00:03 - 00:06",
+      "section": "Problem",
+      "dramatic_purpose": "Chỉ ra sai lầm cốt lõi: học lý thuyết suông quá nhiều.",
+      "emotional_beat": "thừa nhận",
+      "visual": {
+        "description": "Góc máy từ trên xuống, chồng sách cao ngất ngưởng rơi xuống bàn làm việc bụi bay tung tóe.",
+        "camera_shot": "High angle",
+        "lighting": "Ánh sáng huỳnh quang văn phòng lạnh"
+      },
+      "audio": {
+        "voiceover": "...vì họ dành quá nhiều thời gian để đọc thay vì làm.",
+        "voiceover_tone": "Trầm xuống, nhấn mạnh chữ 'đọc' và 'làm'",
+        "sfx": "Tiếng sách rơi RẦM xuống bàn"
+      },
+      "on_screen_text": {
+        "content": "ĐỌC QUÁ NHIỀU",
+        "style": "Chữ trắng viền đen"
+      },
+      "transition_to_next": {
+        "type": "whip_pan",
+        "motivation": "Chuyển nhanh sang giải pháp"
+      },
+      "pacing_note": {
+        "rhythm": "FAST",
+        "energy_level": 7
+      }
+    },
+    {
+      "scene_id": "S03",
+      "timeframe": "00:06 - 00:10",
+      "section": "Rule of 20 Hours",
+      "dramatic_purpose": "Đưa ra giải pháp khoa học: Quy tắc 20 giờ đầu tiên.",
+      "emotional_beat": "khai sáng",
+      "visual": {
+        "description": "Đồng hồ cát điện tử chạy số neon xanh lá cây đếm ngược từ 20:00:00 về 00:00:00 siêu nhanh.",
+        "camera_shot": "Macro shot",
+        "lighting": "Dark room, neon glow"
+      },
+      "audio": {
+        "voiceover": "Khoa học chứng minh, bạn chỉ cần đúng hai mươi giờ thực hành tập trung...",
+        "voiceover_tone": "Đầy năng lượng, hào hứng",
+        "sfx": "Tiếng đồng hồ tích tắc nhanh như tiếng bom hẹn giờ"
+      },
+      "on_screen_text": {
+        "content": "ĐÚNG 20 GIỜ",
+        "style": "Chữ xanh neon"
+      },
+      "transition_to_next": {
+        "type": "zoom_in_punch",
+        "motivation": "Thu hút sự chú ý vào hành động chia nhỏ mục tiêu"
+      },
+      "pacing_note": {
+        "rhythm": "FAST",
+        "energy_level": 8
+      }
+    },
+    {
+      "scene_id": "S04",
+      "timeframe": "00:10 - 00:14",
+      "section": "Action Step 1",
+      "dramatic_purpose": "Bước 1: Chia nhỏ kỹ năng cần học.",
+      "emotional_beat": "rõ ràng",
+      "visual": {
+        "description": "Một người dùng bút dạ đen gạch ba đường dứt khoát trên bảng kính, chia tách các từ khóa lớn.",
+        "camera_shot": "Medium close-up",
+        "lighting": "Studio light sáng sủa"
+      },
+      "audio": {
+        "voiceover": "Bước một: Chia nhỏ kỹ năng đó thành các phần siêu nhỏ.",
+        "voiceover_tone": "Rành mạch, như giảng giải",
+        "sfx": "Tiếng bút dạ viết trên kính kít... kít..."
+      },
+      "on_screen_text": {
+        "content": "BƯỚC 1: CHIA NHỎ",
+        "style": "Chữ vàng neon"
+      },
+      "transition_to_next": {
+        "type": "smash_cut",
+        "motivation": "Sang bước tiếp theo lập tức"
+      },
+      "pacing_note": {
+        "rhythm": "MODERATE",
+        "energy_level": 7
+      }
+    },
+    {
+      "scene_id": "S05",
+      "timeframe": "00:14 - 00:18",
+      "section": "Action Step 2",
+      "dramatic_purpose": "Bước 2: Loại bỏ mọi xao nhãng xung quanh.",
+      "emotional_beat": "quyết tâm",
+      "visual": {
+        "description": "Cận cảnh bàn tay nhấn giữ nút nguồn tắt điện thoại màn hình tối đen, ném nhẹ sang bên cạnh.",
+        "camera_shot": "Close-up",
+        "lighting": "Warm lighting"
+      },
+      "audio": {
+        "voiceover": "Bước hai: Vứt điện thoại đi và tập trung tối đa bốn mươi lăm phút mỗi ngày.",
+        "voiceover_tone": "Mạnh mẽ, thúc giục",
+        "sfx": "Tiếng điện thoại rơi bịch xuống nệm"
+      },
+      "on_screen_text": {
+        "content": "BƯỚC 2: TẬP TRUNG",
+        "style": "Chữ trắng viền đen"
+      },
+      "transition_to_next": {
+        "type": "whip_pan",
+        "motivation": "Chuyển động liên tục sang kết quả thực tế"
+      },
+      "pacing_note": {
+        "rhythm": "FAST",
+        "energy_level": 8
+      }
+    },
+    {
+      "scene_id": "S06",
+      "timeframe": "00:18 - 00:22",
+      "section": "Action Step 3",
+      "dramatic_purpose": "Bước 3: Chấp nhận sự ngớ ngẩn ban đầu để vượt qua rào cản.",
+      "emotional_beat": "kiên trì",
+      "visual": {
+        "description": "Một người đang gõ code lỗi đỏ lòm trên màn hình, nhăn mặt cười trừ rồi ấn gõ tiếp.",
+        "camera_shot": "Medium shot",
+        "lighting": "Backlight từ màn hình máy tính xanh lét"
+      },
+      "audio": {
+        "voiceover": "Bước ba: Chấp nhận mình sẽ tệ hại trong năm giờ đầu tiên.",
+        "voiceover_tone": "Hơi hài hước, đồng cảm",
+        "sfx": "Tiếng gõ phím cơ rất nhanh bỗng khựng lại nửa giây"
+      },
+      "on_screen_text": {
+        "content": "CHẤP NHẬN TỆ",
+        "style": "Chữ đỏ viền đen"
+      },
+      "transition_to_next": {
+        "type": "zoom_in_punch",
+        "motivation": "Nhấn mạnh kết quả thành công"
+      },
+      "pacing_note": {
+        "rhythm": "MODERATE",
+        "energy_level": 6
+      }
+    },
+    {
+      "scene_id": "S07",
+      "timeframe": "00:22 - 00:26",
+      "section": "Climax",
+      "dramatic_purpose": "Chứng minh sự thay đổi sau 20 giờ thực hành.",
+      "emotional_beat": "thăng hoa, tự hào",
+      "visual": {
+        "description": "Người đó đứng dậy, đập tay với đồng nghiệp, màn hình máy tính hiện chữ 'SUCCESSFUL RUN' màu xanh lá rực rỡ.",
+        "camera_shot": "Medium wide shot",
+        "lighting": "Sáng sủa, rực rỡ"
+      },
+      "audio": {
+        "voiceover": "Vượt qua cột mốc đó, bộ não sẽ tự động kết nối dữ liệu siêu tốc.",
+        "voiceover_tone": "Năng lượng cực đại, giọng vang, tự tin",
+        "sfx": "Tiếng đập tay bốp + tiếng nhạc chuông chúc mừng reo lên vang dội"
+      },
+      "on_screen_text": {
+        "content": "BỘ NÃO SIÊU TỐC",
+        "style": "Chữ vàng neon"
+      },
+      "transition_to_next": {
+        "type": "whip_pan",
+        "motivation": "Quay nhanh về camera trước để hoàn thiện câu nói tạo vòng lặp"
+      },
+      "pacing_note": {
+        "rhythm": "FAST",
+        "energy_level": 9
+      }
+    },
+    {
+      "scene_id": "S08",
+      "timeframe": "00:26 - 00:30",
+      "section": "Loop Setup",
+      "dramatic_purpose": "Đặt câu hỏi lửng kết nối lại Scene 1 để tạo vòng lặp vô tận hoàn hảo.",
+      "emotional_beat": "tò mò",
+      "visual": {
+        "description": "Góc máy quay cận mặt nhân vật chính đang mỉm cười bí hiểm, chỉ tay trực diện vào ống kính camera. Khung hình dịch chuyển nhanh sang bên trái khớp với chuyển động scene 1.",
+        "camera_shot": "Close-up",
+        "lighting": "Studio rim light ấm áp"
+      },
+      "audio": {
+        "voiceover": "Đó chính là... [pause] lý do tại sao...",
+        "voiceover_tone": "Bí mật, hạ giọng nhẹ, lửng lơ ở cuối từ 'tại sao'",
+        "sfx": "Nhạc nền giảm dần âm lượng cực nhanh để chuẩn bị loop"
+      },
+      "on_screen_text": {
+        "content": "LÝ DO TẠI SAO...",
+        "style": "Chữ trắng viền đen"
+      },
+      "transition_to_next": {
+        "type": "whip_pan",
+        "motivation": "Whip pan cực nhanh sang trái để nối lại scene 1"
+      },
+      "pacing_note": {
+        "rhythm": "FAST",
+        "energy_level": 7
+      }
+    }
+  ],
+  "narration_script": "Chín mươi chín phần trăm mọi người thất bại khi học kỹ năng mới... [pause] vì họ dành quá nhiều thời gian để đọc thay vì làm. [pause] Khoa học chứng minh, bạn chỉ cần đúng hai mươi giờ thực hành tập trung... [pause] Bước một: Chia nhỏ kỹ năng đó thành các phần siêu nhỏ. [pause] Bước hai: Vứt điện thoại đi và tập trung tối đa bốn mươi lăm phút mỗi ngày. [pause] Bước ba: Chấp nhận mình sẽ tệ hại trong năm giờ đầu tiên. [pause] Vượt qua cột mốc đó, bộ não sẽ tự động kết nối dữ liệu siêu tốc. [pause] Đó chính là... [pause] lý do tại sao...",
+  "directors_notes": [
+    "Voice: huu-bang — Giọng đọc BTV đanh thép, rõ ràng, dứt khoát, ngắt nghỉ đúng chỗ",
+    "Speech rate: 1.15x để tạo sự dồn dập, gấp gáp cuốn hút Gen Z",
+    "On-screen text phải chạy khớp từng chữ với voiceover (karaoke style) hoặc xuất hiện theo cụm từ khóa cực ngắn",
+    "Điểm nối vòng lặp nằm ở từ 'tại sao...' (S08) và từ 'Chín mươi chín...' (S01). Người xem sẽ nghe thành: 'Đó chính là lý do tại sao chín mươi chín phần trăm mọi người thất bại...'"
+  ]
+}

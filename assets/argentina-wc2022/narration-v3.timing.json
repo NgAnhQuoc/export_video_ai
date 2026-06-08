@@ -1,0 +1,154 @@
+{
+  "total_duration": 31.8,
+  "sample_rate": 24000,
+  "voice_id": "huu-bang",
+  "voice_name": "Hữu Bằng",
+  "bgm_volume": 0.35,
+  "bgm_bpm": 110,
+  "bgm_key": "major",
+  "quality": "broadcast",
+  "screenplay": "film_script/argentina-worldcup-2022.json",
+  "files": {
+    "mixed": "assets/argentina-wc2022/narration-v3.wav",
+    "voice": "assets/argentina-wc2022/narration-v3-voice.wav",
+    "bgm": "assets/argentina-wc2022/bgm.wav"
+  },
+  "sections": [
+    {
+      "index": 1,
+      "start": 0.0,
+      "duration": 1.86,
+      "text": "Rosario, nghìn chín trăm tám bảy."
+    },
+    {
+      "index": 2,
+      "start": 2.14,
+      "duration": 2.27,
+      "text": "Một cậu bé, một quả bóng, một bức tường."
+    },
+    {
+      "index": 3,
+      "start": 5.14,
+      "duration": 1.77,
+      "text": "Cả thế giới nhìn thấy thiên tài."
+    },
+    {
+      "index": 4,
+      "start": 7.39,
+      "duration": 1.53,
+      "text": "Nhưng bốn kỳ World Cup—"
+    },
+    {
+      "index": 5,
+      "start": 9.14,
+      "duration": 1.7,
+      "text": "cúp vàng vẫn chỉ trong giấc mơ."
+    },
+    {
+      "index": 6,
+      "start": 11.57,
+      "duration": 1.98,
+      "text": "Có những đêm anh ngồi lại một mình—"
+    },
+    {
+      "index": 7,
+      "start": 13.77,
+      "duration": 1.35,
+      "text": "mình đã đủ chưa."
+    },
+    {
+      "index": 8,
+      "start": 15.85,
+      "duration": 1.46,
+      "text": "Ba mươi lăm tuổi."
+    },
+    {
+      "index": 9,
+      "start": 17.59,
+      "duration": 0.82,
+      "text": "Đầu gối đau."
+    },
+    {
+      "index": 10,
+      "start": 18.89,
+      "duration": 0.98,
+      "text": "Cái đầu—"
+    },
+    {
+      "index": 11,
+      "start": 20.09,
+      "duration": 1.06,
+      "text": "vẫn mơ."
+    },
+    {
+      "index": 12,
+      "start": 21.63,
+      "duration": 1.12,
+      "text": "Chung kết."
+    },
+    {
+      "index": 13,
+      "start": 23.03,
+      "duration": 1.44,
+      "text": "Dẫn hai không."
+    },
+    {
+      "index": 14,
+      "start": 24.95,
+      "duration": 1.29,
+      "text": "Chín mươi bảy giây—"
+    },
+    {
+      "index": 15,
+      "start": 26.46,
+      "duration": 1.31,
+      "text": "Mbépé gỡ hòa."
+    },
+    {
+      "index": 16,
+      "start": 28.05,
+      "duration": 1.41,
+      "text": "Giấc mơ đang vỡ."
+    },
+    {
+      "index": 17,
+      "start": 30.69,
+      "duration": 1.07,
+      "text": "Và đêm đó—"
+    },
+    {
+      "index": 18,
+      "start": 31.98,
+      "duration": 1.64,
+      "text": "cả giấc mơ chạm vào tay anh."
+    },
+    {
+      "index": 19,
+      "start": 34.35,
+      "duration": 1.53,
+      "text": "Đứa trẻ ở Rosario—"
+    },
+    {
+      "index": 20,
+      "start": 36.1,
+      "duration": 1.58,
+      "text": "vẫn đá bóng vào tường."
+    },
+    {
+      "index": 21,
+      "start": 38.17,
+      "duration": 1.34,
+      "text": "Bức tường bây giờ—"
+    },
+    {
+      "index": 22,
+      "start": 39.73,
+      "duration": 1.35,
+      "text": "là cả thế giới."
+    }
+  ],
+  "hyperframes_hint": {
+    "next_step": "npx hyperframes transcribe assets/argentina-wc2022/narration-v3-voice.wav --model small --language vi",
+    "audio_tag": "<audio id=\"narration\" src=\"assets/argentina-wc2022/narration-v3.wav\" data-start=\"0\" data-track-index=\"0\" data-volume=\"1\"></audio>"
+  }
+}

@@ -1,0 +1,166 @@
+{
+  "total_duration": 112.44,
+  "sample_rate": 24000,
+  "voice_id": "huu-bang",
+  "voice_name": "Hữu Bằng",
+  "bgm_volume": 0.4,
+  "bgm_bpm": 100,
+  "bgm_key": "major",
+  "quality": "broadcast",
+  "screenplay": "film_script/neymar-jr-life.json",
+  "files": {
+    "mixed": "assets/neymar-jr-life/voice.wav",
+    "voice": "assets/neymar-jr-life/voice-voice.wav",
+    "bgm": "assets/neymar-jr-life/bgm.wav"
+  },
+  "sections": [
+    {
+      "index": 1,
+      "start": 0.0,
+      "duration": 1.46,
+      "text": "Họ gọi anh là thiên tài."
+    },
+    {
+      "index": 2,
+      "start": 1.74,
+      "duration": 1.4,
+      "text": "Là nghệ sĩ của sân cỏ."
+    },
+    {
+      "index": 3,
+      "start": 3.41,
+      "duration": 12.27,
+      "text": "Nhưng trước ánh hào quang ấy, mấy ai biết được, cậu bé Neymar đã lớn lên trong một gia đình nghèo ở ngoại ô thành phố Sao Paulo, chơi bóng đôi chân trần trên những con ngõ đất đỏ."
+    },
+    {
+      "index": 4,
+      "start": 15.97,
+      "duration": 4.33,
+      "text": "Cha anh, một cựu cầu thủ, đã nhìn thấy ngọn lửa trong đôi chân ấy."
+    },
+    {
+      "index": 5,
+      "start": 21.03,
+      "duration": 3.93,
+      "text": "Mười bảy tuổi, Neymar tỏa sáng rực rỡ trong màu áo Santos."
+    },
+    {
+      "index": 6,
+      "start": 25.23,
+      "duration": 10.0,
+      "text": "Và rồi năm hai không mười ba, cả thế giới nín thở khi anh đặt chân đến xứ Catalonia, sát cánh cùng Messi và Suarez tạo thành bộ ba huyền thoại."
+    },
+    {
+      "index": 7,
+      "start": 35.51,
+      "duration": 3.35,
+      "text": "Cúp C1 châu Âu, La Liga, tất cả nằm trong tay."
+    },
+    {
+      "index": 8,
+      "start": 39.15,
+      "duration": 2.42,
+      "text": "Neymar đã chạm đến đỉnh cao của sự nghiệp."
+    },
+    {
+      "index": 9,
+      "start": 42.3,
+      "duration": 1.78,
+      "text": "Nhưng số phận đã thử thách anh."
+    },
+    {
+      "index": 10,
+      "start": 44.36,
+      "duration": 6.76,
+      "text": "Cúp thế giới hai không mười bốn ngay trên chính quê nhà, một cú va chạm gãy xương sống đã cướp đi tất cả."
+    },
+    {
+      "index": 11,
+      "start": 51.4,
+      "duration": 2.96,
+      "text": "Giấc mơ vỡ tan trước mắt hàng triệu người Brazil."
+    },
+    {
+      "index": 12,
+      "start": 55.09,
+      "duration": 5.46,
+      "text": "Kết thúc mùa giải trong đau đớn, Neymar rời Tây Ban Nha để đến với thủ đô nước Pháp."
+    },
+    {
+      "index": 13,
+      "start": 60.83,
+      "duration": 3.22,
+      "text": "Những năm tháng đỉnh cao nhưng cũng đầy cô đơn."
+    },
+    {
+      "index": 14,
+      "start": 64.33,
+      "duration": 4.97,
+      "text": "Anh đắm chìm vào những buổi tiệc thâu đêm, và chấn thương cứ chồng chấn thương."
+    },
+    {
+      "index": 15,
+      "start": 69.58,
+      "duration": 1.53,
+      "text": "Người hâm mộ bắt đầu hoài nghi."
+    },
+    {
+      "index": 16,
+      "start": 71.39,
+      "duration": 2.12,
+      "text": "Một ngôi sao bắt đầu bị lãng quên."
+    },
+    {
+      "index": 17,
+      "start": 74.24,
+      "duration": 2.94,
+      "text": "Nhưng ánh sáng của thiên tài không bao giờ tắt."
+    },
+    {
+      "index": 18,
+      "start": 77.46,
+      "duration": 3.54,
+      "text": "Mỗi lần ngã, Neymar lại đứng dậy, lại bước ra ánh sáng."
+    },
+    {
+      "index": 19,
+      "start": 81.28,
+      "duration": 7.22,
+      "text": "Huy chương vàng thế vận hội, vua phá lưới đội tuyển quốc gia, những kỷ lục mà không ai có thể xóa nhòa."
+    },
+    {
+      "index": 20,
+      "start": 89.22,
+      "duration": 1.9,
+      "text": "Neymar không chỉ là một cầu thủ."
+    },
+    {
+      "index": 21,
+      "start": 91.4,
+      "duration": 8.87,
+      "text": "Anh là minh chứng sống rằng điệu nhảy của vũ công samba trên sân cỏ sẽ không bao giờ dừng lại, dù số phận có nghiệt ngã đến đâu."
+    },
+    {
+      "index": 22,
+      "start": 100.55,
+      "duration": 2.16,
+      "text": "Câu chuyện của Neymar chưa kết thúc."
+    },
+    {
+      "index": 23,
+      "start": 102.99,
+      "duration": 2.42,
+      "text": "Và có lẽ, nó sẽ không bao giờ kết thúc."
+    },
+    {
+      "index": 24,
+      "start": 106.15,
+      "duration": 6.01,
+      "text": "Nhấn theo dõi ngay để không bỏ lỡ những câu chuyện truyền cảm hứng nhất trong thế giới bóng đá."
+    }
+  ],
+  "hyperframes_hint": {
+    "next_step": "npx hyperframes transcribe assets/neymar-jr-life/voice-voice.wav --model small --language vi",
+    "audio_tag": "<audio id=\"narration\" src=\"assets/neymar-jr-life/voice.wav\" data-start=\"0\" data-track-index=\"0\" data-volume=\"1\"></audio>"
+  }
+}

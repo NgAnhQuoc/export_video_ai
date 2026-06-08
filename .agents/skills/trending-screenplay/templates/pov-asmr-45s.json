@@ -1,0 +1,214 @@
+{
+  "metadata": {
+    "title": "Góc Làm Việc Siêu Tập Trung - POV ASMR 45s",
+    "logline": "Trải nghiệm không gian làm việc lý tưởng buổi đêm, cách thiết lập sự tập trung tuyệt đối để nhân 3 năng suất cùng trợ lý AI.",
+    "target_audience": "Lập trình viên, designer, người làm việc tự do, người hay mất tập trung",
+    "duration_seconds": 45,
+    "aspect_ratio": "9:16",
+    "platform": "TikTok / Reels / YouTube Shorts",
+    "style_and_tone": "Thư giãn, ấm cúng, trực giác, âm thanh sống động (ASMR)",
+    "genre": "narrative",
+    "language": "vi",
+    "emotional_arc": "Stress → Calming → Focused → Accomplished"
+  },
+  "production_notes": {
+    "director_vision": "Góc nhìn thứ nhất (POV) hoàn toàn. Máy quay mô phỏng đôi mắt của người xem. Âm thanh môi trường và tiếng động cơ học (bàn phím, nhấp chuột, tiếng rót nước) là nhân vật chính. Giọng đọc nhẹ nhàng, trầm ấm như tiếng thì thầm bên tai.",
+    "background_music": {
+      "00:00-00:45": "Lofi Chill beat rất nhỏ, âm trầm sâu lắng, làm nền cho ASMR"
+    },
+    "color_grading": {
+      "00:00-00:45": "Warm & cozy, desaturated shadows, cam ấm phối với ánh sáng xanh bàn phím"
+    },
+    "sound_design": {
+      "ambient": "Tiếng mưa rơi nhẹ bên ngoài cửa sổ + tiếng quạt tản nhiệt máy tính chạy rì rầm",
+      "foley_notes": "Tiếng bật công tắc đèn bàn, tiếng lạch cạch của phím cơ, tiếng rót nước vào cốc sứ, tiếng hớp trà nóng",
+      "music_arc": "Nhạc lofi đều đặn, không dồn dập, duy trì trạng thái sóng não alpha tập trung sâu"
+    },
+    "mood_board": {
+      "color_palette": ["#0d0b09", "#1e1a17", "#ff9800", "#3a86c8", "#ece5dd"],
+      "reference_style": "ASMR study with me / Aesthetic desk setup videos",
+      "typography_style": "Soft serif, viết thường, cỡ chữ vừa phải ở góc dưới màn hình",
+      "image_style": "cinematic photorealistic, độ sâu trường ảnh mỏng (shallow depth of field), macro shots",
+      "visual_density": "clean, aesthetic"
+    }
+  },
+  "storyboard": [
+    {
+      "scene_id": "S01",
+      "timeframe": "00:00 - 00:05",
+      "section": "Hook & Entry",
+      "dramatic_purpose": "Đặt người xem vào bối cảnh buổi đêm tĩnh lặng bằng xúc cảm âm thanh.",
+      "emotional_beat": "mệt mỏi, muốn bình yên",
+      "visual": {
+        "description": "POV tay bật công tắc đèn bàn gỗ. Ánh sáng vàng ấm bừng lên, chiếu sáng góc bàn làm việc tối tăm.",
+        "camera_shot": "POV extreme close-up",
+        "lighting": "Darkness to warm spotlight"
+      },
+      "audio": {
+        "voiceover": "Đeo tai nghe vào đi. [pause] Đêm nay, chúng ta cùng tập trung nhé.",
+        "voiceover_tone": "Thì thầm, gần mic, cực kỳ ấm áp và chậm rãi",
+        "sfx": "Tiếng tạch cơ học khi bật công tắc đèn bàn"
+      },
+      "on_screen_text": {
+        "content": "Đeo tai nghe vào...",
+        "style": "Italic, mờ ảo hiện dần"
+      },
+      "transition_to_next": {
+        "type": "dissolve",
+        "motivation": "Chuyển tiếp mượt mà như nhắm mắt mở mắt"
+      },
+      "pacing_note": {
+        "rhythm": "SLOW",
+        "energy_level": 3
+      }
+    },
+    {
+      "scene_id": "S02",
+      "timeframe": "00:05 - 00:12",
+      "section": "Preparation",
+      "dramatic_purpose": "Nghi thức khởi động làm việc (rót nước/pha trà).",
+      "emotional_beat": "thư giãn",
+      "visual": {
+        "description": "POV đôi tay đang rót trà nóng từ bình thủy tinh vào chiếc cốc sứ màu trắng. Khói bốc lên mờ màng.",
+        "camera_shot": "POV close-up",
+        "lighting": "Backlit, làm nổi rõ làn khói ấm"
+      },
+      "audio": {
+        "voiceover": "Để ra được kết quả tốt nhất, hãy bắt đầu bằng một ly nước ấm... [pause] và một không gian không tiếng ồn.",
+        "voiceover_tone": "Chậm rãi, nhịp nhàng",
+        "sfx": "Tiếng rót nước róc rách vào cốc sứ vang rõ tiếng vang"
+      },
+      "on_screen_text": {
+        "content": "Bắt đầu với một ly nước ấm.",
+        "style": "Màu trắng ngà nhạt"
+      },
+      "transition_to_next": {
+        "type": "smash_cut",
+        "motivation": "Cắt sang thao tác bật máy tính"
+      },
+      "pacing_note": {
+        "rhythm": "SLOW",
+        "energy_level": 2
+      }
+    },
+    {
+      "scene_id": "S03",
+      "timeframe": "00:12 - 00:20",
+      "section": "The Setup",
+      "dramatic_purpose": "Bật môi trường code/làm việc trên máy tính.",
+      "emotional_beat": "sẵn sàng",
+      "visual": {
+        "description": "POV ngón tay gõ phím cơ mở IDE lên, giao diện nền tối hiện ra với dòng code sạch sẽ.",
+        "camera_shot": "POV extreme close-up",
+        "lighting": "Ánh sáng hắt từ màn hình máy tính lên ngón tay"
+      },
+      "audio": {
+        "voiceover": "Tắt hết thông báo mạng xã hội. [pause] Chỉ còn bạn, [beat] và dòng code này.",
+        "voiceover_tone": "Thì thầm, chắc chắn, tập trung",
+        "sfx": "Tiếng gõ bàn phím cơ gõ tanh tách giòn giã"
+      },
+      "on_screen_text": {
+        "content": "Tắt hết thông báo.",
+        "style": "Màu trắng ngà nhạt"
+      },
+      "transition_to_next": {
+        "type": "whip_pan",
+        "motivation": "Chuyển nhanh sang tương tác với AI"
+      },
+      "pacing_note": {
+        "rhythm": "MODERATE",
+        "energy_level": 4
+      }
+    },
+    {
+      "scene_id": "S04",
+      "timeframe": "00:20 - 00:30",
+      "section": "The Collaboration",
+      "dramatic_purpose": "Trợ lý AI xuất hiện gõ giải pháp siêu tốc giúp tiết kiệm thời gian.",
+      "emotional_beat": "thích thú, nhẹ nhõm",
+      "visual": {
+        "description": "POV màn hình máy tính: Một prompt ngắn được gửi đi, ngay lập tức code tự động tự sinh ra với tốc độ chóng mặt.",
+        "camera_shot": "POV macro shot màn hình",
+        "lighting": "High contrast màn hình code tối"
+      },
+      "audio": {
+        "voiceover": "Đưa bài toán khó nhất cho AI. [pause] Nhìn cách nó tự động phân tích và giải quyết trong vài giây.",
+        "voiceover_tone": "Hơi hào hứng nhẹ nhưng vẫn thì thầm",
+        "sfx": "Tiếng sột soạt lướt chuột + tiếng gõ phím tự động ào ạt"
+      },
+      "on_screen_text": {
+        "content": "Nhìn cách AI giải quyết.",
+        "style": "Chữ xanh lam sáng"
+      },
+      "transition_to_next": {
+        "type": "dissolve",
+        "motivation": "Thời gian trôi nhanh qua quá trình hoàn thiện"
+      },
+      "pacing_note": {
+        "rhythm": "FAST",
+        "energy_level": 5
+      }
+    },
+    {
+      "scene_id": "S05",
+      "timeframe": "00:30 - 00:38",
+      "section": "Deep Flow State",
+      "dramatic_purpose": "Đạt trạng thái làm việc sâu (Deep Work).",
+      "emotional_beat": "tập trung sâu",
+      "visual": {
+        "description": "POV tay nhấp ngụm trà ấm, mắt nhìn ra cửa sổ mưa rơi mờ ảo rồi quay lại màn hình gõ tiếp dòng code cuối.",
+        "camera_shot": "POV wide angle bao quát góc bàn",
+        "lighting": "Ánh sáng dịu nhẹ"
+      },
+      "audio": {
+        "voiceover": "Không còn áp lực từ deadline. [pause] Bạn đang kiểm soát hoàn toàn thời gian của chính mình.",
+        "voiceover_tone": "Êm dịu, tự tin, thảnh thơi",
+        "sfx": "Tiếng ngụm nước ấm + tiếng mưa rơi rào nhẹ ngoài cửa sổ"
+      },
+      "on_screen_text": {
+        "content": "Kiểm soát thời gian của bạn.",
+        "style": "Màu trắng ngà nhạt"
+      },
+      "transition_to_next": {
+        "type": "fade_to_black",
+        "motivation": "Màn hình tắt dần tạo cảm giác hoàn thành"
+      },
+      "pacing_note": {
+        "rhythm": "SLOW",
+        "energy_level": 3
+      }
+    },
+    {
+      "scene_id": "S06",
+      "timeframe": "00:38 - 00:45",
+      "section": "Outro & Call to Action",
+      "dramatic_purpose": "Hoàn thành và tận hưởng cảm giác thỏa mãn.",
+      "emotional_beat": "thỏa mãn trọn vẹn",
+      "visual": {
+        "description": "Nền đen. Một dòng chữ trắng hiện lên mượt mà chính giữa kèm nút follow nhẹ nhàng.",
+        "camera_shot": "Static",
+        "lighting": "Không"
+      },
+      "audio": {
+        "voiceover": "Xong rồi đấy. [pause] Đi ngủ thôi. [pause] Theo dõi tôi để cùng làm việc mỗi ngày nhé.",
+        "voiceover_tone": "Thì thầm nhẹ nhất có thể, như lời chúc ngủ ngon",
+        "sfx": "Tiếng gập nắp laptop cạch nhẹ nhàng vang vọng"
+      },
+      "on_screen_text": {
+        "content": "Làm việc thông minh hơn.\nChúc ngủ ngon.",
+        "style": "Elegant serif, màu trắng ấm"
+      },
+      "transition_to_next": null,
+      "pacing_note": {
+        "rhythm": "VERY_SLOW",
+        "energy_level": 1
+      }
+    }
+  ],
+  "narration_script": "Đeo tai nghe vào đi. [pause] Đêm nay, chúng ta cùng tập trung nhé. [pause] Để ra được kết quả tốt nhất, hãy bắt đầu bằng một ly nước ấm... [pause] và một không gian không tiếng ồn. [pause] Tắt hết thông báo mạng xã hội. [pause] Chỉ còn bạn, [beat] và dòng code này. [pause] Đưa bài toán khó nhất cho AI. [pause] Nhìn cách nó tự động phân tích và giải quyết trong vài giây. [pause] Không còn áp lực từ deadline. [pause] Bạn đang kiểm soát hoàn toàn thời gian của chính mình. [pause] Xong rồi đấy. [pause] Đi ngủ thôi. [pause] Theo dõi tôi để cùng làm việc mỗi ngày nhé.",
+  "directors_notes": [
+    "Voice: ngoc-huyen (hoặc voice nữ nhẹ) hoặc huu-bang đọc thì thầm. Sử dụng kỹ thuật đọc sát mic (Proximity Effect) để tạo chiều sâu.",
+    "Speech rate: 0.95x — đọc chậm rãi, thư giãn, có khoảng lặng rõ ràng để người xem cảm nhận được âm thanh ASMR nền.",
+    "Âm lượng nhạc nền: Thiết lập ở mức cực nhỏ (khoảng -20dB) so với giọng đọc và tiếng động SFX (để ở mức 0dB) để tôn vinh chất lượng ASMR."
+  ]
+}

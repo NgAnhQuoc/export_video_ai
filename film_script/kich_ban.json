@@ -1,0 +1,118 @@
+{
+    "metadata": {
+        "title": "Giới thiệu ứng dụng quản lý thời gian bằng AI",
+        "target_audience": "Dân văn phòng, người bận rộn",
+        "duration_seconds": 60,
+        "aspect_ratio": "9:16",
+        "platform": "TikTok / Shorts",
+        "style_and_tone": "Năng động, hiện đại, giải quyết vấn đề trực diện"
+    },
+    "production_notes": {
+        "background_music": {
+            "00:00-00:12": "Lo-fi Hip Hop tiết tấu nhanh, âm thanh hơi dồn dập, căng thẳng.",
+            "00:12-01:00": "Corporate Tech / Future Bass năng động, tươi sáng, tràn đầy năng lượng."
+        },
+        "color_grading": {
+            "00:00-00:12": "Tone lạnh, ám xanh tối hoặc xám (thể hiện sự mệt mỏi, áp lực).",
+            "00:12-01:00": "Tone sáng, ấm áp, độ bão hòa cao (thể hiện sự nhẹ nhõm, hiệu quả)."
+        }
+    },
+    "storyboard": [
+        {
+            "timeframe": "00:00 - 00:03",
+            "section": "Hook",
+            "visual": {
+                "camera_shot": "Close-up (Cận cảnh)",
+                "description": "Một bàn tay đang lướt chuột điên cuồng, màn hình máy tính đầy lịch đỏ chót. Nhân vật chính vò đầu bứt tai mệt mỏi."
+            },
+            "audio": {
+                "voiceover": "Lại trễ deadline? Một ngày 24 giờ thực sự không đủ?",
+                "sfx": "Tiếng click chuột dồn dập, tiếng thở dài ngao ngán."
+            },
+            "on_screen_text": {
+                "content": "QUÁ TẢI DEADLINE?",
+                "style": "Chữ to, màu đỏ, hiệu ứng giật rung mạnh (Shake effect)"
+            }
+        },
+        {
+            "timeframe": "00:03 - 00:12",
+            "section": "Problem",
+            "visual": {
+                "camera_shot": "Top-down shot (Góc quay từ trên xuống)",
+                "description": "Nhân vật nhìn đống giấy ghi chú (Sticker) dán kín màn hình, điện thoại bên cạnh liên tục sáng đèn nổ thông báo."
+            },
+            "audio": {
+                "voiceover": "Họp hành, báo cáo, việc không tên... Bạn đang mất 3 tiếng mỗi ngày chỉ để sắp xếp việc cần làm!",
+                "sfx": "Tiếng 'Ting ting' thông báo tin nhắn điện thoại dồn dập."
+            },
+            "on_screen_text": {
+                "content": "Mất 3 tiếng/ngày chỉ để xếp lịch?",
+                "style": "Chữ màu vàng, font hiện đại, canh giữa màn hình"
+            }
+        },
+        {
+            "timeframe": "00:12 - 00:25",
+            "section": "Solution",
+            "visual": {
+                "camera_shot": "Medium shot (Góc quay trung cảnh)",
+                "description": "Nhân vật bấm mở một ứng dụng trên điện thoại. Giao diện app AI cực kỳ tối giản hiện ra, tự động quét và tự xếp lịch thông minh chỉ trong 3 giây."
+            },
+            "audio": {
+                "voiceover": "Dừng lại đi! Hãy để [Tên App] - Trợ lý AI thế hệ mới gánh vác thay bạn.",
+                "sfx": "Tiếng hiệu ứng 'Wow' nhẹ nhàng, nhạc nền chuyển tông vui tươi."
+            },
+            "on_screen_text": {
+                "content": "[TÊN APP] - TRỢ LÝ AI",
+                "style": "Chữ màu xanh công nghệ (Cyan), hiệu ứng phát sáng (Glow effect)"
+            }
+        },
+        {
+            "timeframe": "00:25 - 00:45",
+            "section": "Features",
+            "visual": {
+                "camera_shot": "Split screen / Detail shot (Màn hình chia đôi hoặc quay chi tiết)",
+                "description": "Cảnh 1: Ngón tay chạm nút 'Tự động sắp xếp', lịch làm việc tự tối ưu trực quan. Cảnh 2: Màn hình hiện thông báo nhắc nhở thông minh: 'Đến giờ nghỉ ngơi'."
+            },
+            "audio": {
+                "voiceover": "Chỉ với 1 chạm, AI sẽ tự động phân loại việc gấp, tối ưu lịch trình và nhắc nhở bạn thông minh để không bao giờ bị kiệt sức.",
+                "sfx": "Tiếng 'Pop' nhẹ khi các task tự động sắp xếp."
+            },
+            "on_screen_text": {
+                "content": "• Tự động xếp lịch trực quan\n• Nhắc nhở thông minh",
+                "style": "Dạng danh sách (Bullet points) trượt từ dưới lên, chữ trắng nền mờ"
+            }
+        },
+        {
+            "timeframe": "00:45 - 00:55",
+            "section": "Proof / Benefit",
+            "visual": {
+                "camera_shot": "Medium long shot (Góc trung rộng)",
+                "description": "Cảnh nhân vật thảnh thơi uống cà phê, mỉm cười gập máy tính lại. Đồng hồ treo tường sau lưng chỉ mới 5 giờ chiều (hết giờ làm)."
+            },
+            "audio": {
+                "voiceover": "Làm việc ít hơn, hiệu quả cao hơn. Hơn 100.000 dân văn phòng đã lấy lại 2 giờ thảnh thơi mỗi ngày.",
+                "sfx": "Tiếng nhạc nền lên cao trào vui vẻ."
+            },
+            "on_screen_text": {
+                "content": "Lấy lại 2 giờ thảnh thơi mỗi ngày!",
+                "style": "Chữ màu xanh lá cây, font bo tròn mềm mại"
+            }
+        },
+        {
+            "timeframe": "00:55 - 01:00",
+            "section": "CTA (Call to Action)",
+            "visual": {
+                "camera_shot": "Graphic overlay (Đồ họa phủ màn hình)",
+                "description": "Hiệu ứng đồ họa hiện mockup điện thoại có nút 'Tải ngay', kèm mũi tên động chỉ xuống vị trí link trong phần tiểu sử (bio)."
+            },
+            "audio": {
+                "voiceover": "Tải ngay [Tên App] tại link trong bio để trải nghiệm miễn phí hôm nay!",
+                "sfx": "Tiếng 'Click' kết thúc video."
+            },
+            "on_screen_text": {
+                "content": "TẢI NGAY TRÊN APP STORE & CH PLAY",
+                "style": "Nút bấm giả lập màu đỏ nhấp nháy, chữ in hoa đậm"
+            }
+        }
+    ]
+}

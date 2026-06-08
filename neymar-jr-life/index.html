@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Neymar Jr — Thiên Tài Bị Số Phận Thử Thách</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;900&family=Montserrat:wght@700;900&display=swap" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/gsap.min.js"></script>
+  <style>
+    * { margin:0; padding:0; box-sizing:border-box; }
+    .sc { position:absolute; top:0; left:0; width:100%; height:100%; visibility:hidden; opacity:0; overflow:hidden; }
+    .sc-bg { position:absolute; top:0; left:0; width:100%; height:100%; object-fit:cover; will-change:transform; }
+    #sc01 { visibility:visible; opacity:1; }
+    .sc::after { content:''; position:absolute; top:0; left:0; width:100%; height:100%; background:radial-gradient(ellipse at center, transparent 50%, rgba(0,0,0,0.4) 100%); pointer-events:none; z-index:2; }
+    .scene-text {
+      position:absolute; bottom:27%; left:7%; right:15%; text-align:center;
+      font-family:'Montserrat',sans-serif; font-weight:900; color:#f5c542;
+      text-shadow: 0 2px 12px rgba(0,0,0,0.8), 0 0 30px rgba(245,197,66,0.25);
+      letter-spacing:3px; z-index:10; opacity:0;
+    }
+    #captions { position:absolute; top:55%; left:5%; right:12%; max-height:20%; text-align:center; pointer-events:none; z-index:50; }
+  </style>
+</head>
+<body>
+    <div id="root" data-composition-id="neymar-jr-life"
+      data-width="1080" data-height="1920" data-start="0" data-duration="124">
+
+      <audio id="narration" src="assets/neymar-jr-life/narration-loop.wav"
+        data-start="0" data-track-index="0" data-volume="1"></audio>
+      <div id="captions" class="clip" data-start="0" data-duration="113"
+        data-track-index="1" data-captions="assets/neymar-jr-life/transcript.json"
+        data-captions-style="minimal"></div>
+
+      <!-- S01: Hook (0→5s) -->
+      <div id="sc01" class="sc" style="z-index:11">
+        <img class="sc-bg" id="bg01" src="assets/neymar-jr-life/sc01.png" data-layout-ignore>
+        <div class="scene-text" id="text01" style="font-size:48px">THIÊN TÀI SÂN CỎ</div>
+      </div>
+      <!-- S02: Origin (5→17s) -->
+      <div id="sc02" class="sc" style="z-index:12">
+        <img class="sc-bg" id="bg02" src="assets/neymar-jr-life/sc02.png" data-layout-ignore>
+      </div>
+      <!-- S03: Santos (17→25s) -->
+      <div id="sc03" class="sc" style="z-index:13">
+        <img class="sc-bg" id="bg03" src="assets/neymar-jr-life/sc03.png" data-layout-ignore>
+        <div class="scene-text" id="text03" style="font-size:42px;color:#fff">SANTOS FC</div>
+      </div>
+      <!-- S04: Barcelona (25→37s) -->
+      <div id="sc04" class="sc" style="z-index:14">
+        <img class="sc-bg" id="bg04" src="assets/neymar-jr-life/sc04.png" data-layout-ignore>
+        <div class="scene-text" id="text04" style="font-size:56px;color:#fff;text-shadow:0 2px 12px rgba(0,0,0,0.8),0 0 30px rgba(255,255,255,0.2)">BARCELONA</div>
+      </div>
+      <!-- S05: Peak (37→45s) -->
+      <div id="sc05" class="sc" style="z-index:15">
+        <img class="sc-bg" id="bg05" src="assets/neymar-jr-life/sc05.png" data-layout-ignore>
+        <div class="scene-text" id="text05" style="font-size:42px">CÚP C1 CHÂU ÂU</div>
+      </div>
+      <!-- S06: Injury (45→57s) -->
+      <div id="sc06" class="sc" style="z-index:16">
+        <img class="sc-bg" id="bg06" src="assets/neymar-jr-life/sc06.png" data-layout-ignore>
+        <div class="scene-text" id="text06" style="font-size:44px;color:#e74c3c;text-shadow:0 2px 12px rgba(0,0,0,0.8),0 0 20px rgba(231,76,60,0.3)">CÚP THẾ GIỚI 2014</div>
+      </div>
+      <!-- S07: PSG (57→67s) -->
+      <div id="sc07" class="sc" style="z-index:17">
+        <img class="sc-bg" id="bg07" src="assets/neymar-jr-life/sc07.png" data-layout-ignore>
+        <div class="scene-text" id="text07" style="font-size:48px;color:rgba(255,255,255,0.7)">PARIS</div>
+      </div>
+      <!-- S08: Decline (67→77s) -->
+      <div id="sc08" class="sc" style="z-index:18">
+        <img class="sc-bg" id="bg08" src="assets/neymar-jr-life/sc08.png" data-layout-ignore>
+      </div>
+      <!-- S09: Comeback (77→86s) -->
+      <div id="sc09" class="sc" style="z-index:19">
+        <img class="sc-bg" id="bg09" src="assets/neymar-jr-life/sc09.png" data-layout-ignore>
+        <div class="scene-text" id="text09" style="font-size:48px">ĐỨNG DẬY</div>
+      </div>
+      <!-- S10: Legacy (86→95s) -->
+      <div id="sc10" class="sc" style="z-index:20">
+        <img class="sc-bg" id="bg10" src="assets/neymar-jr-life/sc10.png" data-layout-ignore>
+        <div class="scene-text" id="text10" style="font-size:42px">THẾ VẬN HỘI</div>
+      </div>
+      <!-- S11: Resolution (95→106s) -->
+      <div id="sc11" class="sc" style="z-index:21">
+        <img class="sc-bg" id="bg11" src="assets/neymar-jr-life/sc11.png" data-layout-ignore>
+        <div class="scene-text" id="text11" style="font-size:44px;color:#fff;text-shadow:0 2px 12px rgba(0,0,0,0.8),0 0 25px rgba(255,255,255,0.2)">SAMBA KHÔNG DỪNG</div>
+      </div>
+
+      <!-- CTA (100→118s) -->
+      <div id="sc-cta" class="sc" style="z-index:99" data-layout-allow-overflow>
+        <img class="sc-bg" id="bg-cta" src="assets/neymar-jr-life/cta_bg.png" data-layout-ignore>
+        <div style="position:absolute;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,0.55)" data-layout-ignore></div>
+        <div style="position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);text-align:center;width:85%" data-layout-allow-overflow>
+          <img id="cta-emoji" src="assets/neymar-jr-life/avatar.png" style="width:140px;height:140px;border-radius:50%;border:4px solid #e5b842;margin-bottom:20px;box-shadow:0 0 30px rgba(229,184,66,0.5)" data-layout-allow-overflow>
+          <div id="cta-line1" style="font-family:'Inter',sans-serif;font-size:36px;font-weight:700;color:rgba(255,255,255,0.85);letter-spacing:2px;margin-bottom:8px" data-layout-allow-overflow>ĐỪNG BỎ LỠ</div>
+          <div id="cta-title" style="font-family:'Inter',sans-serif;font-size:52px;font-weight:900;color:#fff;letter-spacing:3px;margin-bottom:30px;line-height:1.2;text-shadow:0 2px 10px rgba(0,0,0,0.5)" data-layout-allow-overflow>NHỮNG CÂU CHUYỆN<br>HUYỀN THOẠI TIẾP THEO</div>
+          <div style="position:relative;display:flex;justify-content:center" data-layout-allow-overflow>
+            <div id="cta-btn" style="white-space:nowrap;background:linear-gradient(135deg,#fe2c55,#ff4466);color:#fff;font-family:'Inter',sans-serif;font-size:42px;font-weight:900;padding:22px 80px;border-radius:50px;letter-spacing:3px;border:3px solid rgba(255,255,255,0.3);box-shadow:0 0 25px rgba(254,44,85,0.5)" data-layout-allow-overflow>THEO DÕI</div>
+            <div id="cta-btn-done" style="white-space:nowrap;background:linear-gradient(135deg,#25d366,#20c05c);color:#fff;font-family:'Inter',sans-serif;font-size:42px;font-weight:900;padding:22px 80px;border-radius:50px;letter-spacing:3px;border:3px solid rgba(255,255,255,0.3);position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);opacity:0;box-shadow:0 0 25px rgba(37,211,102,0.5)" data-layout-allow-overflow>Đã Theo Dõi ✓</div>
+            <div id="btn-ripple" style="position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);border-radius:50%;background:rgba(254,44,85,0.3);pointer-events:none" data-layout-allow-overflow></div>
+          </div>
+          <div id="cta-sub" style="font-family:'Inter',sans-serif;font-size:26px;color:rgba(255,255,255,0.6);margin-top:25px;letter-spacing:1px" data-layout-allow-overflow>Câu chuyện các ngôi sao bóng đá</div>
+        </div>
+        <svg id="cursor-arrow" width="60" height="60" viewBox="0 0 24 24" style="position:absolute;top:78%;left:75%;opacity:0;filter:drop-shadow(2px 4px 6px rgba(0,0,0,0.6))" data-layout-allow-overflow>
+          <path d="M5 3l14 9-6 1 4 8-3 1-4-8-5 5z" fill="#fff"/>
+        </svg>
+        <svg id="cursor-hand" width="64" height="64" viewBox="0 0 24 24" style="position:absolute;top:78%;left:75%;opacity:0;filter:drop-shadow(2px 4px 6px rgba(0,0,0,0.6))" data-layout-allow-overflow>
+          <path d="M7.5 3.5a1.5 1.5 0 013 0V9h1V4.5a1.5 1.5 0 013 0V9h1V5.5a1.5 1.5 0 013 0V14a7 7 0 01-7 7H12a7 7 0 01-7-7V8.5a1.5 1.5 0 013 0V9h-.5V3.5z" fill="#FFCC4D" stroke="#333" stroke-width="0.5"/>
+        </svg>
+      </div>
+
+      <audio id="click-sfx" src="assets/neymar-jr-life/click.wav"
+        data-start="108" data-track-index="1" data-volume="0.8"></audio>
+    </div>
+
+    <script>
+      window.__timelines = window.__timelines || {};
+      var tl = gsap.timeline({ paused: true });
+
+      function kenBurns(sel, t, dur, opts) {
+        var s0 = opts && opts.s0 || 1.0, s1 = opts && opts.s1 || 1.15;
+        var x0 = opts && opts.x0 || 0, x1 = opts && opts.x1 || 0;
+        var y0 = opts && opts.y0 || 0, y1 = opts && opts.y1 || 0;
+        gsap.set(sel, { scale: s0, x: x0, y: y0 });
+        tl.to(sel, { scale: s1, x: x1, y: y1, duration: dur, ease: "none" }, t);
+      }
+      function dissolve(outSc, inSc, t, dur) {
+        dur = dur || 0.8;
+        tl.set(inSc, { visibility: "visible", opacity: 0 }, t);
+        tl.to(inSc, { opacity: 1, duration: dur, ease: "sine.inOut" }, t);
+        tl.to(outSc, { opacity: 0, duration: dur, ease: "sine.inOut" }, t);
+      }
+      function zoomDissolve(outSc, outBg, inSc, inBg, t, dur) {
+        dur = dur || 0.9;
+        tl.set(inSc, { visibility: "visible", opacity: 0 }, t);
+        tl.to(outBg, { scale: "+=0.08", duration: dur, ease: "power2.in" }, t);
+        tl.to(outSc, { opacity: 0, duration: dur * 0.7, ease: "power2.in" }, t);
+        gsap.set(inBg, { scale: 0.95 });
+        tl.to(inBg, { scale: 1.0, duration: dur, ease: "power2.out" }, t);
+        tl.to(inSc, { opacity: 1, duration: dur * 0.7, ease: "power2.out" }, t + dur * 0.3);
+      }
+      function slidePush(outSc, inSc, t, dur) {
+        dur = dur || 0.7;
+        tl.set(inSc, { visibility: "visible", opacity: 1, x: "100%" }, t);
+        tl.to(outSc, { x: "-30%", opacity: 0.3, duration: dur, ease: "power3.inOut" }, t);
+        tl.to(inSc, { x: "0%", duration: dur, ease: "power3.inOut" }, t);
+      }
+      function fadeBlack(outSc, inSc, t, dur) {
+        dur = dur || 1.0;
+        tl.set(inSc, { visibility: "visible", opacity: 0 }, t);
+        tl.to(outSc, { opacity: 0, duration: dur * 0.5, ease: "power2.in" }, t);
+        tl.to(inSc, { opacity: 1, duration: dur * 0.5, ease: "power2.out" }, t + dur * 0.5);
+      }
+      function blurDissolve(outSc, inSc, t, dur) {
+        dur = dur || 1.0;
+        tl.set(inSc, { visibility: "visible", opacity: 0, filter: "blur(8px)" }, t);
+        tl.to(outSc, { filter: "blur(6px)", opacity: 0, duration: dur * 0.6, ease: "power2.in" }, t);
+        tl.to(inSc, { filter: "blur(0px)", opacity: 1, duration: dur * 0.7, ease: "power2.out" }, t + dur * 0.3);
+      }
+      function textIn(sel, t, dur) {
+        gsap.set(sel, { y: 40, opacity: 0, scale: 0.92 });
+        tl.to(sel, { y: 0, opacity: 1, scale: 1, duration: dur || 0.5, ease: "power3.out" }, t);
+      }
+      function textOut(sel, t, dur) {
+        tl.to(sel, { y: -20, opacity: 0, duration: dur || 0.35, ease: "power2.in" }, t);
+      }
+
+      // S01: Hook (0→5s)
+      kenBurns("#bg01", 0, 5, { s0: 1.0, s1: 1.15, y0: 20, y1: -10 });
+      textIn("#text01", 0.3, 0.5);
+      textOut("#text01", 3.5, 0.3);
+      zoomDissolve("#sc01", "#bg01", "#sc02", "#bg02", 4.2, 0.9);
+
+      // S02: Origin (5→18s)
+      kenBurns("#bg02", 5, 13, { s0: 1.05, s1: 1.18, x0: -15, x1: 15 });
+      dissolve("#sc02", "#sc03", 17, 1.0);
+
+      // S03: Santos (18→26s)
+      kenBurns("#bg03", 18, 8, { s0: 1.0, s1: 1.12, y0: 10, y1: -5 });
+      textIn("#text03", 19, 0.4);
+      textOut("#text03", 24, 0.3);
+      slidePush("#sc03", "#sc04", 25, 0.8);
+
+      // S04: Barcelona (26→37s)
+      kenBurns("#bg04", 26, 11, { s0: 1.0, s1: 1.10, x0: 10, x1: -10 });
+      textIn("#text04", 28, 0.5);
+      textOut("#text04", 34, 0.3);
+      dissolve("#sc04", "#sc05", 36, 0.9);
+
+      // S05: Peak — Cúp C1 (37→46s)
+      kenBurns("#bg05", 37, 9, { s0: 1.0, s1: 1.15, y0: 15, y1: -10 });
+      textIn("#text05", 38.5, 0.6);
+      textOut("#text05", 43, 0.3);
+      fadeBlack("#sc05", "#sc06", 45, 1.2);
+
+      // S06: Injury (46→58s)
+      kenBurns("#bg06", 46, 12, { s0: 1.0, s1: 1.06, y0: 0, y1: -8 });
+      textIn("#text06", 49, 0.6);
+      textOut("#text06", 55, 0.35);
+      blurDissolve("#sc06", "#sc07", 57, 1.0);
+
+      // S07: PSG (58→70s)
+      kenBurns("#bg07", 58, 12, { s0: 1.05, s1: 1.12, x0: 5, x1: -5 });
+      textIn("#text07", 59.5, 0.5);
+      textOut("#text07", 67, 0.3);
+      dissolve("#sc07", "#sc08", 69, 1.0);
+
+      // S08: Decline (70→81s)
+      kenBurns("#bg08", 70, 11, { s0: 1.0, s1: 1.10, y0: 5, y1: -5 });
+      zoomDissolve("#sc08", "#bg08", "#sc09", "#bg09", 80, 1.0);
+
+      // S09: Comeback (81→90s)
+      kenBurns("#bg09", 81, 9, { s0: 1.0, s1: 1.10, y0: 8, y1: -3 });
+      textIn("#text09", 82.5, 0.5);
+      textOut("#text09", 88, 0.3);
+      dissolve("#sc09", "#sc10", 89, 0.9);
+
+      // S10: Legacy (90→98s)
+      kenBurns("#bg10", 90, 8, { s0: 1.0, s1: 1.06 });
+      textIn("#text10", 91.5, 0.5);
+      textOut("#text10", 96, 0.3);
+      blurDissolve("#sc10", "#sc11", 97, 1.0);
+
+      // S11: Resolution (98→112s)
+      kenBurns("#bg11", 98, 14, { s0: 1.12, s1: 1.0, y0: -5, y1: 5 });
+      textIn("#text11", 100, 0.8);
+      textOut("#text11", 108, 0.5);
+
+      // CTA (102→122s)
+      tl.set("#sc-cta", { visibility:"visible", opacity:0 }, 101);
+      tl.to("#sc-cta", { opacity:1, duration:0.7, ease:"power2.inOut" }, 102);
+      gsap.set("#cta-emoji", { opacity:0, scale:0.3 });
+      tl.to("#cta-emoji", { opacity:1, scale:1, duration:0.4, ease:"back.out(1.7)" }, 102.3);
+      gsap.set("#cta-line1", { opacity:0, y:20 });
+      tl.to("#cta-line1", { opacity:1, y:0, duration:0.4, ease:"power2.out" }, 102.5);
+      gsap.set("#cta-title", { opacity:0, y:40 });
+      tl.to("#cta-title", { opacity:1, y:0, duration:0.5, ease:"power2.out" }, 102.5);
+      gsap.set("#cta-btn", { opacity:0, scale:0.5 });
+      tl.to("#cta-btn", { opacity:1, scale:1, duration:0.4, ease:"back.out(2)" }, 102.8);
+      gsap.set("#cta-sub", { opacity:0 });
+      tl.to("#cta-sub", { opacity:1, duration:0.4, ease:"sine.in" }, 103.0);
+      tl.to("#cta-btn", { scale:1.06, duration:0.35, ease:"sine.inOut", repeat:2, yoyo:true }, 103.5);
+
+      // Cursor — dynamic position on button
+      gsap.set("#cursor-arrow", { opacity:0 });
+      gsap.set("#cursor-hand", { opacity:0, scale:1 });
+
+      var root = document.getElementById("root");
+      var rootH = root.offsetHeight || 1920;
+      var rootW = root.offsetWidth || 1080;
+      var btn = document.getElementById("cta-btn");
+      var btnRect = btn.getBoundingClientRect();
+      var rootRect = root.getBoundingClientRect();
+      var btnCenterY = ((btnRect.top + btnRect.height/2 - rootRect.top) / rootH * 100);
+      var btnCenterX = ((btnRect.left + btnRect.width/2 - rootRect.left) / rootW * 100);
+      var targetTop = btnCenterY + "%";
+      var targetLeft = (btnCenterX - 2) + "%";
+
+      tl.to("#cursor-arrow", { opacity:1, duration:0.3, ease:"sine.in" }, 105);
+      tl.to("#cursor-arrow", { top: targetTop, left: targetLeft, duration:0.8, ease:"power2.inOut" }, 105.2);
+      tl.to("#cursor-arrow", { opacity:0, duration:0.12 }, 106);
+      tl.set("#cursor-hand", { top: targetTop, left: targetLeft }, 106);
+      tl.to("#cursor-hand", { opacity:1, duration:0.12 }, 106);
+      tl.to("#cursor-hand", { rotation:8, duration:0.15, ease:"sine.inOut" }, 106.15);
+      tl.to("#cursor-hand", { rotation:-5, duration:0.12, ease:"sine.inOut" }, 106.30);
+      tl.to("#cursor-hand", { rotation:0, duration:0.1, ease:"sine.out" }, 106.42);
+      tl.to("#cursor-hand", { scale:0.75, y:8, duration:0.1, ease:"power2.in" }, 107.5);
+      tl.to("#cursor-hand", { scale:1, y:0, duration:0.15, ease:"back.out(2)" }, 107.6);
+      tl.to("#cta-btn", { scale:0.9, duration:0.1, ease:"power2.in" }, 107.5);
+      tl.to("#cta-btn", { opacity:0, duration:0.15 }, 107.6);
+      tl.to("#cta-btn-done", { opacity:1, scale:1.1, duration:0.25, ease:"back.out(2)" }, 107.65);
+      gsap.set("#btn-ripple", { width:0, height:0, opacity:0.6 });
+      tl.to("#btn-ripple", { width:300, height:300, opacity:0, duration:0.6, ease:"power2.out" }, 107.5);
+      tl.to("#cta-btn-done", { boxShadow:"0 0 60px rgba(37,211,102,0.8)", scale:1.0, duration:0.4, ease:"sine.out" }, 108);
+      tl.to("#cursor-hand", { opacity:0, duration:0.3 }, 108.1);
+      tl.to("#cta-btn-done", { scale:1.06, duration:0.35, ease:"sine.inOut", repeat:3, yoyo:true }, 108.5);
+      tl.to("#sc-cta", { opacity:0, duration:0.8, ease:"sine.in" }, 122);
+
+      window.__timelines["neymar-jr-life"] = tl;
+    </script>
+</body>
+</html>

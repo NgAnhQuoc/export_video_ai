@@ -1,0 +1,1190 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>TimeMaster AI - Trợ lý quản lý thời gian</title>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"></script>
+  <style>
+    /* ═══════════════════════════════════════
+       FONTS
+       ═══════════════════════════════════════ */
+    @font-face { font-family: 'Space Grotesk'; src: url('fonts/SpaceGrotesk-Regular.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+    @font-face { font-family: 'Space Grotesk'; src: url('fonts/SpaceGrotesk-Bold.ttf') format('truetype'); font-weight: 700; font-style: normal; font-display: swap; }
+    @font-face { font-family: 'Bitter'; src: url('fonts/Bitter-Light.ttf') format('truetype'); font-weight: 300; font-style: normal; font-display: swap; }
+    @font-face { font-family: 'Bitter'; src: url('fonts/Bitter-Regular.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+    @font-face { font-family: 'Bitter'; src: url('fonts/Bitter-Bold.ttf') format('truetype'); font-weight: 700; font-style: normal; font-display: swap; }
+    @font-face { font-family: 'JetBrains Mono'; src: url('fonts/JetBrainsMono-Regular.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+    @font-face { font-family: 'JetBrains Mono'; src: url('fonts/JetBrainsMono-Bold.ttf') format('truetype'); font-weight: 700; font-style: normal; font-display: swap; }
+
+    /* ═══════════════════════════════════════
+       BASE
+       ═══════════════════════════════════════ */
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      width: 1080px;
+      height: 1920px;
+      overflow: hidden;
+      background: #0a1020;
+      font-family: "Space Grotesk", sans-serif;
+      color: #E0E1DD;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .scene {
+      position: absolute;
+      top: 0; left: 0;
+      width: 1080px;
+      height: 1920px;
+      overflow: hidden;
+    }
+
+    .scene-content {
+      position: relative;
+      width: 100%;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      padding: 120px 60px 220px;
+      gap: 24px;
+      z-index: 3;
+    }
+
+    /* ═══════════════════════════════════════
+       SCENE 1: HOOK — Chaos / Stress
+       ═══════════════════════════════════════ */
+    #scene1 { background: #0D1B2A; z-index: 1; }
+
+    .s1-glow {
+      position: absolute;
+      width: 900px; height: 900px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(231,29,54,0.25) 0%, rgba(231,29,54,0) 70%);
+      bottom: -200px; left: 50%;
+      transform: translateX(-50%);
+      z-index: 1;
+    }
+
+    .s1-scanlines {
+      position: absolute;
+      inset: 0;
+      background: repeating-linear-gradient(
+        0deg, transparent, transparent 3px,
+        rgba(0,0,0,0.12) 3px, rgba(0,0,0,0.12) 4px
+      );
+      z-index: 2;
+      pointer-events: none;
+    }
+
+    .s1-alert-bar {
+      background: #E71D36;
+      color: #fff;
+      font-family: "JetBrains Mono", monospace;
+      font-size: 22px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.15em;
+      padding: 14px 32px;
+      text-align: center;
+      position: absolute;
+      top: 0; left: 0; right: 0;
+      z-index: 5;
+    }
+
+    .s1-title-line {
+      font-size: 110px;
+      font-weight: 900;
+      text-transform: uppercase;
+      letter-spacing: -0.02em;
+      line-height: 1.05;
+      color: #fff;
+      text-shadow: 0 0 60px rgba(231,29,54,0.6), 0 0 120px rgba(231,29,54,0.3);
+    }
+
+    .s1-subtitle {
+      font-family: "Bitter", serif;
+      font-size: 38px;
+      font-weight: 400;
+      color: rgba(224,225,221,0.8);
+      margin-top: 12px;
+    }
+
+    .s1-clock-icon {
+      font-size: 80px;
+      margin-top: 24px;
+      filter: grayscale(0.3);
+    }
+
+    .s1-label {
+      font-family: "JetBrains Mono", monospace;
+      font-size: 24px;
+      color: #E71D36;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      margin-top: 16px;
+    }
+
+    .s1-glitch {
+      position: absolute;
+      height: 4px;
+      background: #E71D36;
+      z-index: 4;
+      opacity: 0.7;
+    }
+
+    .s1-glitch--1 { width: 400px; top: 680px; left: -20px; }
+    .s1-glitch--2 { width: 260px; top: 1340px; right: -10px; }
+    .s1-glitch--3 { width: 180px; top: 1100px; left: 200px; }
+
+    /* ═══════════════════════════════════════
+       SCENE 2: PROBLEM — Quantified Pain
+       ═══════════════════════════════════════ */
+    #scene2 { background: #1B263B; z-index: 2; opacity: 0; }
+
+    .s2-glow {
+      position: absolute;
+      width: 700px; height: 700px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(231,29,54,0.15) 0%, rgba(231,29,54,0) 70%);
+      top: -150px; right: -150px;
+      z-index: 1;
+    }
+
+    .s2-grid {
+      position: absolute; inset: 0;
+      background-image:
+        linear-gradient(rgba(255,255,255,0.025) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255,255,255,0.025) 1px, transparent 1px);
+      background-size: 60px 60px;
+      z-index: 1;
+    }
+
+    .s2-counter {
+      font-family: "JetBrains Mono", monospace;
+      font-size: 120px;
+      font-weight: 700;
+      color: #E71D36;
+      letter-spacing: 0.05em;
+      font-variant-numeric: tabular-nums;
+      text-shadow: 0 0 40px rgba(231,29,54,0.4);
+    }
+
+    .s2-main-text {
+      font-size: 64px;
+      font-weight: 900;
+      color: #FFD166;
+      line-height: 1.2;
+      text-transform: uppercase;
+      letter-spacing: -0.01em;
+    }
+
+    .s2-sub-text {
+      font-family: "Bitter", serif;
+      font-size: 40px;
+      font-weight: 400;
+      color: rgba(224,225,221,0.75);
+    }
+
+    .s2-divider {
+      width: 100%;
+      height: 2px;
+      background: linear-gradient(90deg, rgba(231,29,54,0.6), rgba(231,29,54,0));
+      margin: 16px 0;
+    }
+
+    .s2-notif-row {
+      display: flex;
+      gap: 24px;
+      margin-top: 20px;
+    }
+
+    .s2-notif {
+      width: 80px; height: 80px;
+      border-radius: 20px;
+      background: rgba(231,29,54,0.12);
+      border: 2px solid rgba(231,29,54,0.25);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 36px;
+    }
+
+    .s2-progress-wrap {
+      margin-top: 24px;
+    }
+
+    .s2-progress-bar {
+      width: 100%;
+      height: 12px;
+      background: rgba(255,255,255,0.06);
+      border-radius: 6px;
+      overflow: hidden;
+    }
+
+    .s2-progress-fill {
+      width: 0%;
+      height: 100%;
+      background: linear-gradient(90deg, #E71D36, #FF6B6B);
+      border-radius: 6px;
+    }
+
+    .s2-progress-label {
+      font-family: "JetBrains Mono", monospace;
+      font-size: 22px;
+      color: rgba(224,225,221,0.5);
+      margin-top: 8px;
+    }
+
+    /* ═══════════════════════════════════════
+       SCENE 3: SOLUTION — AI Arrives
+       ═══════════════════════════════════════ */
+    #scene3 { background: #0a1628; z-index: 3; opacity: 0; }
+
+    .s3-glow {
+      position: absolute;
+      width: 1000px; height: 1000px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(0,212,255,0.2) 0%, rgba(124,58,237,0.08) 50%, transparent 70%);
+      top: 50%; left: 50%;
+      transform: translate(-50%, -50%);
+      z-index: 1;
+    }
+
+    .s3-particles {
+      position: absolute;
+      inset: 0;
+      z-index: 1;
+    }
+
+    .s3-particle {
+      position: absolute;
+      width: 4px; height: 4px;
+      border-radius: 50%;
+      background: rgba(0,212,255,0.4);
+    }
+
+    .s3-title {
+      font-size: 80px;
+      font-weight: 900;
+      color: #00D4FF;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      text-shadow: 0 0 40px rgba(0,212,255,0.5), 0 0 80px rgba(0,212,255,0.2);
+      text-align: center;
+    }
+
+    .s3-subtitle {
+      font-family: "Bitter", serif;
+      font-size: 42px;
+      font-weight: 400;
+      color: rgba(240,244,255,0.85);
+      text-align: center;
+      margin-top: 8px;
+    }
+
+    .s3-phone {
+      width: 280px;
+      height: 520px;
+      border-radius: 36px;
+      background: linear-gradient(180deg, #141e38, #0d1a30);
+      border: 3px solid rgba(0,212,255,0.25);
+      box-shadow:
+        0 20px 60px rgba(0,0,0,0.5),
+        0 0 40px rgba(0,212,255,0.12),
+        inset 0 1px 0 rgba(255,255,255,0.05);
+      margin: 32px auto 0;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .s3-phone-notch {
+      width: 100px; height: 28px;
+      background: #0a1628;
+      border-radius: 0 0 16px 16px;
+      margin: 0 auto;
+    }
+
+    .s3-phone-screen {
+      margin: 12px 14px;
+      padding: 20px;
+      height: calc(100% - 52px);
+      border-radius: 22px;
+      background: linear-gradient(180deg, #0d1f3c, #0a1628);
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .s3-phone-line {
+      height: 8px;
+      border-radius: 4px;
+      background: rgba(0,212,255,0.15);
+    }
+
+    .s3-phone-line--accent { background: rgba(0,212,255,0.35); width: 60%; }
+    .s3-phone-line--short { width: 40%; }
+    .s3-phone-line--long { width: 85%; }
+
+    .s3-phone-block {
+      height: 40px;
+      border-radius: 10px;
+      background: rgba(124,58,237,0.12);
+      border: 1px solid rgba(124,58,237,0.2);
+      margin-top: 8px;
+    }
+
+    .s3-orbit {
+      position: absolute;
+      width: 500px; height: 500px;
+      border: 1px solid rgba(0,212,255,0.1);
+      border-radius: 50%;
+      top: 50%; left: 50%;
+      transform: translate(-50%, -50%);
+      z-index: 1;
+    }
+
+    .s3-orbit-dot {
+      position: absolute;
+      width: 8px; height: 8px;
+      background: #00D4FF;
+      border-radius: 50%;
+      top: -4px; left: 50%;
+      box-shadow: 0 0 12px rgba(0,212,255,0.6);
+    }
+
+    .s3-grid-line {
+      position: absolute;
+      background: rgba(0,212,255,0.04);
+      z-index: 1;
+    }
+
+    .s3-grid-h { width: 100%; height: 1px; }
+    .s3-grid-v { width: 1px; height: 100%; }
+
+    /* ═══════════════════════════════════════
+       SCENE 4: FEATURES — Capability
+       ═══════════════════════════════════════ */
+    #scene4 { background: #0a1628; z-index: 4; opacity: 0; }
+
+    .s4-glow {
+      position: absolute;
+      width: 800px; height: 800px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(124,58,237,0.18) 0%, transparent 70%);
+      bottom: -200px; right: -200px;
+      z-index: 1;
+    }
+
+    .s4-hex-grid {
+      position: absolute; inset: 0;
+      background-image:
+        linear-gradient(30deg, rgba(124,58,237,0.03) 12%, transparent 12.5%, transparent 87%, rgba(124,58,237,0.03) 87.5%),
+        linear-gradient(150deg, rgba(124,58,237,0.03) 12%, transparent 12.5%, transparent 87%, rgba(124,58,237,0.03) 87.5%),
+        linear-gradient(30deg, rgba(124,58,237,0.03) 12%, transparent 12.5%, transparent 87%, rgba(124,58,237,0.03) 87.5%),
+        linear-gradient(150deg, rgba(124,58,237,0.03) 12%, transparent 12.5%, transparent 87%, rgba(124,58,237,0.03) 87.5%);
+      background-size: 80px 140px;
+      background-position: 0 0, 0 0, 40px 70px, 40px 70px;
+      z-index: 1;
+    }
+
+    .s4-section-label {
+      font-family: "JetBrains Mono", monospace;
+      font-size: 20px;
+      color: rgba(124,58,237,0.6);
+      text-transform: uppercase;
+      letter-spacing: 0.3em;
+      margin-bottom: 12px;
+    }
+
+    .s4-heading {
+      font-size: 56px;
+      font-weight: 900;
+      color: #F0F4FF;
+      text-transform: uppercase;
+      line-height: 1.15;
+      margin-bottom: 32px;
+    }
+
+    .feature-card {
+      background: rgba(20, 30, 60, 0.75);
+      border: 2px solid rgba(124,58,237,0.15);
+      border-radius: 20px;
+      padding: 28px 32px;
+      display: flex;
+      align-items: center;
+      gap: 24px;
+      margin-bottom: 16px;
+    }
+
+    .feature-icon {
+      width: 64px; height: 64px;
+      border-radius: 16px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 32px;
+      flex-shrink: 0;
+    }
+
+    .feature-icon--calendar {
+      background: rgba(0,212,255,0.12);
+      border: 1px solid rgba(0,212,255,0.25);
+    }
+
+    .feature-icon--bell {
+      background: rgba(124,58,237,0.12);
+      border: 1px solid rgba(124,58,237,0.25);
+    }
+
+    .feature-icon--bolt {
+      background: rgba(6,214,160,0.12);
+      border: 1px solid rgba(6,214,160,0.25);
+    }
+
+    .feature-text {
+      font-family: "Bitter", serif;
+      font-size: 34px;
+      font-weight: 400;
+      color: rgba(240,244,255,0.9);
+      line-height: 1.3;
+    }
+
+    .feature-check {
+      margin-left: auto;
+      font-size: 28px;
+      color: #06D6A0;
+      flex-shrink: 0;
+    }
+
+    .s4-divider {
+      width: 60%;
+      height: 2px;
+      background: linear-gradient(90deg, rgba(124,58,237,0.5), rgba(124,58,237,0));
+      margin: 20px 0;
+    }
+
+    .s4-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background: rgba(124,58,237,0.1);
+      border: 1px solid rgba(124,58,237,0.25);
+      border-radius: 100px;
+      padding: 12px 28px;
+      font-family: "JetBrains Mono", monospace;
+      font-size: 22px;
+      color: rgba(124,58,237,0.8);
+    }
+
+    .s4-stat {
+      font-family: "JetBrains Mono", monospace;
+      font-size: 28px;
+      color: #06D6A0;
+      margin-top: 8px;
+      font-variant-numeric: tabular-nums;
+    }
+
+    /* ═══════════════════════════════════════
+       SCENE 5: PROOF — Relief / Benefit
+       ═══════════════════════════════════════ */
+    #scene5 { background: #0a1628; z-index: 5; opacity: 0; }
+
+    .s5-glow {
+      position: absolute;
+      width: 900px; height: 900px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(6,214,160,0.18) 0%, rgba(6,214,160,0) 70%);
+      top: 50%; left: 50%;
+      transform: translate(-50%, -50%);
+      z-index: 1;
+    }
+
+    .s5-particles {
+      position: absolute; inset: 0; z-index: 1;
+    }
+
+    .s5-dot {
+      position: absolute;
+      width: 3px; height: 3px;
+      border-radius: 50%;
+      background: rgba(6,214,160,0.3);
+    }
+
+    .s5-counter-value {
+      font-family: "JetBrains Mono", monospace;
+      font-size: 130px;
+      font-weight: 700;
+      color: #06D6A0;
+      font-variant-numeric: tabular-nums;
+      text-shadow: 0 0 50px rgba(6,214,160,0.4);
+      text-align: center;
+    }
+
+    .s5-counter-label {
+      font-family: "Bitter", serif;
+      font-size: 34px;
+      color: rgba(240,244,255,0.6);
+      text-align: center;
+    }
+
+    .s5-divider {
+      width: 200px;
+      height: 2px;
+      background: rgba(6,214,160,0.4);
+      margin: 28px auto;
+    }
+
+    .s5-headline {
+      font-size: 64px;
+      font-weight: 900;
+      color: #06D6A0;
+      text-align: center;
+      line-height: 1.2;
+      text-shadow: 0 0 30px rgba(6,214,160,0.3);
+    }
+
+    .s5-bottom-row {
+      display: flex;
+      justify-content: center;
+      gap: 40px;
+      margin-top: 40px;
+    }
+
+    .s5-stat-card {
+      text-align: center;
+      padding: 20px;
+    }
+
+    .s5-stat-icon {
+      font-size: 44px;
+      margin-bottom: 8px;
+    }
+
+    .s5-stat-text {
+      font-family: "JetBrains Mono", monospace;
+      font-size: 24px;
+      color: rgba(240,244,255,0.5);
+    }
+
+    /* ═══════════════════════════════════════
+       SCENE 6: CTA — Download Now
+       ═══════════════════════════════════════ */
+    #scene6 { background: #0a1020; z-index: 6; opacity: 0; }
+
+    .s6-glow {
+      position: absolute;
+      width: 800px; height: 800px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(255,94,91,0.2) 0%, rgba(124,58,237,0.08) 50%, transparent 70%);
+      top: 40%; left: 50%;
+      transform: translate(-50%, -50%);
+      z-index: 1;
+    }
+
+    .s6-phone {
+      width: 300px;
+      height: 560px;
+      border-radius: 40px;
+      background: linear-gradient(180deg, #1a2542, #0f1a30);
+      border: 3px solid rgba(255,94,91,0.3);
+      box-shadow:
+        0 30px 80px rgba(0,0,0,0.5),
+        0 0 50px rgba(255,94,91,0.1);
+      margin: 0 auto;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .s6-phone-notch {
+      width: 110px; height: 30px;
+      background: #0a1020;
+      border-radius: 0 0 18px 18px;
+      margin: 0 auto;
+    }
+
+    .s6-phone-screen {
+      margin: 14px 16px;
+      padding: 24px;
+      height: calc(100% - 58px);
+      border-radius: 26px;
+      background: linear-gradient(180deg, #101d36, #0a1628);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 16px;
+    }
+
+    .s6-app-icon {
+      width: 72px; height: 72px;
+      border-radius: 18px;
+      background: linear-gradient(135deg, #00D4FF, #7c3aed);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 36px;
+      font-weight: 900;
+      color: #fff;
+    }
+
+    .s6-app-name {
+      font-size: 22px;
+      font-weight: 700;
+      color: #F0F4FF;
+      text-align: center;
+    }
+
+    .s6-download-btn {
+      background: #FF5E5B;
+      color: #fff;
+      font-family: "Space Grotesk", sans-serif;
+      font-size: 24px;
+      font-weight: 900;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      padding: 16px 48px;
+      border-radius: 14px;
+      text-align: center;
+      box-shadow: 0 4px 20px rgba(255,94,91,0.4);
+    }
+
+    .s6-cta-title {
+      font-size: 52px;
+      font-weight: 900;
+      color: #F0F4FF;
+      text-transform: uppercase;
+      text-align: center;
+      line-height: 1.2;
+      margin-top: 32px;
+    }
+
+    .s6-store-row {
+      display: flex;
+      gap: 16px;
+      justify-content: center;
+      margin-top: 16px;
+    }
+
+    .s6-store-badge {
+      padding: 12px 24px;
+      border-radius: 12px;
+      background: rgba(255,255,255,0.06);
+      border: 2px solid rgba(255,255,255,0.12);
+      font-family: "Bitter", serif;
+      font-size: 22px;
+      color: rgba(240,244,255,0.8);
+    }
+
+    .s6-arrow {
+      font-size: 60px;
+      color: #FF5E5B;
+      text-align: center;
+      margin-top: 24px;
+      text-shadow: 0 0 20px rgba(255,94,91,0.4);
+    }
+
+    .s6-bio-text {
+      font-family: "JetBrains Mono", monospace;
+      font-size: 22px;
+      color: rgba(240,244,255,0.45);
+      text-align: center;
+      letter-spacing: 0.1em;
+    }
+
+    .s6-pulse-ring {
+      position: absolute;
+      width: 340px; height: 600px;
+      border-radius: 50px;
+      border: 2px solid rgba(255,94,91,0.2);
+      top: 50%; left: 50%;
+      transform: translate(-50%, -55%);
+      z-index: 0;
+      pointer-events: none;
+    }
+  </style>
+</head>
+<body>
+  <div id="root" data-composition-id="main" data-width="1080" data-height="1920" data-start="0" data-duration="60">
+
+    <!-- ═══════════════════════════════════════
+         AUDIO TRACKS
+         ═══════════════════════════════════════ -->
+    <!-- Voice narration (Minh Đức — nam trẻ, Gen Z) -->
+    <audio
+      id="voice"
+      src="assets/narration-voice.wav"
+      data-start="0"
+      data-track-index="0"
+      data-volume="1"
+    ></audio>
+
+    <!-- Background music (procedural BGM, 120 BPM) -->
+    <audio
+      id="bgm"
+      src="assets/bgm.wav"
+      data-start="0"
+      data-track-index="1"
+      data-volume="0.4"
+    ></audio>
+
+    <!-- ═══════════════════════════════════════
+         SCENE 1: HOOK (0–3s)
+         ═══════════════════════════════════════ -->
+    <div id="scene1" class="scene">
+      <div id="s1-glow" class="s1-glow"></div>
+      <div class="s1-scanlines"></div>
+      <div id="s1-glitch-1" class="s1-glitch s1-glitch--1"></div>
+      <div id="s1-glitch-2" class="s1-glitch s1-glitch--2"></div>
+      <div id="s1-glitch-3" class="s1-glitch s1-glitch--3"></div>
+
+      <div id="s1-alert" class="s1-alert-bar">⚠ CẢNH BÁO: QUÁ TẢI</div>
+
+      <div class="scene-content" style="align-items: center; text-align: center;">
+        <div id="s1-title-1" class="s1-title-line">QUÁ TẢI</div>
+        <div id="s1-title-2" class="s1-title-line" style="color: #E71D36;">DEADLINE?</div>
+        <div id="s1-subtitle" class="s1-subtitle">Lại trễ deadline? 24 giờ không đủ?</div>
+        <div id="s1-clock" class="s1-clock-icon">⏰</div>
+        <div id="s1-label" class="s1-label">24H KHÔNG ĐỦ</div>
+      </div>
+    </div>
+
+    <!-- ═══════════════════════════════════════
+         SCENE 2: PROBLEM (3–12s)
+         ═══════════════════════════════════════ -->
+    <div id="scene2" class="scene">
+      <div id="s2-glow" class="s2-glow"></div>
+      <div class="s2-grid"></div>
+
+      <div class="scene-content">
+        <div id="s2-counter" class="s2-counter">3:00:00</div>
+        <div id="s2-main" class="s2-main-text">Mất 3 tiếng/ngày</div>
+        <div id="s2-sub" class="s2-sub-text">chỉ để xếp lịch?</div>
+        <div id="s2-divider" class="s2-divider"></div>
+        <div id="s2-notif-row" class="s2-notif-row">
+          <div class="s2-notif" id="s2-notif-1">🔔</div>
+          <div class="s2-notif" id="s2-notif-2">💬</div>
+          <div class="s2-notif" id="s2-notif-3">📧</div>
+          <div class="s2-notif" id="s2-notif-4">📅</div>
+        </div>
+        <div id="s2-progress" class="s2-progress-wrap">
+          <div class="s2-progress-bar">
+            <div id="s2-fill" class="s2-progress-fill"></div>
+          </div>
+          <div id="s2-plabel" class="s2-progress-label">Quá tải: 87%</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ═══════════════════════════════════════
+         SCENE 3: SOLUTION (12–25s)
+         ═══════════════════════════════════════ -->
+    <div id="scene3" class="scene">
+      <div id="s3-glow" class="s3-glow"></div>
+      <div class="s3-particles">
+        <div class="s3-particle" style="top:15%;left:20%"></div>
+        <div class="s3-particle" style="top:30%;left:75%"></div>
+        <div class="s3-particle" style="top:55%;left:10%"></div>
+        <div class="s3-particle" style="top:70%;left:85%"></div>
+        <div class="s3-particle" style="top:85%;left:45%"></div>
+        <div class="s3-particle" style="top:40%;left:55%"></div>
+        <div class="s3-particle" style="top:22%;left:90%"></div>
+        <div class="s3-particle" style="top:65%;left:30%"></div>
+      </div>
+      <div id="s3-orbit" class="s3-orbit">
+        <div class="s3-orbit-dot"></div>
+      </div>
+      <div class="s3-grid-line s3-grid-h" style="top: 35%"></div>
+      <div class="s3-grid-line s3-grid-h" style="top: 65%"></div>
+      <div class="s3-grid-line s3-grid-v" style="left: 25%"></div>
+      <div class="s3-grid-line s3-grid-v" style="left: 75%"></div>
+
+      <div class="scene-content" style="align-items: center; text-align: center;">
+        <div id="s3-title" class="s3-title">TIMEMASTER AI</div>
+        <div id="s3-subtitle" class="s3-subtitle">Trợ lý AI thế hệ mới</div>
+
+        <div id="s3-phone" class="s3-phone">
+          <div class="s3-phone-notch"></div>
+          <div class="s3-phone-screen">
+            <div class="s3-phone-line s3-phone-line--accent"></div>
+            <div class="s3-phone-line s3-phone-line--long"></div>
+            <div class="s3-phone-line s3-phone-line--short"></div>
+            <div class="s3-phone-block"></div>
+            <div class="s3-phone-line s3-phone-line--long"></div>
+            <div class="s3-phone-block"></div>
+            <div class="s3-phone-line s3-phone-line--accent"></div>
+            <div class="s3-phone-line s3-phone-line--short"></div>
+            <div class="s3-phone-block"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ═══════════════════════════════════════
+         SCENE 4: FEATURES (25–45s)
+         ═══════════════════════════════════════ -->
+    <div id="scene4" class="scene">
+      <div id="s4-glow" class="s4-glow"></div>
+      <div class="s4-hex-grid"></div>
+
+      <div class="scene-content">
+        <div id="s4-label" class="s4-section-label">TÍNH NĂNG NỔI BẬT</div>
+        <div id="s4-heading" class="s4-heading">Chỉ với 1 chạm</div>
+
+        <div id="s4-card-1" class="feature-card">
+          <div class="feature-icon feature-icon--calendar">📅</div>
+          <div class="feature-text">Tự động xếp lịch trực quan</div>
+          <div id="s4-check-1" class="feature-check">✓</div>
+        </div>
+
+        <div id="s4-card-2" class="feature-card">
+          <div class="feature-icon feature-icon--bell">🔔</div>
+          <div class="feature-text">Nhắc nhở thông minh</div>
+          <div id="s4-check-2" class="feature-check">✓</div>
+        </div>
+
+        <div id="s4-card-3" class="feature-card">
+          <div class="feature-icon feature-icon--bolt">⚡</div>
+          <div class="feature-text">Phân loại việc gấp</div>
+          <div id="s4-check-3" class="feature-check">✓</div>
+        </div>
+
+        <div id="s4-divider" class="s4-divider"></div>
+        <div id="s4-badge" class="s4-badge">🤖 AI-Powered</div>
+        <div id="s4-stat" class="s4-stat">Chính xác 98%</div>
+      </div>
+    </div>
+
+    <!-- ═══════════════════════════════════════
+         SCENE 5: PROOF / BENEFIT (45–55s)
+         ═══════════════════════════════════════ -->
+    <div id="scene5" class="scene">
+      <div id="s5-glow" class="s5-glow"></div>
+      <div class="s5-particles">
+        <div class="s5-dot" style="top:10%;left:15%"></div>
+        <div class="s5-dot" style="top:25%;left:80%"></div>
+        <div class="s5-dot" style="top:50%;left:5%"></div>
+        <div class="s5-dot" style="top:75%;left:70%"></div>
+        <div class="s5-dot" style="top:90%;left:40%"></div>
+        <div class="s5-dot" style="top:35%;left:60%"></div>
+      </div>
+
+      <div class="scene-content" style="align-items: center; text-align: center;">
+        <div id="s5-counter" class="s5-counter-value">0+</div>
+        <div id="s5-clabel" class="s5-counter-label">dân văn phòng đã tin dùng</div>
+        <div id="s5-divider" class="s5-divider"></div>
+        <div id="s5-headline" class="s5-headline">Lấy lại 2 giờ thảnh thơi mỗi ngày!</div>
+        <div id="s5-bottom" class="s5-bottom-row">
+          <div class="s5-stat-card" id="s5-stat-1">
+            <div class="s5-stat-icon">✓</div>
+            <div class="s5-stat-text">Hiệu quả</div>
+          </div>
+          <div class="s5-stat-card" id="s5-stat-2">
+            <div class="s5-stat-icon">⏰</div>
+            <div class="s5-stat-text">5:00 PM</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ═══════════════════════════════════════
+         SCENE 6: CTA (55–60s)
+         ═══════════════════════════════════════ -->
+    <div id="scene6" class="scene">
+      <div id="s6-glow" class="s6-glow"></div>
+      <div id="s6-pulse-ring" class="s6-pulse-ring"></div>
+
+      <div class="scene-content" style="align-items: center; text-align: center;">
+        <div id="s6-phone" class="s6-phone">
+          <div class="s6-phone-notch"></div>
+          <div class="s6-phone-screen">
+            <div class="s6-app-icon">TM</div>
+            <div class="s6-app-name">TimeMaster AI</div>
+            <div id="s6-btn" class="s6-download-btn">TẢI NGAY</div>
+          </div>
+        </div>
+
+        <div id="s6-cta" class="s6-cta-title">Tải ngay trên App Store & CH Play</div>
+
+        <div id="s6-stores" class="s6-store-row">
+          <div class="s6-store-badge">App Store</div>
+          <div class="s6-store-badge">Google Play</div>
+        </div>
+
+        <div id="s6-arrow" class="s6-arrow">↓</div>
+        <div id="s6-bio" class="s6-bio-text">LINK TRONG BIO</div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- ═══════════════════════════════════════
+       GSAP TIMELINE
+       ═══════════════════════════════════════ -->
+  <script>
+    window.__timelines = window.__timelines || {};
+    var tl = gsap.timeline({ paused: true });
+
+    /* ━━━ SCENE 1: HOOK (0–3s) ━━━━━━━━━━━━━━━━━━━━ */
+
+    /* Entrances */
+    tl.fromTo("#s1-alert", { y: -60, opacity: 0 }, { y: 0, opacity: 1, duration: 0.3, ease: "power3.out" }, 0.1);
+
+    tl.fromTo("#s1-title-1", { scale: 2.2, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.35, ease: "expo.out" }, 0.15);
+
+    tl.fromTo("#s1-title-2", { scale: 2.5, opacity: 0, rotation: -3 }, { scale: 1, opacity: 1, rotation: 0, duration: 0.4, ease: "expo.out" }, 0.3);
+
+    /* Shake on title after slam */
+    tl.to("#s1-title-1", { keyframes: [
+      { x: -10, y: 5, duration: 0.04, ease: "none" },
+      { x: 8, y: -7, duration: 0.04, ease: "none" },
+      { x: -6, y: 3, duration: 0.04, ease: "none" },
+      { x: 4, y: -2, duration: 0.04, ease: "none" },
+      { x: 0, y: 0, duration: 0.04, ease: "none" }
+    ]}, 0.5);
+    tl.to("#s1-title-2", { keyframes: [
+      { x: 6, y: -4, duration: 0.04, ease: "none" },
+      { x: -8, y: 6, duration: 0.04, ease: "none" },
+      { x: 5, y: -3, duration: 0.04, ease: "none" },
+      { x: -3, y: 2, duration: 0.04, ease: "none" },
+      { x: 0, y: 0, duration: 0.04, ease: "none" }
+    ]}, 0.5);
+
+    tl.fromTo("#s1-subtitle", { y: 30, opacity: 0 }, { y: 0, opacity: 1, duration: 0.4, ease: "power2.out" }, 0.6);
+    tl.fromTo("#s1-clock", { scale: 0.3, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.35, ease: "back.out(1.8)" }, 0.75);
+    tl.fromTo("#s1-label", { opacity: 0, letterSpacing: "0.6em" }, { opacity: 1, letterSpacing: "0.2em", duration: 0.4, ease: "power3.out" }, 0.85);
+
+    /* Glitch lines */
+    tl.fromTo("#s1-glitch-1", { scaleX: 0, opacity: 0 }, { scaleX: 1, opacity: 0.7, duration: 0.15, ease: "power4.out" }, 0.4);
+    tl.fromTo("#s1-glitch-2", { scaleX: 0, opacity: 0 }, { scaleX: 1, opacity: 0.5, duration: 0.12, ease: "power4.out" }, 0.55);
+    tl.fromTo("#s1-glitch-3", { scaleX: 0, opacity: 0 }, { scaleX: 1, opacity: 0.4, duration: 0.1, ease: "power4.out" }, 0.65);
+
+    /* FOCUS: subtle Ken Burns zoom */
+    tl.fromTo("#scene1", { scale: 1 }, { scale: 1.02, duration: 2.8, ease: "power1.inOut" }, 0.1);
+
+    /* Ambient: red glow pulse */
+    tl.to("#s1-glow", { scale: 1.15, opacity: 0.8, yoyo: true, repeat: 1, duration: 1.0, ease: "sine.inOut" }, 0.15);
+
+    /* ━━━ TRANSITION: Scene 1 → 2 (blur crossfade at 2.6s) ━━━ */
+    tl.to("#scene1", { filter: "blur(6px)", scale: 1.03, opacity: 0, duration: 0.5, ease: "power2.inOut" }, 2.6);
+    tl.set("#scene1", { visibility: "hidden" }, 3.1);
+    tl.fromTo("#scene2",
+      { filter: "blur(6px)", scale: 0.98, opacity: 0 },
+      { filter: "blur(0px)", scale: 1, opacity: 1, duration: 0.5, ease: "power2.inOut" }, 2.7);
+
+    /* ━━━ SCENE 2: PROBLEM (3–12s) ━━━━━━━━━━━━━━━━━━━ */
+
+    /* Entrances */
+    tl.fromTo("#s2-counter", { x: -80, opacity: 0 }, { x: 0, opacity: 1, duration: 0.6, ease: "expo.out" }, 3.1);
+    tl.fromTo("#s2-main", { x: -60, opacity: 0 }, { x: 0, opacity: 1, duration: 0.5, ease: "power3.out" }, 3.3);
+    tl.fromTo("#s2-sub", { y: 20, opacity: 0 }, { y: 0, opacity: 1, duration: 0.45, ease: "power2.out" }, 3.6);
+    tl.fromTo("#s2-divider", { scaleX: 0, transformOrigin: "left center" }, { scaleX: 1, duration: 0.5, ease: "power3.out" }, 3.8);
+
+    /* Notification icons — staggered pop-in */
+    tl.fromTo("#s2-notif-1", { scale: 0, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.25, ease: "back.out(2.0)" }, 4.0);
+    tl.fromTo("#s2-notif-2", { scale: 0, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.25, ease: "back.out(2.0)" }, 4.15);
+    tl.fromTo("#s2-notif-3", { scale: 0, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.25, ease: "back.out(2.0)" }, 4.3);
+    tl.fromTo("#s2-notif-4", { scale: 0, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.25, ease: "back.out(2.0)" }, 4.45);
+
+    /* FOCUS: subtle notification nudge */
+    tl.to("#s2-notif-row", { x: -3, yoyo: true, repeat: 1, duration: 0.1, ease: "power1.inOut" }, 4.7);
+
+    /* Progress bar fill */
+    tl.fromTo("#s2-progress", { y: 30, opacity: 0 }, { y: 0, opacity: 1, duration: 0.4, ease: "power2.out" }, 4.6);
+    tl.fromTo("#s2-fill", { width: "0%" }, { width: "87%", duration: 1.2, ease: "power2.inOut" }, 4.8);
+    tl.fromTo("#s2-plabel", { opacity: 0 }, { opacity: 1, duration: 0.3, ease: "power1.out" }, 5.5);
+
+    /* FOCUS: subtle Ken Burns zoom */
+    tl.fromTo("#scene2", { scale: 1 }, { scale: 1.03, duration: 8.5, ease: "power1.in" }, 3.0);
+    /* FOCUS: gentle camera drift */
+    tl.fromTo("#scene2 .scene-content", { x: 0 }, { x: -6, duration: 8.0, ease: "sine.inOut" }, 3.5);
+
+    /* Ambient: glow breathing */
+    tl.to("#s2-glow", { scale: 1.2, opacity: 0.8, yoyo: true, repeat: 3, duration: 2.0, ease: "sine.inOut" }, 3.1);
+
+    /* ━━━ TRANSITION: Scene 2 → 3 (zoom through at 11.5s) ━━━ */
+    tl.to("#scene2", { scale: 2.5, opacity: 0, filter: "blur(8px)", duration: 0.4, ease: "power3.in" }, 11.5);
+    tl.set("#scene2", { visibility: "hidden" }, 11.9);
+    tl.fromTo("#scene3",
+      { scale: 0.5, opacity: 0, filter: "blur(8px)" },
+      { scale: 1, opacity: 1, filter: "blur(0px)", duration: 0.4, ease: "power3.out" }, 11.65);
+
+    /* ━━━ SCENE 3: SOLUTION (12–25s) ━━━━━━━━━━━━━━━━━━ */
+
+    /* BG glow bloom */
+    tl.fromTo("#s3-glow", { scale: 0.3, opacity: 0 }, { scale: 1, opacity: 1, duration: 1.0, ease: "power2.out" }, 12.0);
+
+    /* Entrances */
+    tl.fromTo("#s3-title", { y: -60, opacity: 0 }, { y: 0, opacity: 1, duration: 0.7, ease: "power3.out" }, 12.2);
+    tl.fromTo("#s3-subtitle", { x: 50, opacity: 0 }, { x: 0, opacity: 1, duration: 0.5, ease: "power2.out" }, 12.6);
+    tl.fromTo("#s3-phone", { y: 80, scale: 0.8, opacity: 0 }, { y: 0, scale: 1, opacity: 1, duration: 0.7, ease: "back.out(1.4)" }, 12.8);
+
+    /* FOCUS: gentle phone zoom-in */
+    tl.to("#s3-phone", { scale: 1.05, y: -5, duration: 5.0, ease: "power1.inOut" }, 14.0);
+    tl.to("#s3-phone", { scale: 1.0, y: 0, duration: 4.0, ease: "power1.inOut" }, 19.5);
+    /* FOCUS: subtle Ken Burns */
+    tl.fromTo("#scene3", { scale: 1 }, { scale: 1.02, duration: 12.0, ease: "sine.inOut" }, 12.2);
+    /* FOCUS: gentle camera sway */
+    tl.fromTo("#scene3 .scene-content", { x: 0 }, { x: 5, yoyo: true, repeat: 1, duration: 6.0, ease: "sine.inOut" }, 13.0);
+
+    /* Orbit ring */
+    tl.fromTo("#s3-orbit", { opacity: 0, scale: 0.6 }, { opacity: 1, scale: 1, duration: 0.6, ease: "power2.out" }, 13.2);
+    tl.to("#s3-orbit", { rotation: 360, duration: 12.0, ease: "none", repeat: 0 }, 13.2);
+
+    /* Particles drift (ambient) */
+    tl.to(".s3-particle", { y: -40, opacity: 0.6, yoyo: true, repeat: 3, duration: 3.0, ease: "sine.inOut", stagger: 0.4 }, 12.5);
+
+    /* Glow breathing (ambient) */
+    tl.to("#s3-glow", { scale: 1.12, yoyo: true, repeat: 3, duration: 3.0, ease: "sine.inOut" }, 13.2);
+
+    /* ━━━ TRANSITION: Scene 3 → 4 (vertical push at 24.5s) ━━━ */
+    tl.to("#scene3", { y: -1920, duration: 0.5, ease: "power3.inOut" }, 24.5);
+    tl.set("#scene3", { visibility: "hidden" }, 25.0);
+    tl.fromTo("#scene4", { y: 1920, opacity: 1 }, { y: 0, opacity: 1, duration: 0.5, ease: "power3.inOut" }, 24.5);
+
+    /* ━━━ SCENE 4: FEATURES (25–45s) ━━━━━━━━━━━━━━━━━ */
+
+    /* BG glow bloom */
+    tl.fromTo("#s4-glow", { scale: 0.3, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.8, ease: "power2.out" }, 25.0);
+
+    /* Entrances */
+    tl.fromTo("#s4-label", { opacity: 0, letterSpacing: "0.6em" }, { opacity: 1, letterSpacing: "0.3em", duration: 0.5, ease: "power3.out" }, 25.2);
+    tl.fromTo("#s4-heading", { y: 40, opacity: 0 }, { y: 0, opacity: 1, duration: 0.5, ease: "expo.out" }, 25.5);
+
+    /* Feature cards cascade from bottom */
+    tl.fromTo("#s4-card-1", { y: 60, opacity: 0 }, { y: 0, opacity: 1, duration: 0.5, ease: "back.out(1.2)" }, 26.0);
+    tl.fromTo("#s4-card-2", { y: 60, opacity: 0 }, { y: 0, opacity: 1, duration: 0.5, ease: "back.out(1.2)" }, 26.25);
+    tl.fromTo("#s4-card-3", { y: 60, opacity: 0 }, { y: 0, opacity: 1, duration: 0.5, ease: "back.out(1.2)" }, 26.5);
+
+    /* Check marks pop in after cards */
+    tl.fromTo("#s4-check-1", { scale: 0, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.25, ease: "back.out(2.5)" }, 27.0);
+    tl.fromTo("#s4-check-2", { scale: 0, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.25, ease: "back.out(2.5)" }, 27.2);
+    tl.fromTo("#s4-check-3", { scale: 0, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.25, ease: "back.out(2.5)" }, 27.4);
+
+    /* FOCUS: subtle card highlight */
+    tl.to("#s4-card-1", { scale: 1.03, yoyo: true, duration: 0.5, ease: "sine.inOut" }, 27.0);
+    tl.to("#s4-card-2", { scale: 1.03, yoyo: true, duration: 0.5, ease: "sine.inOut" }, 28.5);
+    tl.to("#s4-card-3", { scale: 1.03, yoyo: true, duration: 0.5, ease: "sine.inOut" }, 30.0);
+
+    /* Divider, badge, stat — later entrances for visual progression */
+    tl.fromTo("#s4-divider", { scaleX: 0, transformOrigin: "left center" }, { scaleX: 1, duration: 0.5, ease: "power3.out" }, 29.0);
+    tl.fromTo("#s4-badge", { y: 20, opacity: 0 }, { y: 0, opacity: 1, duration: 0.4, ease: "power2.out" }, 31.0);
+    tl.fromTo("#s4-stat", { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.4, ease: "power3.out" }, 34.0);
+
+    /* FOCUS: subtle badge emphasis */
+    tl.to("#s4-badge", { scale: 1.05, yoyo: true, repeat: 1, duration: 0.4, ease: "power2.inOut" }, 31.5);
+    /* FOCUS: subtle Ken Burns */
+    tl.fromTo("#scene4", { scale: 1 }, { scale: 1.03, duration: 19.0, ease: "sine.inOut" }, 25.0);
+    /* FOCUS: gentle camera sway */
+    tl.fromTo("#scene4 .scene-content", { x: 0 }, { x: -5, yoyo: true, repeat: 2, duration: 6.0, ease: "sine.inOut" }, 26.0);
+
+    /* Ambient: glow breathing */
+    tl.to("#s4-glow", { scale: 1.15, yoyo: true, repeat: 7, duration: 2.5, ease: "sine.inOut" }, 25.8);
+
+    /* Ambient: cards subtle float */
+    tl.to("#s4-card-1", { y: -4, yoyo: true, repeat: 7, duration: 2.2, ease: "sine.inOut" }, 27.0);
+    tl.to("#s4-card-2", { y: -3, yoyo: true, repeat: 7, duration: 2.5, ease: "sine.inOut" }, 27.5);
+    tl.to("#s4-card-3", { y: -5, yoyo: true, repeat: 7, duration: 2.0, ease: "sine.inOut" }, 28.0);
+
+    /* ━━━ TRANSITION: Scene 4 → 5 (blur crossfade at 44.5s) ━━━ */
+    tl.to("#scene4", { filter: "blur(6px)", scale: 1.03, opacity: 0, duration: 0.5, ease: "power2.inOut" }, 44.5);
+    tl.set("#scene4", { visibility: "hidden" }, 45.0);
+    tl.fromTo("#scene5",
+      { filter: "blur(10px)", scale: 0.95, opacity: 0 },
+      { filter: "blur(0px)", scale: 1, opacity: 1, duration: 0.5, ease: "power2.inOut" }, 44.6);
+
+    /* ━━━ SCENE 5: PROOF / BENEFIT (45–55s) ━━━━━━━━━━ */
+
+    /* BG glow bloom */
+    tl.fromTo("#s5-glow", { scale: 0.3, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.8, ease: "power2.out" }, 45.0);
+
+    /* Counter animation 0 → 100,000 */
+    var counterProxy = { val: 0 };
+    tl.fromTo(counterProxy, { val: 0 }, {
+      val: 100000,
+      duration: 1.8,
+      ease: "power2.out",
+      onUpdate: function() {
+        var v = Math.round(counterProxy.val);
+        document.getElementById("s5-counter").textContent = v.toString().replace(/\B(?=(\d{3})+(?!\d))/g, ".") + "+";
+      }
+    }, 45.2);
+
+    /* FOCUS: subtle counter emphasis */
+    tl.to("#s5-counter", { scale: 1.05, yoyo: true, duration: 0.5, ease: "power2.inOut" }, 47.2);
+
+    tl.fromTo("#s5-clabel", { y: 20, opacity: 0 }, { y: 0, opacity: 1, duration: 0.4, ease: "power2.out" }, 45.8);
+    tl.fromTo("#s5-divider", { scaleX: 0 }, { scaleX: 1, duration: 0.5, ease: "power3.out" }, 46.3);
+    tl.fromTo("#s5-headline", { y: 40, opacity: 0, scale: 0.95 }, { y: 0, opacity: 1, scale: 1, duration: 0.7, ease: "power3.out" }, 46.6);
+
+    /* FOCUS: gentle headline emphasis */
+    tl.to("#s5-headline", { scale: 1.03, yoyo: true, repeat: 1, duration: 0.7, ease: "sine.inOut" }, 48.0);
+
+    /* Bottom stat icons */
+    tl.fromTo("#s5-stat-1", { y: 30, opacity: 0 }, { y: 0, opacity: 1, duration: 0.4, ease: "back.out(1.4)" }, 47.2);
+    tl.fromTo("#s5-stat-2", { y: 30, opacity: 0 }, { y: 0, opacity: 1, duration: 0.4, ease: "back.out(1.4)" }, 47.5);
+
+    /* FOCUS: subtle Ken Burns */
+    tl.fromTo("#scene5", { scale: 1 }, { scale: 1.02, duration: 9.5, ease: "sine.inOut" }, 45.0);
+    /* FOCUS: gentle camera drift up */
+    tl.fromTo("#scene5 .scene-content", { y: 0 }, { y: -6, duration: 9.0, ease: "sine.inOut" }, 45.5);
+
+    /* Ambient: glow pulse */
+    tl.to("#s5-glow", { scale: 1.1, yoyo: true, repeat: 4, duration: 2.0, ease: "sine.inOut" }, 45.8);
+
+    /* Ambient: particle drift */
+    tl.to(".s5-dot", { y: -30, opacity: 0.5, yoyo: true, repeat: 4, duration: 2.0, ease: "sine.inOut", stagger: 0.3 }, 45.5);
+
+    /* ━━━ TRANSITION: Scene 5 → 6 (color dip at 54.5s) ━━━ */
+    tl.to("#scene5", { opacity: 0, duration: 0.25, ease: "power2.in" }, 54.5);
+    tl.set("#scene5", { visibility: "hidden" }, 54.75);
+    tl.fromTo("#scene6", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, 54.8);
+
+    /* ━━━ SCENE 6: CTA (55–60s) ━━━━━━━━━━━━━━━━━━━━━ */
+
+    /* BG glow */
+    tl.fromTo("#s6-glow", { scale: 0.5, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.5, ease: "power2.out" }, 55.0);
+
+    /* Entrances */
+    tl.fromTo("#s6-phone", { y: -100, opacity: 0 }, { y: 0, opacity: 1, duration: 0.5, ease: "expo.out" }, 55.1);
+    tl.fromTo("#s6-btn", { scale: 0.5, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.35, ease: "back.out(2.0)" }, 55.4);
+    tl.fromTo("#s6-cta", { y: 30, opacity: 0 }, { y: 0, opacity: 1, duration: 0.45, ease: "power3.out" }, 55.6);
+    tl.fromTo("#s6-stores", { y: 20, opacity: 0 }, { y: 0, opacity: 1, duration: 0.35, ease: "power2.out" }, 55.8);
+    tl.fromTo("#s6-arrow", { y: -10, opacity: 0 }, { y: 0, opacity: 1, duration: 0.3, ease: "power2.out" }, 56.0);
+    tl.fromTo("#s6-bio", { opacity: 0 }, { opacity: 1, duration: 0.3, ease: "power1.out" }, 56.2);
+
+    /* Pulse ring */
+    tl.fromTo("#s6-pulse-ring", { scale: 0.9, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.5, ease: "power2.out" }, 55.3);
+
+    /* FOCUS: gentle button emphasis */
+    tl.to("#s6-btn", { scale: 1.08, yoyo: true, duration: 0.4, ease: "power2.inOut" }, 56.0);
+    /* FOCUS: subtle Ken Burns */
+    tl.fromTo("#scene6", { scale: 1 }, { scale: 1.02, duration: 4.5, ease: "sine.inOut" }, 55.0);
+
+    /* Ambient: download button pulse */
+    tl.to("#s6-btn", { scale: 1.08, yoyo: true, repeat: 4, duration: 0.6, ease: "sine.inOut" }, 56.5);
+
+    /* Ambient: arrow bounce */
+    tl.to("#s6-arrow", { y: 15, yoyo: true, repeat: 5, duration: 0.5, ease: "sine.inOut" }, 56.3);
+
+    /* Ambient: pulse ring breathing */
+    tl.to("#s6-pulse-ring", { scale: 1.08, opacity: 0.6, yoyo: true, repeat: 3, duration: 1.0, ease: "sine.inOut" }, 55.8);
+
+    /* Ambient: glow pulse */
+    tl.to("#s6-glow", { scale: 1.1, yoyo: true, repeat: 3, duration: 1.0, ease: "sine.inOut" }, 55.6);
+
+    /* EXIT: Fade to black (final scene only) */
+    tl.to("#s6-phone", { opacity: 0, y: -20, duration: 0.6, ease: "power2.in" }, 59.0);
+    tl.to("#s6-cta", { opacity: 0, duration: 0.5, ease: "power2.in" }, 59.1);
+    tl.to("#s6-stores", { opacity: 0, duration: 0.4, ease: "power2.in" }, 59.2);
+    tl.to("#s6-arrow", { opacity: 0, duration: 0.3, ease: "power2.in" }, 59.3);
+    tl.to("#s6-bio", { opacity: 0, duration: 0.3, ease: "power2.in" }, 59.3);
+    tl.to("#s6-glow", { opacity: 0, duration: 0.8, ease: "power1.in" }, 59.0);
+    tl.to("#s6-pulse-ring", { opacity: 0, duration: 0.5, ease: "power1.in", overwrite: "auto" }, 59.0);
+    tl.set("#scene6", { visibility: "hidden" }, 59.8);
+
+    /* Register timeline */
+    window.__timelines["main"] = tl;
+  </script>
+</body>
+</html>

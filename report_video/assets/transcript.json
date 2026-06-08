@@ -1,0 +1,602 @@
+[
+  {
+    "text": "Báo",
+    "start": 0.5,
+    "end": 0.79
+  },
+  {
+    "text": "cáo",
+    "start": 0.79,
+    "end": 1.08
+  },
+  {
+    "text": "tiến",
+    "start": 1.23,
+    "end": 1.49
+  },
+  {
+    "text": "độ",
+    "start": 1.58,
+    "end": 1.89
+  },
+  {
+    "text": "dự",
+    "start": 1.89,
+    "end": 2.18
+  },
+  {
+    "text": "án",
+    "start": 2.18,
+    "end": 2.4
+  },
+  {
+    "text": "IRP",
+    "start": 2.4,
+    "end": 2.61
+  },
+  {
+    "text": "Agent",
+    "start": 2.61,
+    "end": 2.99
+  },
+  {
+    "text": "tuần",
+    "start": 2.99,
+    "end": 3.42
+  },
+  {
+    "text": "này",
+    "start": 3.42,
+    "end": 3.71
+  },
+  {
+    "text": "từ",
+    "start": 3.71,
+    "end": 4.0
+  },
+  {
+    "text": "đép",
+    "start": 4.0,
+    "end": 4.27
+  },
+  {
+    "text": "ngô",
+    "start": 4.5,
+    "end": 4.69
+  },
+  {
+    "text": "Anh",
+    "start": 4.69,
+    "end": 4.84
+  },
+  {
+    "text": "Quốc,",
+    "start": 4.84,
+    "end": 5.36
+  },
+  {
+    "text": "51",
+    "start": 5.36,
+    "end": 5.67
+  },
+  {
+    "text": "tính",
+    "start": 5.67,
+    "end": 5.85
+  },
+  {
+    "text": "năng",
+    "start": 5.85,
+    "end": 6.08
+  },
+  {
+    "text": "đã",
+    "start": 6.08,
+    "end": 6.26
+  },
+  {
+    "text": "được",
+    "start": 6.26,
+    "end": 6.62
+  },
+  {
+    "text": "triển",
+    "start": 6.62,
+    "end": 6.94
+  },
+  {
+    "text": "khai",
+    "start": 8.5,
+    "end": 14.45
+  },
+  {
+    "text": "hoàn",
+    "start": 21.0,
+    "end": 21.05
+  },
+  {
+    "text": "chỉnh.",
+    "start": 21.05,
+    "end": 21.15
+  },
+  {
+    "text": "Trong",
+    "start": 21.15,
+    "end": 21.21
+  },
+  {
+    "text": "đó,",
+    "start": 21.26,
+    "end": 21.28
+  },
+  {
+    "text": "nổi",
+    "start": 21.28,
+    "end": 21.34
+  },
+  {
+    "text": "bật",
+    "start": 21.35,
+    "end": 21.4
+  },
+  {
+    "text": "là",
+    "start": 21.4,
+    "end": 21.44
+  },
+  {
+    "text": "tự",
+    "start": 21.44,
+    "end": 21.48
+  },
+  {
+    "text": "động",
+    "start": 21.5,
+    "end": 21.58
+  },
+  {
+    "text": "hóa",
+    "start": 21.58,
+    "end": 21.62
+  },
+  {
+    "text": "toàn",
+    "start": 21.62,
+    "end": 21.69
+  },
+  {
+    "text": "bộ",
+    "start": 21.69,
+    "end": 21.74
+  },
+  {
+    "text": "luồng",
+    "start": 21.74,
+    "end": 21.83
+  },
+  {
+    "text": "quản",
+    "start": 21.83,
+    "end": 21.9
+  },
+  {
+    "text": "lý",
+    "start": 21.91,
+    "end": 21.94
+  },
+  {
+    "text": "domain,",
+    "start": 22.04,
+    "end": 22.06
+  },
+  {
+    "text": "từ",
+    "start": 22.06,
+    "end": 22.1
+  },
+  {
+    "text": "DNS",
+    "start": 22.13,
+    "end": 22.14
+  },
+  {
+    "text": "Nameservice",
+    "start": 22.14,
+    "end": 22.27
+  },
+  {
+    "text": "đến",
+    "start": 22.27,
+    "end": 22.34
+  },
+  {
+    "text": "gia",
+    "start": 22.34,
+    "end": 22.37
+  },
+  {
+    "text": "hạn",
+    "start": 22.38,
+    "end": 22.41
+  },
+  {
+    "text": "tự",
+    "start": 22.44,
+    "end": 22.48
+  },
+  {
+    "text": "động.",
+    "start": 22.48,
+    "end": 22.57
+  },
+  {
+    "text": "Đồng",
+    "start": 22.57,
+    "end": 22.66
+  },
+  {
+    "text": "thời",
+    "start": 22.71,
+    "end": 22.75
+  },
+  {
+    "text": "tích",
+    "start": 22.75,
+    "end": 22.82
+  },
+  {
+    "text": "hợp",
+    "start": 22.82,
+    "end": 22.88
+  },
+  {
+    "text": "thành",
+    "start": 22.88,
+    "end": 22.97
+  },
+  {
+    "text": "công",
+    "start": 22.97,
+    "end": 23.04
+  },
+  {
+    "text": "Phaiua",
+    "start": 23.04,
+    "end": 23.12
+  },
+  {
+    "text": "thế",
+    "start": 23.12,
+    "end": 23.18
+  },
+  {
+    "text": "hệ",
+    "start": 23.18,
+    "end": 23.22
+  },
+  {
+    "text": "7",
+    "start": 23.24,
+    "end": 23.28
+  },
+  {
+    "text": "để",
+    "start": 23.28,
+    "end": 23.32
+  },
+  {
+    "text": "gắn",
+    "start": 23.36,
+    "end": 23.42
+  },
+  {
+    "text": "PCI",
+    "start": 23.44,
+    "end": 23.48
+  },
+  {
+    "text": "và",
+    "start": 23.48,
+    "end": 23.53
+  },
+  {
+    "text": "hoàn",
+    "start": 23.53,
+    "end": 23.61
+  },
+  {
+    "text": "thiện",
+    "start": 23.61,
+    "end": 23.72
+  },
+  {
+    "text": "luồng",
+    "start": 23.73,
+    "end": 23.83
+  },
+  {
+    "text": "mùa",
+    "start": 23.83,
+    "end": 23.9
+  },
+  {
+    "text": "cấp",
+    "start": 23.9,
+    "end": 23.98
+  },
+  {
+    "text": "phát",
+    "start": 23.98,
+    "end": 24.06
+  },
+  {
+    "text": "chứng",
+    "start": 30.5,
+    "end": 30.82
+  },
+  {
+    "text": "chỉ",
+    "start": 30.94,
+    "end": 31.04
+  },
+  {
+    "text": "SSL.",
+    "start": 31.04,
+    "end": 31.37
+  },
+  {
+    "text": "Hiện",
+    "start": 31.37,
+    "end": 31.63
+  },
+  {
+    "text": "tại,",
+    "start": 31.63,
+    "end": 31.89
+  },
+  {
+    "text": "team",
+    "start": 31.89,
+    "end": 32.15
+  },
+  {
+    "text": "đang",
+    "start": 32.15,
+    "end": 32.42
+  },
+  {
+    "text": "tích",
+    "start": 32.42,
+    "end": 32.68
+  },
+  {
+    "text": "cực",
+    "start": 32.68,
+    "end": 32.94
+  },
+  {
+    "text": "xử",
+    "start": 32.94,
+    "end": 33.2
+  },
+  {
+    "text": "lý",
+    "start": 33.2,
+    "end": 33.47
+  },
+  {
+    "text": "tính",
+    "start": 33.47,
+    "end": 33.73
+  },
+  {
+    "text": "năng",
+    "start": 33.73,
+    "end": 33.99
+  },
+  {
+    "text": "bật",
+    "start": 33.99,
+    "end": 34.25
+  },
+  {
+    "text": "tắt",
+    "start": 34.25,
+    "end": 34.51
+  },
+  {
+    "text": "Phaiua",
+    "start": 34.51,
+    "end": 34.78
+  },
+  {
+    "text": "tự",
+    "start": 34.78,
+    "end": 34.89
+  },
+  {
+    "text": "động,",
+    "start": 35.15,
+    "end": 35.31
+  },
+  {
+    "text": "dự",
+    "start": 35.35,
+    "end": 35.56
+  },
+  {
+    "text": "kiến",
+    "start": 35.56,
+    "end": 35.86
+  },
+  {
+    "text": "hoàn",
+    "start": 35.86,
+    "end": 36.11
+  },
+  {
+    "text": "thành",
+    "start": 36.12,
+    "end": 36.42
+  },
+  {
+    "text": "và",
+    "start": 36.47,
+    "end": 36.58
+  },
+  {
+    "text": "bàn",
+    "start": 36.58,
+    "end": 36.75
+  },
+  {
+    "text": "giao",
+    "start": 36.81,
+    "end": 36.87
+  },
+  {
+    "text": "ngay",
+    "start": 37.09,
+    "end": 37.19
+  },
+  {
+    "text": "trong",
+    "start": 45.5,
+    "end": 45.61
+  },
+  {
+    "text": "tuần",
+    "start": 45.65,
+    "end": 45.8
+  },
+  {
+    "text": "này.",
+    "start": 45.81,
+    "end": 46.13
+  },
+  {
+    "text": "Các",
+    "start": 46.13,
+    "end": 46.44
+  },
+  {
+    "text": "bước",
+    "start": 46.44,
+    "end": 46.74
+  },
+  {
+    "text": "tiếp",
+    "start": 46.74,
+    "end": 47.05
+  },
+  {
+    "text": "theo",
+    "start": 47.05,
+    "end": 47.35
+  },
+  {
+    "text": "bao",
+    "start": 47.35,
+    "end": 47.66
+  },
+  {
+    "text": "gồm",
+    "start": 47.66,
+    "end": 47.96
+  },
+  {
+    "text": "kết",
+    "start": 47.96,
+    "end": 48.27
+  },
+  {
+    "text": "nối",
+    "start": 48.27,
+    "end": 48.57
+  },
+  {
+    "text": "Chamminon",
+    "start": 48.57,
+    "end": 48.87
+  },
+  {
+    "text": "và",
+    "start": 48.87,
+    "end": 48.96
+  },
+  {
+    "text": "giám",
+    "start": 49.07,
+    "end": 49.24
+  },
+  {
+    "text": "sát",
+    "start": 49.24,
+    "end": 49.45
+  },
+  {
+    "text": "IP",
+    "start": 52.5,
+    "end": 52.6
+  },
+  {
+    "text": "Phaiua.",
+    "start": 52.65,
+    "end": 53.24
+  },
+  {
+    "text": "IRP",
+    "start": 53.24,
+    "end": 53.36
+  },
+  {
+    "text": "Agent",
+    "start": 53.36,
+    "end": 53.49
+  },
+  {
+    "text": "vận",
+    "start": 53.49,
+    "end": 53.61
+  },
+  {
+    "text": "hành",
+    "start": 53.61,
+    "end": 53.73
+  },
+  {
+    "text": "thông",
+    "start": 53.73,
+    "end": 53.86
+  },
+  {
+    "text": "minh,",
+    "start": 53.86,
+    "end": 53.98
+  },
+  {
+    "text": "nâng",
+    "start": 53.98,
+    "end": 54.1
+  },
+  {
+    "text": "tầm",
+    "start": 54.1,
+    "end": 54.23
+  },
+  {
+    "text": "tự",
+    "start": 54.23,
+    "end": 54.35
+  },
+  {
+    "text": "động",
+    "start": 54.35,
+    "end": 54.48
+  },
+  {
+    "text": "hóa.",
+    "start": 54.48,
+    "end": 55.65
+  }
+]

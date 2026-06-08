@@ -1,0 +1,18 @@
+{
+  "voice_duration": 106.5,
+  "total_duration": 120,
+  "scenes": [
+    { "scene_id": "SC01", "start": 0, "end": 5, "label": "Hook — Thiên tài sân cỏ" },
+    { "scene_id": "SC02", "start": 5, "end": 17, "label": "Origin — Ngoại ô São Paulo" },
+    { "scene_id": "SC03", "start": 17, "end": 25, "label": "Santos — Tỏa sáng" },
+    { "scene_id": "SC04", "start": 25, "end": 37, "label": "Barcelona — Catalonia" },
+    { "scene_id": "SC05", "start": 37, "end": 45, "label": "Peak — Cúp C1, La Liga" },
+    { "scene_id": "SC06", "start": 45, "end": 57, "label": "Fall — Cúp thế giới 2014" },
+    { "scene_id": "SC07", "start": 57, "end": 67, "label": "PSG — Thủ đô nước Pháp" },
+    { "scene_id": "SC08", "start": 67, "end": 77, "label": "Decline — Lãng quên" },
+    { "scene_id": "SC09", "start": 77, "end": 86, "label": "Comeback — Đứng dậy" },
+    { "scene_id": "SC10", "start": 86, "end": 95, "label": "Legacy — Thế vận hội" },
+    { "scene_id": "SC11", "start": 95, "end": 106, "label": "Resolution — Samba không dừng" },
+    { "scene_id": "CTA", "start": 100, "end": 118, "label": "CTA Theo dõi" }
+  ]
+}

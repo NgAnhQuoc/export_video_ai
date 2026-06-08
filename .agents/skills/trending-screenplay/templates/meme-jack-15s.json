@@ -1,0 +1,188 @@
+{
+  "metadata": {
+    "title": "Deadline Sát Nút - Meme Jack 15s",
+    "logline": "Tình huống hài hước khi sếp giao việc gấp sát giờ về và cách vượt qua ngoạn mục nhờ AI chỉ trong 15 giây.",
+    "target_audience": "Dân văn phòng, marketers, những người chịu cảnh deadline đè nặng",
+    "duration_seconds": 15,
+    "aspect_ratio": "9:16",
+    "platform": "TikTok / Reels / Shorts",
+    "style_and_tone": "Hài hước, năng động, giật gân nhẹ, kết thúc bất ngờ",
+    "genre": "narrative",
+    "language": "vi",
+    "emotional_arc": "Panic → Despair → Genius Idea → Triumph"
+  },
+  "production_notes": {
+    "director_vision": "Sử dụng nhịp cắt cực kỳ nhanh (mỗi scene dưới 1.5 giây). Visual phóng đại biểu cảm nhân vật. Chuyển cảnh giật cục kiểu meme để tạo tiếng cười.",
+    "background_music": {
+      "00:00-00:08": "Nhạc kịch tính, dồn dập như phim trinh thám",
+      "00:08-00:15": "Nhạc vui nhộn, funk beat bùng nổ ăn mừng"
+    },
+    "color_grading": {
+      "00:00-00:08": "High contrast lạnh, xám xanh kịch tính",
+      "00:08-00:15": "Sáng sủa, vàng ấm rực rỡ"
+    },
+    "sound_design": {
+      "ambient": "Tiếng gõ phím ào ạt văn phòng",
+      "foley_notes": "Tiếng chuông báo động réo, tiếng click chuột giận dữ, tiếng thở dài ngao ngán",
+      "music_arc": "Nhạc đang dồn dập thì tắt phụt (giây thứ 8), thay bằng tiếng thở dài, rồi nhạc Funky nổi lên bùng nổ ở giây thứ 9"
+    },
+    "mood_board": {
+      "color_palette": ["#000000", "#121212", "#ff3333", "#33ff33", "#ffffff"],
+      "reference_style": "Office Space comedy style / TikTok humor clips",
+      "typography_style": "Impact font, viết hoa toàn bộ, màu vàng viền đen, giật khung hình theo nhịp nói",
+      "image_style": "cinematic caricature, high contrast, biểu cảm khuôn mặt phóng đại",
+      "visual_density": "moderate"
+    }
+  },
+  "storyboard": [
+    {
+      "scene_id": "S01",
+      "timeframe": "00:00 - 00:02",
+      "section": "Hook - The Crisis",
+      "dramatic_purpose": "Mở đầu bằng khủng hoảng thời gian cực độ.",
+      "emotional_beat": "hoảng loạn",
+      "visual": {
+        "description": "Góc máy chính diện cận cảnh đồng hồ đeo tay chỉ 16:59. Kim giây giật liên tục.",
+        "camera_shot": "Extreme Close-up",
+        "lighting": "Ánh sáng huỳnh quang văn phòng gay gắt"
+      },
+      "audio": {
+        "voiceover": "Năm giờ chiều, sếp bảo viết kịch bản gấp...",
+        "voiceover_tone": "Gấp gáp, hoảng hốt, nói nhanh",
+        "sfx": "Tiếng chuông tích tắc tích tắc siêu nhanh"
+      },
+      "on_screen_text": {
+        "content": "16:59 PM...",
+        "style": "Chữ đỏ nhấp nháy"
+      },
+      "transition_to_next": {
+        "type": "smash_cut",
+        "motivation": "Cắt sang khuôn mặt hoảng sợ của nhân vật"
+      },
+      "pacing_note": {
+        "rhythm": "FAST",
+        "energy_level": 9
+      }
+    },
+    {
+      "scene_id": "S02",
+      "timeframe": "00:02 - 00:04",
+      "section": "The Deadline",
+      "dramatic_purpose": "Đưa ra yêu cầu phi lý của sếp.",
+      "emotional_beat": "bất lực",
+      "visual": {
+        "description": "Một người ôm đầu gục xuống bàn phím. Màn hình hiện lên tin nhắn sếp: 'Gửi kịch bản trước 5h15 nhé!'",
+        "camera_shot": "Medium shot from side",
+        "lighting": "Ánh sáng tối mờ"
+      },
+      "audio": {
+        "voiceover": "...yêu cầu: phải hay, phải viral, gửi trước năm giờ mười lăm.",
+        "voiceover_tone": "Ngao ngán, bất lực",
+        "sfx": "Tiếng ding của tin nhắn Teams/Slack vang lên nhức óc"
+      },
+      "on_screen_text": {
+        "content": "TRƯỚC 5H15!",
+        "style": "Chữ to giật lag"
+      },
+      "transition_to_next": {
+        "type": "smash_cut",
+        "motivation": "Cắt nhạc phụt để chuyển trạng thái tinh thần"
+      },
+      "pacing_note": {
+        "rhythm": "FAST",
+        "energy_level": 8
+      }
+    },
+    {
+      "scene_id": "S03",
+      "timeframe": "00:04 - 00:06",
+      "section": "The Plot Twist",
+      "dramatic_purpose": "Tìm ra lối thoát: mở chatbot AI.",
+      "emotional_beat": "nảy ra ý tưởng",
+      "visual": {
+        "description": "Nhân vật ngẩng đầu lên, mắt sáng rực. Ngón tay gõ một câu lệnh cực ngắn vào ô prompt của AI.",
+        "camera_shot": "Close-up khuôn mặt → màn hình",
+        "lighting": "Glow từ màn hình chiếu thẳng vào mắt xanh biếc"
+      },
+      "audio": {
+        "voiceover": "Được thôi. [beat] Tôi mở Antigravity lên...",
+        "voiceover_tone": "Tự tin, tinh quái, cười nhẹ qua giọng đọc",
+        "sfx": "Tiếng gõ phím cơ kêu CẠCH cực kỳ dứt khoát"
+      },
+      "on_screen_text": {
+        "content": "MỞ ANTIGRAVITY!",
+        "style": "Chữ vàng neon"
+      },
+      "transition_to_next": {
+        "type": "zoom_in_punch",
+        "motivation": "Zoom thẳng vào kết quả"
+      },
+      "pacing_note": {
+        "rhythm": "FAST",
+        "energy_level": 7
+      }
+    },
+    {
+      "scene_id": "S04",
+      "timeframe": "00:06 - 00:10",
+      "section": "The AI Power",
+      "dramatic_purpose": "AI xử lý và xuất bản kịch bản hoàn hảo chỉ trong nháy mắt.",
+      "emotional_beat": "choáng ngợp",
+      "visual": {
+        "description": "Màn hình code chạy nhảy chữ liên tục như phim ma trận. Kịch bản JSON hoàn chỉnh hiện ra sau 3 giây.",
+        "camera_shot": "POV màn hình máy tính",
+        "lighting": "High contrast matrix green"
+      },
+      "audio": {
+        "voiceover": "...và mười lăm giây sau, kịch bản chuẩn điện ảnh đã xong xuôi.",
+        "voiceover_tone": "Nói nhanh, phấn khích",
+        "sfx": "Tiếng chuột click 'tách' giòn giã + tiếng pháo nổ giòn"
+      },
+      "on_screen_text": {
+        "content": "15 GIÂY XONG!",
+        "style": "Chữ xanh neon"
+      },
+      "transition_to_next": {
+        "type": "whip_pan",
+        "motivation": "Whip pan sang cảnh ăn mừng"
+      },
+      "pacing_note": {
+        "rhythm": "FAST",
+        "energy_level": 9
+      }
+    },
+    {
+      "scene_id": "S05",
+      "timeframe": "00:10 - 00:15",
+      "section": "Triumph & Outro",
+      "dramatic_purpose": "Nhân vật xách balo về đúng giờ, sếp ngỡ ngàng.",
+      "emotional_beat": "chiến thắng, sảng khoái",
+      "visual": {
+        "description": "Nhân vật xách balo, đeo kính râm bước ra cửa văn phòng, vẫy tay chào. Sếp đằng sau há hốc mồm kinh ngạc.",
+        "camera_shot": "Medium wide shot tracking",
+        "lighting": "Ánh hoàng hôn rực rỡ ngoài cửa kính"
+      },
+      "audio": {
+        "voiceover": "Đúng năm giờ năm phút, tôi đi về. [pause] Làm việc thông minh, đừng làm việc cật lực.",
+        "voiceover_tone": "Cực ngầu, đĩnh đạc, thảnh thơi",
+        "sfx": "Tiếng khoác khóa balo xoạch + tiếng nhạc Funky cực bốc vang dội"
+      },
+      "on_screen_text": {
+        "content": "LÀM VIỆC THÔNG MINH\nĐỪNG LÀM CẬT LỰC",
+        "style": "Impact font to rõ chính giữa"
+      },
+      "transition_to_next": null,
+      "pacing_note": {
+        "rhythm": "MODERATE",
+        "energy_level": 10
+      }
+    }
+  ],
+  "narration_script": "Năm giờ chiều, sếp bảo viết kịch bản gấp... [pause] yêu cầu: phải hay, phải viral, gửi trước năm giờ mười lăm. [pause] Được thôi. [beat] Tôi mở Antigravity lên... [pause] và mười lăm giây sau, kịch bản chuẩn điện ảnh đã xong xuôi. [pause] Đúng năm giờ năm phút, tôi đi về. [pause] Làm việc thông minh, đừng làm việc cật lực.",
+  "directors_notes": [
+    "Voice: huu-bang — Giọng đọc BTV đĩnh đạc, hài hước nhẹ, nhịp nhanh ở đầu, thảnh thơi ở cuối",
+    "Speech rate: 1.2x để phù hợp hoàn toàn với nhịp video 15s",
+    "Các transition dùng smash_cut liên tục để tăng tính giật gân hài hước (meme style)",
+    "Text hiển thị to, chèn ở tâm khung hình, giật nảy theo từng từ của voiceover"
+  ]
+}

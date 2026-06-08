@@ -1,0 +1,242 @@
+{
+  "metadata": {
+    "title": "Báo cáo tiến độ dự án ERP — Quý 3/2026",
+    "logline": "Dự án ERP vượt qua giai đoạn khó khăn nhất để đạt 147% KPI, nhờ sự kiên trì và những quyết định táo bạo của đội ngũ.",
+    "target_audience": "Ban lãnh đạo, stakeholders, đội ngũ dự án",
+    "duration_seconds": 120,
+    "aspect_ratio": "16:9",
+    "platform": "Internal / Presentation / Slack",
+    "style_and_tone": "Chuyên nghiệp nhưng có câu chuyện, data-driven nhưng human, tự hào nhưng không khoe khoang",
+    "genre": "report",
+    "language": "vi",
+    "emotional_arc": "Impact → Context → Challenge → Resilience → Achievement → Momentum → Pride"
+  },
+  "production_notes": {
+    "director_vision": "Report video này không phải PowerPoint chạy. Đây là CÂU CHUYỆN về một đội ngũ. Data là nhân vật — mỗi con số kể một phần câu chuyện. Viewer (lãnh đạo) phải kết thúc video với cảm giác 'đội ngũ này đáng tin cậy, dự án này đáng đầu tư tiếp'. Không khô khan, không phô trương.",
+    "background_music": {
+      "00:00-00:10": "Silence → single note rise. Building anticipation.",
+      "00:10-00:50": "Minimal electronic ambient, 75 BPM. Serious, professional, spacious. Think 'Arrival' soundtrack — intelligent, measured.",
+      "00:50-01:10": "Strings enter. Tempo builds to 90 BPM. Determination theme. Minor → Major shift at 01:00.",
+      "01:10-01:40": "Full orchestral + electronic blend. 100 BPM. Triumphant nhưng refined — not Hollywood epic, more 'earned satisfaction'.",
+      "01:40-02:00": "Settle down. Piano + pad. Reflective. Forward-looking. Gentle ending."
+    },
+    "color_grading": {
+      "00:00-00:10": "High contrast, brand primary color dominant. Clean, bold.",
+      "00:10-00:50": "Neutral professional — slight cool tone (5500K), saturation 50%. Data-friendly palette.",
+      "00:50-01:10": "Warming slightly. Saturation 60%. More human.",
+      "01:10-01:40": "Warm, vibrant. Saturation 75%. Celebration colors.",
+      "01:40-02:00": "Warm gold + brand colors. Premium feel. Closing with signature look."
+    },
+    "sound_design": {
+      "ambient": "Clean corporate: subtle room tone only. No distracting ambience — let data and voice carry.",
+      "foley_notes": "Data whoosh sounds (subtle, not gamified), counter ticking, chart draw sounds, transition swooshes.",
+      "music_arc": "Quiet intelligence → building determination → earned triumph → reflective pride. Music tells the EMOTIONAL story of the quarter."
+    },
+    "visual_style": "Clean data visualization animated with purpose. Each chart/number appears WITH context (not just 'here's a number'). Split between data-motion-graphics and cinematic team shots. Ratio: 60% data/graphics, 40% human/team footage. No stock photos — real team or stylized graphics only."
+  },
+  "storyboard": [
+    {
+      "scene_id": "S01",
+      "timeframe": "00:00 - 00:10",
+      "section": "Cold Open",
+      "dramatic_purpose": "Lead with the headline — most impressive metric first, NO context. Force audience to lean in: 'Wait, 147%? Tell me more.' Data as hook.",
+      "emotional_beat": "impact",
+      "visual": {
+        "camera_shot": "Graphic: Animated counter on dark background",
+        "shot_motivation": "Dark background isolates the number — nothing competes for attention. Animated counter creates drama from a STATISTIC. This is data-as-cinema.",
+        "description": "Dark screen. Single number animates up: 0 → 147%. Large, bold, centered. Below it, in smaller text: 'KPI Achievement — Q3/2026'. Brand logo subtle in corner.",
+        "composition": "Number dead center. Generous negative space. Logo corner. Nothing else. Let the number speak.",
+        "lighting": "N/A — graphic. Number glows subtly against dark.",
+        "motion_graphics": "Counter animation: fast start, easing near 147%. Slight overshoot to 150 → settle at 147%. Particle burst subtle when landing.",
+        "color_temperature": "Cool dark with warm number highlight — number is the warm light in the darkness"
+      },
+      "audio": {
+        "voiceover": "[pause 2s] Một trăm bốn mươi bảy phần trăm.",
+        "voiceover_tone": "Quiet confidence. Let the number land. 2 seconds of visual silence before voice confirms what eyes see. Deliver the number matter-of-factly — understatement IS the flex.",
+        "sfx": "Counter tick sound. Landing impact — subtle bass hit when 147% locks. Resonant.",
+        "music_note": "Rising tone from silence — single sustained note building. Release when number lands.",
+        "silence_beat": true
+      },
+      "on_screen_text": {
+        "content": "147%",
+        "style": "Bold sans-serif, gradient from brand primary to gold. Massive — 40% of frame width. Anti-aliased, premium rendering.",
+        "animation": "Counter roll up 0→147, easing decelerate. Slight overshoot bounce. Glow pulse on land.",
+        "timing": "Starts at 00:01, completes at 00:06. Hold to scene end."
+      },
+      "transition_to_next": {
+        "type": "zoom_through",
+        "motivation": "Zoom through the number — diving INTO the data. Transitioning from headline to the story behind it."
+      }
+    },
+    {
+      "scene_id": "S02",
+      "timeframe": "00:10 - 00:30",
+      "section": "Context",
+      "dramatic_purpose": "Frame the challenge — what the team SET OUT to do. Without context, 147% means nothing. Show the starting conditions and the mission. Make audience understand the DIFFICULTY of what was attempted.",
+      "emotional_beat": "context",
+      "visual": {
+        "camera_shot": "Mixed: Timeline infographic + Brief team footage",
+        "shot_motivation": "Timeline gives structure and visual reference. Team footage humanizes the data — these are PEOPLE behind the numbers.",
+        "description": "Animated timeline: Q3 start → key milestones marked. Brief shot of team in kickoff meeting (real or representative). Key challenges listed as cards: 'Tích hợp 5 hệ thống legacy', 'Migration 2M records', 'Training 200 users'. Each card animates in with weight.",
+        "composition": "Timeline runs left-to-right (natural reading). Challenge cards stack vertically, getting heavier. Visual weight increase = increasing difficulty.",
+        "lighting": "Team footage: professional office lighting. Graphics: clean dark theme.",
+        "motion_graphics": "Timeline draw animation. Challenge cards slide + scale in. Numbers inside cards have micro-animations.",
+        "color_temperature": "Neutral professional (5500K) — clarity and objectivity"
+      },
+      "audio": {
+        "voiceover": "Quý Ba bắt đầu với một nhiệm vụ [beat] mà nhiều người gọi là 'không thể': [pause] Tích hợp năm hệ thống legacy, [beat] chuyển đổi hai triệu bản ghi, [beat] và đào tạo hai trăm người dùng. [pause] Trong chín mươi ngày.",
+        "voiceover_tone": "Professional narrator — informative but with subtle dramatic building. 'Không thể' in air-quotes voice. List delivered with increasing weight. 'Chín mươi ngày' is the punchline — delivered with gravitas.",
+        "sfx": "Timeline draw: subtle pen/digital draw sound. Each challenge card: 'thud' — heavier each time. Clock tick underneath for '90 days'.",
+        "music_note": "Minimal electronic ambient begins. 75 BPM. Spacious, intellectual, serious. Communicates 'this matters'.",
+        "silence_beat": false
+      },
+      "on_screen_text": {
+        "content": "Nhiệm vụ Q3: 5 hệ thống | 2M records | 200 users | 90 ngày",
+        "style": "Monospace for numbers, sans-serif for labels. Data-centric typography. Color-coded by category.",
+        "animation": "Sequential reveal — each metric appears as VO mentions it.",
+        "timing": "Sequential from 00:15 to 00:28"
+      },
+      "transition_to_next": {
+        "type": "crossfade",
+        "motivation": "Smooth crossfade — moving from context into the challenges. No jarring cut — this is a continuous narrative."
+      }
+    },
+    {
+      "scene_id": "S03",
+      "timeframe": "00:30 - 00:50",
+      "section": "Journey — Challenges",
+      "dramatic_purpose": "Honest accounting of difficulties — đây KHÔNG phải PR video. Acknowledge pain points để credibility TĂNG. Lãnh đạo respect honesty hơn sugarcoating. Challenges make the achievement meaningful.",
+      "emotional_beat": "challenge",
+      "visual": {
+        "camera_shot": "Data visualization: Gantt chart with red zones + Team b-roll",
+        "shot_motivation": "Gantt chart with red/yellow zones makes abstract challenges CONCRETE and VISUAL. Team b-roll shows the human cost — late nights, intense discussions. Real, not posed.",
+        "description": "Animated Gantt chart showing timeline with problem areas highlighted red: 'Database migration delay — Week 4', 'Integration blocker — Week 7'. Cut to: team at whiteboard, intense discussion (real footage feel). Charts showing metrics dipping before recovering.",
+        "composition": "Gantt chart: clean, professional, red zones draw attention. Team shots: candid, documentary-style framing. Recovery charts: V-shape or U-shape clearly visible.",
+        "lighting": "Team footage: practical office lighting, slightly harsh (intensity of the moment). Charts: dark theme, red/yellow highlights.",
+        "motion_graphics": "Gantt chart animates progressively. Red zones pulse subtly. Recovery metrics animate from dip → recovery with smooth line draw.",
+        "color_temperature": "Slightly cool (6000K) — tension, focus, serious work"
+      },
+      "audio": {
+        "voiceover": "Tuần thứ tư, [beat] database migration gặp sự cố. [pause] Tuần thứ bảy, [beat] integration bị block. [pause 1s] Có những đêm [beat] team gần như muốn bỏ cuộc. [pause] Nhưng không ai rời đi.",
+        "voiceover_tone": "Honest, slightly somber for challenges. Not dramatic — REAL. 'Gần như muốn bỏ cuộc' — softer, vulnerable. 'Không ai rời đi' — quiet pride, the turn.",
+        "sfx": "Alert/warning subtle tone for red zones. Keyboard typing intensive. Clock ticking (deadline pressure). Transition: silence beat before 'không ai rời đi'.",
+        "music_note": "Music builds tension — strings enter with sustained minor chords. Tempo builds subtly. Tension without anxiety.",
+        "silence_beat": true
+      },
+      "on_screen_text": {
+        "content": "Week 4: Migration delay\nWeek 7: Integration block",
+        "style": "Red accent for problems. Clean typography. Timeline markers.",
+        "animation": "Alert-style appearance — subtle red pulse. Facts, not drama.",
+        "timing": "Timed with voiceover mentions"
+      },
+      "transition_to_next": {
+        "type": "match_cut",
+        "motivation": "Match cut: red zone on chart morphs into green zone — visual transformation from problem to progress. Same chart, different state."
+      }
+    },
+    {
+      "scene_id": "S04",
+      "timeframe": "00:50 - 01:10",
+      "section": "Journey — Breakthroughs",
+      "dramatic_purpose": "Payoff — how the team solved the problems. Show PROCESS and INTELLIGENCE, not just results. This is where lãnh đạo sees 'đội ngũ này biết cách xử lý vấn đề'.",
+      "emotional_beat": "resilience",
+      "visual": {
+        "camera_shot": "Mixed: Solution diagrams + Team collaboration + Metrics rising",
+        "shot_motivation": "Solution diagrams show THINKING (not just doing). Team collaboration shows CULTURE. Rising metrics show RESULTS. Three layers of proof.",
+        "description": "Animated solution: New architecture diagram replacing old (visual simplification). Team standup meeting (quick, energetic). Sprint velocity chart trending UP. User adoption graph climbing. Key decision highlighted: 'Quyết định chuyển sang microservices — Week 5'.",
+        "composition": "Before/After architecture: left-to-right transformation. Metrics: ascending curves dominate upper frame. Team: group shot with positive energy.",
+        "lighting": "Warmer than S03. More natural light. Positive.",
+        "motion_graphics": "Architecture transform animation. Velocity chart with smooth line draw. Adoption counter rising. Each solution paired with its result metric.",
+        "color_temperature": "Warming (5500K → 4500K) — transition from tension to resolution"
+      },
+      "audio": {
+        "voiceover": "Tuần thứ năm, [beat] team quyết định một nước đi táo bạo: [pause] chuyển toàn bộ sang microservices. [pause] Rủi ro? [beat] Cao. [pause] Nhưng đúng. [pause 1s] Từ tuần thứ tám, [beat] mọi thứ bắt đầu tăng tốc.",
+        "voiceover_tone": "Admiring. Like a sports commentator describing a brilliant play. 'Rủi ro? Cao. Nhưng đúng.' — staccato, punchy, confident. Building energy from 'tuần thứ tám' onward.",
+        "sfx": "Architecture morph: tech transformation sound (subtle, futuristic). Counter rising: digital acceleration sound. Team: ambient energy, positive murmur.",
+        "music_note": "Major key resolves at 01:00 — THE TURN. Strings full, electronic beats emerge. 90 BPM building. Feels like progress.",
+        "silence_beat": false
+      },
+      "on_screen_text": {
+        "content": "Quyết định táo bạo:\nMicroservices architecture",
+        "style": "Bold highlight. Blue/teal accent — decision color. Clean, confident.",
+        "animation": "Slide in with purpose. No fancy effects — the content is fancy enough.",
+        "timing": "Sync with voiceover 'nước đi táo bạo'"
+      },
+      "transition_to_next": {
+        "type": "crossfade",
+        "motivation": "Smooth transition from process to results — continuous momentum."
+      }
+    },
+    {
+      "scene_id": "S05",
+      "timeframe": "01:10 - 01:40",
+      "section": "Results — Data Showcase",
+      "dramatic_purpose": "THE DATA SCENE — deliver the numbers with maximum impact. Each metric is a story beat, not a bullet point. Build from supporting metrics to the hero metric (147% KPI — callback to opening).",
+      "emotional_beat": "achievement",
+      "visual": {
+        "camera_shot": "Full motion graphics — Data visualization showcase",
+        "shot_motivation": "Pure data cinema. Each chart, number, and graph is choreographed like a dance. The data IS the visual — no filler imagery needed.",
+        "description": "Sequential data reveals: (1) System uptime: 99.97% — bar chart animate. (2) Migration complete: 2M/2M records — counter + checkmark. (3) User adoption: 200/200 trained — progress ring fill. (4) User satisfaction: 4.7/5 stars — star rating animate. (5) CALLBACK: 147% KPI — same animation as opening, but now it MEANS something.",
+        "composition": "Each metric gets full-frame treatment, centered. Clean dark background. Number dominant, supporting visual secondary. The 147% callback uses IDENTICAL framing to S01 — recognition moment.",
+        "lighting": "N/A — graphic. Each metric has its own accent color glow.",
+        "motion_graphics": "Bar charts, progress rings, counters, star ratings — all animated with personality. Not generic chart animations — each has custom timing, easing, and character. The 147% re-appearance should trigger viewer recognition.",
+        "color_temperature": "Warm vibrant — data feels alive, not clinical"
+      },
+      "audio": {
+        "voiceover": "Uptime: [beat] chín mươi chín phẩy chín bảy phần trăm. [pause] Migration: [beat] hai triệu trên hai triệu bản ghi. [beat] Không mất một dòng dữ liệu nào. [pause] Đào tạo: [beat] hai trăm trên hai trăm người dùng. [beat] Satisfaction: [beat] bốn phẩy bảy trên năm sao. [pause 1.5s] Và KPI tổng thể? [pause 1s] Một trăm bốn mươi bảy phần trăm.",
+        "voiceover_tone": "Data delivery: crisp, precise, professional. Each number delivered with weight — not rushing through stats. Build energy with each metric. 'Không mất một dòng' — pride, emphasis. Final 147% — callback, delivered with quiet satisfaction (not surprise — CONFIRMATION).",
+        "sfx": "Each metric: unique subtle sound (ding, pop, whoosh, chime, bass hit). Counter sounds. Final 147%: same impact sound as S01 — audio callback.",
+        "music_note": "Full orchestral + electronic. 100 BPM. Triumphant. Each metric lands on a beat. Musical punctuation for data. Not over-the-top — refined triumph.",
+        "silence_beat": false
+      },
+      "on_screen_text": {
+        "content": "99.97% uptime\n2M/2M records\n200/200 users\n4.7/5 ⭐\n147% KPI",
+        "style": "Each metric with its own accent color. Numbers bold, labels light weight. Premium data typography.",
+        "animation": "Counter/fill animations synced to voiceover delivery.",
+        "timing": "Sequential, paced with voiceover"
+      },
+      "transition_to_next": {
+        "type": "dissolve",
+        "motivation": "Gentle dissolve from data celebration to forward look — from 'what we did' to 'what's next'."
+      }
+    },
+    {
+      "scene_id": "S06",
+      "timeframe": "01:40 - 02:00",
+      "section": "Forward Look + Close",
+      "dramatic_purpose": "Don't end on past achievements — end on FUTURE MOMENTUM. Lãnh đạo wants to see 'what's next and why should I keep investing'. Close with callback to opening for narrative satisfaction.",
+      "emotional_beat": "momentum",
+      "visual": {
+        "camera_shot": "Mixed: Roadmap visualization + Team shot + Brand card",
+        "shot_motivation": "Roadmap shows direction (not just destination). Team group shot humanizes the closing — these are the people. Brand card provides clean ending.",
+        "description": "Animated roadmap: Q4 priorities visualized as a path/journey. 2-3 key next milestones. Brief team group shot — genuine smiles, confident. Final: brand/project card with tagline.",
+        "composition": "Roadmap: left-to-right path, current position marked 'You are here'. Team: balanced group, natural. Card: centered, generous space.",
+        "lighting": "Team: warm, natural, positive. Graphics: dark premium theme.",
+        "motion_graphics": "Roadmap path animation — drawing from current to future. Milestone markers pop in. Subtle particle trail along the path.",
+        "color_temperature": "Warm gold — optimistic, forward-looking, earned warmth"
+      },
+      "audio": {
+        "voiceover": "Quý Bốn, [beat] chúng tôi tiếp tục. [pause] Phase hai: [beat] AI automation và real-time analytics. [pause 1s] Với đội ngũ này, [beat] 'không thể' [beat] chỉ là 'chưa làm'. [pause 1.5s]",
+        "voiceover_tone": "Forward-looking, confident but not arrogant. 'Không thể chỉ là chưa làm' — callback to S02's 'không thể', delivered with earned confidence now. Final pause lets it resonate.",
+        "sfx": "Roadmap draw: subtle path-drawing sound. Milestones: gentle chime. Final: resonant note.",
+        "music_note": "Settle down: piano + pad. Reflective, satisfied, forward-looking. Final note resolves and decays naturally — sense of completion with momentum.",
+        "silence_beat": true
+      },
+      "on_screen_text": {
+        "content": "Q4: AI Automation & Real-time Analytics\n\"Không thể\" chỉ là \"chưa làm\"",
+        "style": "Q4 targets: clean, professional. Quote: italic, slightly larger, centered — thesis statement of the entire video.",
+        "animation": "Roadmap animate left-to-right. Quote fade in last — punchline.",
+        "timing": "Roadmap 01:42-01:50. Quote 01:52-01:58. Brand card 01:55-02:00."
+      }
+    }
+  ],
+  "narration_script": "[pause 2s] Một trăm bốn mươi bảy phần trăm. Quý Ba bắt đầu với một nhiệm vụ [beat] mà nhiều người gọi là 'không thể': [pause] Tích hợp năm hệ thống legacy, [beat] chuyển đổi hai triệu bản ghi, [beat] và đào tạo hai trăm người dùng. [pause] Trong chín mươi ngày. Tuần thứ tư, [beat] database migration gặp sự cố. [pause] Tuần thứ bảy, [beat] integration bị block. [pause 1s] Có những đêm [beat] team gần như muốn bỏ cuộc. [pause] Nhưng không ai rời đi. Tuần thứ năm, [beat] team quyết định một nước đi táo bạo: [pause] chuyển toàn bộ sang microservices. [pause] Rủi ro? [beat] Cao. [pause] Nhưng đúng. [pause 1s] Từ tuần thứ tám, [beat] mọi thứ bắt đầu tăng tốc. Uptime: [beat] chín mươi chín phẩy chín bảy phần trăm. [pause] Migration: [beat] hai triệu trên hai triệu bản ghi. [beat] Không mất một dòng dữ liệu nào. [pause] Đào tạo: [beat] hai trăm trên hai trăm người dùng. [beat] Satisfaction: [beat] bốn phẩy bảy trên năm sao. [pause 1.5s] Và KPI tổng thể? [pause 1s] Một trăm bốn mươi bảy phần trăm. Quý Bốn, [beat] chúng tôi tiếp tục. [pause] Phase hai: [beat] AI automation và real-time analytics. [pause 1s] Với đội ngũ này, [beat] 'không thể' [beat] chỉ là 'chưa làm'. [pause 1.5s]",
+  "directors_notes": [
+    "147% xuất hiện 2 lần: cold open (no context) và data showcase (full context). Lần đầu gây tò mò, lần hai gây xúc động. Same number, different meaning.",
+    "'Không thể' xuất hiện 2 lần: S02 (người khác nói) và S06 (team chứng minh ngược). Rhetorical callback tạo narrative arc hoàn chỉnh.",
+    "Challenges section (S03) là bắt buộc — report mà chỉ có thành tựu = thiếu credibility. Honesty about struggles TĂNG trust.",
+    "Không dùng stock footage. Nếu không có team footage thật, dùng 100% motion graphics. Fake team shots = mất credibility ngay.",
+    "Data visualization phải có PERSONALITY — mỗi chart có easing riêng, timing riêng. Generic bar chart animation = PowerPoint, not cinema.",
+    "Music key change ở 01:00 phải exact sync với transition từ challenge → breakthrough. Đây là turning point của cả video."
+  ]
+}
